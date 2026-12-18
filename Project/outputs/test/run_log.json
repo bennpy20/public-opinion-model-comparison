@@ -1,0 +1,58 @@
+[
+  {
+    "id": "textcnn_embeddings",
+    "status": "selesai",
+    "accuracy": 0.7071,
+    "macro_f1": 0.7129,
+    "detik": 11.2
+  },
+  {
+    "id": "textcnn_tokenizer",
+    "status": "selesai",
+    "accuracy": 0.6464,
+    "macro_f1": 0.6527,
+    "detik": 30.4
+  },
+  {
+    "id": "bilstm_embeddings",
+    "status": "selesai",
+    "accuracy": 0.6948,
+    "macro_f1": 0.7002,
+    "detik": 4.4
+  },
+  {
+    "id": "bilstm_tokenizer",
+    "status": "selesai",
+    "accuracy": 0.4692,
+    "macro_f1": 0.4061,
+    "detik": 8.7
+  },
+  {
+    "id": "indobert_embeddings",
+    "status": "selesai",
+    "accuracy": 0.6834,
+    "macro_f1": 0.6862,
+    "detik": 10.4
+  },
+  {
+    "id": "indobert_tokenizer",
+    "status": "selesai",
+    "accuracy": 0.7649,
+    "macro_f1": 0.7679,
+    "detik": 13.5
+  },
+  {
+    "id": "roberta_embeddings",
+    "status": "selesai",
+    "accuracy": 0.6891,
+    "macro_f1": 0.6953,
+    "detik": 11.3
+  },
+  {
+    "id": "roberta_tokenizer",
+    "status": "selesai",
+    "accuracy": 0.7649,
+    "macro_f1": 0.7699,
+    "detik": 23.7
+  }
+]

@@ -1,0 +1,183 @@
+{
+  "id": "bilstm_tokenizer",
+  "model": "BiLSTM",
+  "display": "BiLSTM - Skema 2 (Tokenizer)",
+  "feature_extraction": "tokenizer",
+  "split": "test",
+  "n_test": 1055,
+  "accuracy": 0.4692,
+  "macro_precision": 0.498,
+  "macro_recall": 0.4134,
+  "macro_f1": 0.4061,
+  "weighted_f1": 0.4393,
+  "per_class": {
+    "anger": {
+      "precision": 0.3255,
+      "recall": 0.4083,
+      "f1": 0.3622,
+      "support": 169
+    },
+    "fear": {
+      "precision": 0.5,
+      "recall": 0.375,
+      "f1": 0.4286,
+      "support": 136
+    },
+    "joy": {
+      "precision": 0.4749,
+      "recall": 0.6543,
+      "f1": 0.5503,
+      "support": 188
+    },
+    "love": {
+      "precision": 0.5192,
+      "recall": 0.2389,
+      "f1": 0.3273,
+      "support": 113
+    },
+    "neutral": {
+      "precision": 0.516,
+      "recall": 0.7047,
+      "f1": 0.5957,
+      "support": 298
+    },
+    "sad": {
+      "precision": 0.6522,
+      "recall": 0.0993,
+      "f1": 0.1724,
+      "support": 151
+    }
+  },
+  "labels": [
+    "anger",
+    "fear",
+    "joy",
+    "love",
+    "neutral",
+    "sad"
+  ],
+  "confusion_matrix": [
+    [
+      69,
+      8,
+      14,
+      5,
+      71,
+      2
+    ],
+    [
+      29,
+      51,
+      11,
+      2,
+      41,
+      2
+    ],
+    [
+      13,
+      7,
+      123,
+      13,
+      32,
+      0
+    ],
+    [
+      31,
+      8,
+      33,
+      27,
+      11,
+      3
+    ],
+    [
+      39,
+      7,
+      39,
+      2,
+      210,
+      1
+    ],
+    [
+      31,
+      21,
+      39,
+      3,
+      42,
+      15
+    ]
+  ],
+  "majority_baseline_accuracy": 0.2825,
+  "majority_class": "neutral",
+  "val_accuracy": 0.4777,
+  "val_macro_f1": 0.4307,
+  "best_epoch": 15,
+  "stopped_epoch": 15,
+  "shared": {
+    "seed": 42,
+    "epochs": 15,
+    "batch_size": 32,
+    "eval_batch_size": 64,
+    "max_len": 128,
+    "optimizer": "AdamW",
+    "lr": 5e-05,
+    "weight_decay": 0.01,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "warmup_ratio": 0.1,
+    "clip_norm": 1.0,
+    "use_amp": true,
+    "dropout": 0.1,
+    "hidden_size": 768,
+    "min_freq": 2,
+    "loss": "CrossEntropyLoss (tanpa class weight)",
+    "early_stopping": true,
+    "monitor": "val_macro_f1",
+    "patience": 3,
+    "min_delta": 0.0,
+    "restore_best": true
+  },
+  "model_specific": {
+    "lstm_hidden_per_direction": 384,
+    "bidirectional": true,
+    "num_layers": 1
+  },
+  "vocab_size": 30521,
+  "n_trainable_params": 3549702,
+  "checkpoint": "outputs/models/bilstm_tokenizer.pt",
+  "sanity_validation": {
+    "accuracy": 0.4777,
+    "macro_f1": 0.4307,
+    "expected_accuracy": 0.4777,
+    "expected_macro_f1": 0.4307,
+    "diff_accuracy": 0.0,
+    "diff_macro_f1": 0.0,
+    "tol": 0.002,
+    "ok": true
+  },
+  "bootstrap": {
+    "enabled": true,
+    "n_resamples": 2000,
+    "seed": 42,
+    "ci_level": 0.95,
+    "accuracy": {
+      "mean": 0.4694,
+      "ci_low": 0.4389,
+      "ci_high": 0.5014
+    },
+    "macro_f1": {
+      "mean": 0.4053,
+      "ci_low": 0.3742,
+      "ci_high": 0.4367
+    },
+    "delta_macro_f1_vs_textcnn": {
+      "reference": "textcnn_tokenizer",
+      "delta": -0.2466,
+      "ci_low": -0.2856,
+      "ci_high": -0.2089,
+      "includes_zero": false
+    }
+  }
+}

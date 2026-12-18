@@ -1,0 +1,1056 @@
+index,text,label_true,label_pred,status,prob_anger,prob_fear,prob_joy,prob_love,prob_neutral,prob_sad
+0,wkwkw puas bgt,joy,joy,benar,0.000336,0.000306,0.995862,0.000414,0.002665,0.000416
+1,"bersyukur sekali karena berkatmu aku juga bahagia dan merasa nyaman. inget taehyun tuh bawaannya happy,semoga panjang umur dan sehat selalu untukmu yang juga salah satu sumber bahagiaku",joy,joy,benar,0.000229,0.000302,0.994119,0.003965,0.0012,0.000185
+2,bismillah.. semoga saja beruntung done,joy,neutral,salah,0.000185,0.0004,0.000642,0.000222,0.998385,0.000166
+3,heleh padahl di hati terdalam kecewa luarbiasa,sad,sad,benar,0.000793,0.000507,0.000145,0.000476,0.000187,0.997892
+4,"dendam antara ppbm dan umno saja waktu pn, umno tarik sokongan untuk jadi pula kerajaan walaupun agak rapuh, janji jangan bagi anwar jadi pm itu dasar dan kebersamaan nya bila melaka dan sarawak result cantik, aim pula johor",neutral,neutral,benar,0.013589,0.000361,0.001545,0.000745,0.979534,0.004227
+5,"aku-yang selalu mudah kepikiran, berpikir kalau keluarga lama-lama muak membantu keluargaku terus, walau padahal mereka terlihat ikhlas-ikhlas saja. aku merasa bersalah karena di umurku yg menuju dewasa, aku ngga bisa membantu keuangan keluarga. aku jadi merasa lemah dan useless",sad,sad,benar,0.001417,0.000484,0.000128,0.00047,0.000328,0.997172
+6,"minderan anjir klo suka sm org. abis gmn ya gua selalu aja suka sm santri, dgn fisik yg tdk memadai serta akhlakless gini jd lebih nyaman mencintai dlm diam wkwk. udh gt doi pernah liat gua nyedot tijus make selang, apa ga nambah jijay??",fear,love,salah,0.000872,0.001811,0.006686,0.989419,0.000936,0.000275
+7,jap i confuse crush i kan up status takde sapa sayang dia padahal dia tahu i suka dia and kalau nak cakap lupa i tengok status dia hari2,fear,neutral,salah,0.212902,0.108131,0.005472,0.283984,0.377322,0.012188
+8,"lakik lo tuh cuma parasit doang, kaga kerja tapi nambah beban. cuma numpang idup doang tolol",anger,anger,benar,0.998639,0.00012,0.00046,0.000226,0.000165,0.00039
+9,"jika kau tertawa kau akan bahagia, walau disaat sedih apapun [jaguar d sauro]",neutral,neutral,benar,0.000343,0.000246,0.039976,0.000776,0.957251,0.001409
+10,semangat kerjanyaa,joy,joy,benar,0.000543,0.000451,0.974748,0.00053,0.022812,0.000915
+11,komenannya bangsat semua,anger,anger,benar,0.998086,0.000144,0.000943,0.000281,0.00025,0.000296
+12,gue suka banget dari 2011 apa yaa sampe sekarang tp gatau terkenal apa engga soalnya dulu clueless soal perfandoman dan cuma nontonin di youtube aja. mungkin lagunya terkenal banget karena ada di pump it up,love,love,benar,0.000268,0.000529,0.00122,0.996407,0.000849,0.000727
+13,semangat kali yak,joy,joy,benar,0.000414,0.000417,0.990625,0.000336,0.007461,0.000747
+14,panik banget tadi ditanya tanyain guru bk,fear,fear,benar,0.000415,0.996195,0.00085,0.000196,0.000256,0.002086
+15,"kebawa mimpinya aku sedih sm cewenya, aku pen liat dia bahagia",sad,sad,benar,0.000308,0.000261,0.000115,0.000344,0.000398,0.998574
+16,"aqil lagi kurang enak badan, dari kmrn siang dia pilek. kasian malam susah tidur karena mampet",sad,sad,benar,0.001165,0.378547,0.002273,0.002843,0.003125,0.612047
+17,"dengan bersyukur kita akan senantiasa diliputi rasa damai,tentram dan bahagia",neutral,joy,salah,0.000809,0.000785,0.821933,0.003207,0.172623,0.000642
+18,gak paham gue. emang harus banget gitu gvk lo laporan kalo punya pacar ke ja3? justru itu waktu yg tepat buat ngenalin kalo te itu pacar lo goblok! gimana te gak kecewa. gue jg bakalan marah kalo jadi te. ini lg si ja3 suka sama lo hadehh,anger,anger,benar,0.998241,0.000314,0.000241,0.000305,8.5e-05,0.000814
+19,"pengumuman final yang ditunggu-tunggu setelah berbulan-bulan berlalu. pastinya sedih, ya. but, ambil sisi baiknya. kita bisa liat denise lagi dengan kegiatannya. jangan judge pihak ini dan itu. semua sudah ambil keputusan terbaik. and well .. welcome back our mm",neutral,sad,salah,0.000656,0.00013,0.000557,0.00054,0.003387,0.99473
+20,"wordle 234 3/6 kaget sendiri, bisa-bisanya tebakan ketiga langsung keluar",fear,fear,benar,0.000467,0.994307,0.001703,0.000244,0.003025,0.000254
+21,gw bukan paling mulia tp gw manusia normal yg jijik liat kaum homo. lagipula di agama di larang tolol. masih aja lu ngeyel. kl lu masih blm benar jgn bgt kata2 lu. kaya lu uda benar aja homo.,anger,anger,benar,0.998551,0.000233,0.000298,0.00017,0.00038,0.000369
+22,"gini amat punya motor kudu nyuci sendiri, ntr kotor sendiri dhehxhwh kesal",anger,anger,benar,0.998596,0.000142,0.000415,0.000239,0.000105,0.000503
+23,"mak ku ngga suka kalo ak merusak sesuatu , mak ku terkadang lebih sayang ma nct pleasee waktu album universe aja dia nanya nnya mulu kenapa album nya di buang buang",love,love,benar,0.004367,0.01749,0.002077,0.8851,0.073654,0.017312
+24,"dulu aku gini, sampek sd kayanya. ga suka sama rumput2, apalgi yg tajem2. takut, nggak nyaman, geli hassembuh lah pokonya wkwk",fear,fear,benar,0.000339,0.986986,0.010658,0.001418,0.000356,0.000244
+25,mu tolol,anger,anger,benar,0.998243,0.000121,0.000704,0.000234,0.000218,0.000481
+26,"soobin :( aku sedih peliharaan kesayangan ku mati. i can't stop crying. kmrn tiba2 g mau minum trs lemes jugak, klo ke dokter hewan jauh dr t4 tinggal ku. i can't lose her :( wht should i do :(",sad,sad,benar,0.000481,0.00028,0.000119,0.000463,0.00018,0.998479
+27,"bukannya yang ""sudah"" malah dihimbau untuk dilindungi dari yang ""belum"", karena ada khawatir bagi yg ""sudah"" akan jatuh sakit oleh kehadiran mereka yg ""belum""..? belum lagi wacana meski ""sudah"" tetap masih ""bisa"".. pandemi ini memang sebuah test iq",neutral,neutral,benar,0.000485,0.020763,0.000507,0.000328,0.977249,0.000668
+28,biasa ajaa yaa..cowo nya krg ok,neutral,neutral,benar,0.000143,0.000223,0.000578,0.000192,0.998488,0.000375
+29,takut patah hati gara2 derek,fear,fear,benar,0.000292,0.997968,0.000916,0.000412,0.000314,9.9e-05
+30,woylah sedih bangett,sad,sad,benar,0.000691,0.00013,0.000186,0.000398,0.00028,0.998315
+31,masa sepii?kok sepi?,neutral,neutral,benar,0.000582,0.000543,0.000645,0.000325,0.99184,0.006064
+32,mondol sekamar 5 orang..ngirit masak rame2..ada yg bawa panci..kompor..dandang..beras.. kurang enak..banyakin micin..,neutral,anger,salah,0.518376,0.04301,0.028359,0.00145,0.038338,0.370466
+33,"hi teman smartfren, biar makin semangat lihat kucing lucu, gemesin banget ya kak. terima kasih-alin",neutral,joy,salah,0.000168,0.000326,0.996341,0.00142,0.001591,0.000153
+34,"halo, cantik kebetulan aku sering di curhatin soal per move-on an, dan aku bisa kasih advice dengan jujur dan tegas but still in a gentle way, aku sering dijuluki counselor sama temen-temen aku, jadi jangan ragu ya buat cerita sama aku.",neutral,joy,salah,0.000374,0.001357,0.969218,0.025404,0.003463,0.000184
+35,sempol ayam siapa nih yang suka makan sempol cara buatnya mudah banget ig by hidayahnrs mandalika / solaria / tidur / sarapan,love,neutral,salah,0.003972,0.001251,0.261816,0.0382,0.693846,0.000915
+36,"udah gw duga, soalnya tumben bgt cube ngegas bgt promosinya dll, jadi keinget cb helicopter kmrn . cube, kalo lo sampe ngapa2in anak gw awas ya. gw marah bnrn, marah bgt.",anger,anger,benar,0.996979,0.001508,0.000422,0.000301,0.000202,0.000588
+37,"kebiasaan banget selalu bawa member lain, selalu ngebanding bandingin. dikira member lain gak sedih juga apa?",anger,joy,salah,0.041,0.00804,0.463641,0.28425,0.199604,0.003465
+38,"mauuuuu!! aku dari kemaren mau mcflurry banget nder t__t tapi mau yang biasa aja yang oreo t__t aku ga terlalu suka yang varian barunya, kemanisan t__t",joy,love,salah,0.000474,0.000572,0.002585,0.991319,0.003524,0.001525
+39,"nanggepin serius omongan dia. lagian aneh bgt sih menurut gue, nyuruh gue jgn deketan sama cowok lain eh dia nya aja gampang bgt gonta ganti cewek tp temen"" kelas yg lain udh biasa liat dia kek gitu bahkan dia dpt julukan player (ykwim)",neutral,anger,salah,0.909673,0.044457,0.004389,0.004059,0.032741,0.004681
+40,hanya orang biasa dengan mimpi yang biasa aja.,neutral,neutral,benar,0.000132,0.000182,0.000125,0.000297,0.998679,0.000585
+41,"boy william nih gw suka banget liat cara ngomong dia, keliatan pinter tapi gak yang arogan gitu",love,love,benar,0.002235,0.001434,0.003949,0.990504,0.001624,0.000253
+42,"dibonceng, bcs smpe skrg suka bego klo lampu merah kadang kelabas untung aja msh hidup. trs cape jg bwa mtr sndri + rada takut nyebrang klo ga modal nekat.",fear,fear,benar,0.000415,0.997412,0.001101,0.000302,0.000563,0.000208
+43,kemaren haha hihi haha hihi pas skrg mau simpen permanen portalnya error ajxbsggxhsb panik x kesel,anger,joy,salah,0.000617,0.008839,0.988315,0.001119,0.000975,0.000134
+44,aaa jangan sedih sedih nunaa,sad,neutral,salah,0.009247,0.000865,0.025672,0.004564,0.584485,0.375167
+45,alhamdulillah yaallah dapat kabar baik pagi ini jimin is covid free,joy,joy,benar,0.000181,0.000262,0.994175,0.000392,0.004773,0.000217
+46,"brother of the year, dahh jgn sedih lg yaa",neutral,joy,salah,0.00305,0.000868,0.890745,0.004899,0.096769,0.003669
+47,ngomong dari pagi kek bangsat nyusahin bngt,anger,anger,benar,0.998495,0.000141,0.000579,0.00023,0.000155,0.000401
+48,ada sedikit penyesalan kenapa gak dri awal aja gue suka mereka pdahal gue udah tau mereka thun itu mereka booming banget tpi blm tertarik untk suka suka exo 2021 ni itu pun ya gra2 tmn krena dia juga bru suka exo di 2020 dia selalu nunjukin gue ttng exo jdi gue cri tau jga,sad,love,salah,0.002858,0.204935,0.001871,0.649378,0.032648,0.10831
+49,ini boleh ga si aku kecewa or marah sama dia haha.. cuma krn aku beli acrylic frame trs majang pc bareng sama polaroid ortuku dia blg gini apa aku doang yg sensi nih ya dikira nge kpop bikin lupa semua hal? bahkan ortu sendiri? lo bikin gw makin ga mau kenal spesies cowok dasar idiot,anger,anger,benar,0.998628,0.000258,0.00041,0.000175,0.000105,0.000424
+50,dan hal tolol ini gak akan gue ulang lagi,anger,anger,benar,0.998319,0.000133,0.000713,0.000215,0.000243,0.000377
+51,bisa gak sih langsung tanggal 11 aja gausah ada tanggal 10 gua takut banget mana 2 hari lagi,fear,fear,benar,0.000235,0.998242,0.000953,0.000229,0.000197,0.000144
+52,"betuul, aku suka di tl tapi pengen di dm juga cuman monoton banget kalau di dm makanya aku suka ghosting",neutral,love,salah,0.001285,0.00059,0.00193,0.990449,0.004809,0.000937
+53,padahal kubu kamu juga buat naik daun kan anis rakyat juga gak bodoh tolol,anger,anger,benar,0.998553,0.000103,0.000483,0.000209,0.000264,0.000388
+54,apple dikabarkan akan luncurkan iphone dan ipad 5g murah meriah bulan depan,neutral,neutral,benar,0.001096,0.000822,0.040801,0.001627,0.954364,0.00129
+55,"mau apapun yang aing post di medsos ya berarti aing merasa hidup aing udah cukup , bukan buat alesan saria nginjem duit ka aing dan ga bayar hutang, makin sini kaya makin tolol aja emang orang2",anger,anger,benar,0.998674,0.000134,0.000437,0.000227,0.000126,0.000402
+56,"betul, aku suka banget spongebob aku mau jadi patrick",love,love,benar,0.000429,0.000538,0.007293,0.990783,0.000689,0.000268
+57,"gue fikir baba ga ikut. malu bgt asw gadeng, malu aja haha :')",fear,fear,benar,0.000347,0.996747,0.00146,0.000326,0.000121,0.000998
+58,yatuhann sedih bgt gue juga dritadi bacain review orang2 pda jelek2 bgt abis minum bukannya langsing malah pada sakit parah2 ngeri,sad,fear,salah,0.000316,0.993884,0.00057,0.000487,0.00014,0.004603
+59,"aku sudah dewasa, aku sudah kecewa",sad,sad,benar,0.001463,0.00024,0.000106,0.000522,0.000316,0.997352
+60,"dan pun ketika jatuh/gagal, kamu gak akan sedih dan kecewa berlebihan. tetap semangatttsss",neutral,joy,salah,0.000962,0.000656,0.632308,0.002432,0.361688,0.001954
+61,siap sayang!semangat yak!,joy,joy,benar,0.000233,0.000199,0.99734,0.000539,0.001504,0.000184
+62,dimana-mana kamu dimana gatau dimana sedih gaada dimana-mana,sad,sad,benar,0.000395,0.000217,0.000136,0.000256,0.000254,0.998741
+63,"minyak yg ngebungkus si kebabnya (gatau deng kertas minyak atau apa, pokoknya yg suka dipake buat bungkus kebabnya). asli lengket banget, dilepasnya susah, dikeluarin dari tempat kebabnya juga susah banget sampe tempat kebabnya harus dirobek dulu anjir worst experience ever lah",love,anger,salah,0.510897,0.340996,0.018178,0.004234,0.073512,0.052182
+64,"suka banget pergi ke suatu tempat,dimana tempat itu hanya aku dan orang asing -lala",love,love,benar,0.001141,0.00074,0.001832,0.992657,0.002141,0.001489
+65,cuman kaget tok,fear,fear,benar,0.000589,0.985988,0.001706,0.001108,0.010391,0.000218
+66,gue juga takut.,fear,fear,benar,0.000387,0.997432,0.001255,0.000382,0.000455,8.9e-05
+67,semangat dibantu doa,joy,joy,benar,0.000271,0.000282,0.995749,0.000311,0.003054,0.000334
+68,"2 kemungkinan: 1. elu tolol 2. temen lu jd sepuh di sma, smntr adek nya udah kuliah",neutral,anger,salah,0.982356,0.002727,0.00184,0.000563,0.009912,0.002602
+69,sedih yang perform cuma 6 member doang gegara jiyoon lagi kurang sehat gws jiyoon,sad,sad,benar,0.000422,0.000227,0.000127,0.000569,0.000233,0.998422
+70,sunwoo ga peka itu kuncinya jadi sabar ya eric kedua hakyeon sayang ga gitu konsepnya tapi ya giman ya kalau kamu ngomong sepolos itu jadinya gemes ketiga apakah lu ga sadar sih nu lu tuh suka sama eric tapi lu sikapnya kayak hmz sekali,love,love,benar,0.001123,0.001546,0.007418,0.984973,0.004615,0.000325
+71,"pagi"" saya udh di sambut tangis bunda",sad,sad,benar,0.000607,0.000145,0.000155,0.000284,0.000546,0.998264
+72,"cayy jangan lupaa makan siang yaa, jangan malu-malu untuk jbjb!",fear,joy,salah,0.000769,0.001662,0.990481,0.003717,0.003316,5.5e-05
+73,ah aku sedih dengernya,sad,sad,benar,0.00071,0.0002,0.000136,0.000401,0.000188,0.998365
+74,"erick thohir ajak pr warga manfaatkan lahan perumahan mjdi lokasi pertanian. erick pun gagas energi tani. gerakan ini utk membumikan semangat bertani dlm masyarakat bisa menghasilkan produk2 pertanian secara mandiri.,",neutral,neutral,benar,0.000511,0.000187,0.001204,0.000219,0.997516,0.000363
+75,"satu hal lain yang kami rasa perlu untuk dibahas, adalah sebuah agenda 'politik' yang dihadirkan dalam plot film yang begitu kentara dan terlihat jelas dari awal hingga akhir film. kami pribadi sih tidak terlalu ambil pusing, dan lebih memilih menikmati filmnya saja",neutral,neutral,benar,0.000105,0.000173,0.00067,0.000838,0.997231,0.000984
+76,ihh enak banget buryam yg ga suka ad masalah apa anw met mam ayang!,love,joy,salah,0.001101,0.000375,0.993389,0.004298,0.00071,0.000127
+77,sedih bgt ya denise ga balik lagi ke sn,sad,sad,benar,0.000329,0.000259,0.000124,0.000527,0.000176,0.998585
+78,yaa gimana baik nya saja lah,neutral,neutral,benar,0.000539,0.000527,0.000343,0.000302,0.993637,0.004651
+79,"si jleg, anaknya random banget, baikk, kadang emosian, galak, sibuk bngtt, bucin, pengertian, ramah, friendly bangtt, suka ngetik huek dah gitu pokoknya :b",love,anger,salah,0.990756,0.000495,0.001718,0.005354,0.001022,0.000656
+80,aku bahagia karena satu hal karena aku bermimpi. aku suka sekali bermimpi dan selalu berusaha untuk mewujudkan nya. -hara (kara),neutral,love,salah,0.000223,0.001551,0.037212,0.957844,0.002033,0.001137
+81,ke jurang saja,neutral,neutral,benar,0.000395,0.000304,0.000125,0.00028,0.996696,0.0022
+82,"laah yg bicara soal hoax siapa bos? hoax itu tentu aturan hukumnya. disini bahas kelakuan buzzerp yg seluruh berbeda pandangan politik lalu disebut kadrun. kalau soal hoax ya pasti pidana lah, jgn kau katakan org kritik ke pemerintah itu hanya menebarkan hoax saja. pea",anger,anger,benar,0.500279,0.003235,0.00285,0.001659,0.48869,0.003286
+83,gak tau tp dengernya sedih bgtt,sad,sad,benar,0.000363,0.000159,0.000147,0.000317,0.00032,0.998694
+84,"kalau abis mandi trus ngaca kadang suka mikirr, gila sih muka gw mirip alien banget :(",sad,sad,benar,0.000794,0.008697,0.000202,0.001498,0.000146,0.988662
+85,"kemarin hari jumat fun banget entah kenapa, jalan bareng sama sahabat sma (kurang lengkap si) tp one thing gue sayang kalian banget, terima kasih ya udh ngeluangin waktu, terutama kalau gue sedih. gabisa dijelasin rasa sayang gue ke sahabat-sahabat terbaik gue. luv u sekebon",love,love,benar,0.000355,0.000278,0.003753,0.984441,0.00226,0.008913
+86,"siapa saja yang allah kehendaki kebaikan padanya, allah akan menimpakan musibah (ujian/cobaan) padanya (hr. bukhari) perjuangan penerapan syariah ..",neutral,neutral,benar,0.000309,0.000187,0.000552,0.000235,0.998153,0.000564
+87,pjj lagi pjj lagi. sedih ga ketemu ayang,sad,sad,benar,0.000461,0.000468,0.000104,0.000347,0.000172,0.998447
+88,takut blunder lagi ya.jane nik bek kanan e ra dolop bisa lebih baik lagi,fear,fear,benar,0.000244,0.998048,0.001009,0.000266,0.000326,0.000107
+89,mau request? langsung saja tulis di kolom komentar,neutral,neutral,benar,0.000197,0.000203,0.000273,0.000472,0.998189,0.000666
+90,"consent juga, haha. aku pikir consent akan muncul setelah ada trust. hanya trust saja belum tentu diiringi consent. tapi kalo consent, biasanya udah trust dulu. udah, sesimpel itu aja wkwk.",neutral,joy,salah,0.000538,0.001986,0.530995,0.002869,0.463142,0.000469
+91,terlampau taksub pun susah ended up nampak macam orang bodoh,anger,anger,benar,0.994515,0.000146,0.000467,0.000411,0.000505,0.003955
+92,"sampe gua pernah bilang ke dia ""kalo ketemu kucing saya dirumah situ tabokin aja pake sapu, tusuk kepalanya, lemparin aja dari lantai 2 situ"" saking udah kesel marah bgt",anger,anger,benar,0.997364,0.000256,0.000326,0.000439,0.000244,0.001372
+93,moots aku free tag jadi tag aja sepuas nya oke aku tuh suka banget liat notip ku banyak gini,joy,love,salah,0.001626,0.000895,0.014704,0.976892,0.005687,0.000197
+94,ini rame banget urang suka ge pas kr bocil wkwkw,joy,joy,benar,0.00077,0.001436,0.717684,0.277775,0.000932,0.001403
+95,"tengok orang lain bahagia sangat in relationship, jadi ingin",joy,joy,benar,0.001137,0.001296,0.919065,0.062911,0.013548,0.002044
+96,wkwkkw ayo semangat pantang mundur,joy,joy,benar,0.000349,0.000295,0.996724,0.000325,0.002084,0.000224
+97,"selamat pagi first people. mhn maaf atas ketidaknyamanannya. kami cek modem dan area normal ya. mohon bypass menggunakan kabel lan dari modem ke device kemudian akses situs detik(dot)com dan youtube(dot)com. bila sudah, mohon konfirmasi kembali ya. tks ^sita",neutral,neutral,benar,0.000819,0.017183,0.410449,0.022462,0.545885,0.003202
+98,"kalo gak gandengan tangan meriang tiap hangout di public place aja lengket ngt, gimana kalo pas lagi qtime berdua di private place gitu duh, makasih udah bikin makin menghalu dan btw, di yang kedua tuh seohyun sempet ragu harus pake cincin pernikahannya apa enggak",fear,joy,salah,0.001459,0.074095,0.866393,0.055495,0.001378,0.001179
+99,"jiminku sembuh, semoga dia secepatnya bisa beraktifitas seperti biasa",joy,neutral,salah,0.001129,0.003222,0.017166,0.000597,0.976488,0.001398
+100,untuk angkasa sendiri ga keberatan kalau mau diajak ngobrol santai atau nanti nanti mau deep talk juga oke banget ditemenin sama angkasa aku titip carrdnya di sini yaa! nanti kalau mau date sama angkasa boleh langsung dm aku,neutral,neutral,benar,0.000119,0.000462,0.001791,0.00135,0.996154,0.000124
+101,"suka banget gue sama suara doy, istighfar banget gue liat dia. ya elah ini gaada doy versi islam apa",love,anger,salah,0.717666,0.098993,0.006059,0.148388,0.002573,0.02632
+102,"memang tida tau malu manusia satu ini:"")) mau marah tapi gk bisa",sad,anger,salah,0.993331,0.002501,0.000546,0.000367,0.001755,0.001501
+103,mau positip takut cewenya jealous kah?? masalahnya gw bukan jennie,fear,fear,benar,0.000693,0.994303,0.002528,0.00028,0.002112,8.4e-05
+104,ya allah exol makin banyak. seneng banget deh rasanya. even mereka hiatus pun masih banyak yang suka,joy,joy,benar,0.001125,0.001125,0.661379,0.314864,0.019419,0.002089
+105,iya apa begini gegara lg kecapean tp ya biasa aja pengen aja gt tidur cepet,neutral,neutral,benar,0.000186,0.000871,0.000245,0.000144,0.998106,0.000447
+106,lebih bagus elo murtad dari pada ngaku islam tapi bikin sampah di islam.malah ngotor ngotorin saja,anger,anger,benar,0.951367,0.000287,0.001027,0.000977,0.043508,0.002833
+107,sedih sih gue takut makin bego,sad,fear,salah,0.000221,0.995759,0.000787,0.000658,0.000177,0.002399
+108,"pekan 23 telah tiba! tim arema fc akan bertemu dengan tim asal ibukota persija jakarta. duel seru kali ini tentu tidak mudah untuk kedua tim, karena arema fc harus melawan persija yang membawa misi balas dendam kekalahan di putaran pertama.",neutral,neutral,benar,0.002387,0.001001,0.172287,0.00257,0.820333,0.001422
+109,"jatuh cinta ama au bxb wkwk. terus temen w baru2 ini suka bangt4n. yaudah gue ajak aja terjun ke dunia per-au-an yang tks wkwk. doi juga suka dong wkwk. setelah ke tks, w mulai ke y00nm1n terus ke n4mj1n, terus pernah jg baca yg h0s30k x j00n seru bgt wkwk.",love,love,benar,0.000285,0.00063,0.004588,0.993716,0.000507,0.000273
+110,"lucu menurut saya itu adalah wilayahnya presiden, dpr, dan mpr. bukan gubernur. kalau begitu artinya gubernur memiliki wewenang utk menyatakan diri merdeka. diksi yang bodoh. artinya pemindahan ibu kota tdk pernah memikirkan nasib jakarta selanjutnya mau dijadikan apa?",anger,anger,benar,0.995113,0.000185,0.000458,0.000288,0.002559,0.001397
+111,masih kaget.. dijilat??,fear,fear,benar,0.001835,0.887618,0.002776,0.000817,0.106426,0.000529
+112,mayan cerah buat nyuci,joy,joy,benar,0.000202,0.000527,0.977567,0.000714,0.020092,0.000898
+113,"jd inget kmrn, niat masuk kamar mandi mau pake pembalut tp malah pipis. pas udh pipis pembalut nya kaga dipake. emosi sama diri sendiri",anger,anger,benar,0.996232,0.00056,0.000219,0.000249,0.00023,0.002511
+114,tau aja lu kan jadi malu gw wkwk,joy,joy,benar,0.000296,0.000764,0.997022,0.000447,0.001306,0.000164
+115,baru nyadar dulu kenapa suka banget beli boneka babi. jadi numpuk di lemari gini astaga,fear,fear,benar,0.003142,0.957836,0.006372,0.004072,0.000747,0.02783
+116,"gajian aja belum, udah ada yang ngomong ""nanti kalau gajian pinjem uang yah"", sedih kieu euy",sad,sad,benar,0.001096,0.000297,0.00014,0.000364,0.000284,0.997818
+117,cinta adalah aksi bukan emosi,neutral,anger,salah,0.876913,0.001027,0.00248,0.007169,0.109437,0.002974
+118,"tapi menurut gua lu juga jangan terlalu cuek atau kecewa sama orang loh.. soalnya lu harus sadarin juga, ga semua org harus ngertiin lu, dan orang yang datang kehidupan lu juga gak selalu mau lu kayak gmn sikap orgnya, setiap individu memiliki karakter yang berbeda",neutral,neutral,benar,0.042124,0.006642,0.001707,0.007743,0.937443,0.004341
+119,"coba masuk sini, mi kalau jdi anime kabar gweh",neutral,neutral,benar,0.000173,0.000324,0.00031,0.000173,0.99879,0.000229
+120,"me time adalah salah satu cara terbaik yang bisa dilakukan di weekend ala aku. kalo aku suka banget weekend sambil nonton seri we tv sepuasnya pake indihome, kalo weekend versi kamu apa nih bestie?",love,love,benar,0.000262,0.000494,0.00331,0.994988,0.000635,0.000311
+121,rampok rumahnya saja kalo gitu,neutral,neutral,benar,0.001311,0.000303,0.000168,0.000757,0.995584,0.001877
+122,saja pilih yg kontroversi. mcm saja nak suruh org benci,anger,anger,benar,0.997102,0.000159,0.0003,0.000314,0.001528,0.000597
+123,"aneh bgt perasaanya ga enak gini. kek degdegkan, sedih, takut gt. bismillah smoga lancarr aamiin",fear,fear,benar,0.000163,0.994931,0.001189,0.000263,0.000366,0.003089
+124,"""melodyjkt48: meski ada hal sedih ataupun hal yang memberatkan, tak apa asal yang bahagia lebih banyak """,neutral,neutral,benar,0.000413,0.000274,0.042296,0.002343,0.951438,0.003236
+125,"banget, kalo gua slr dan cuma bisa bales seadanya dan cp gua marah ato bete wajar sih, itu gua ngerasa bersalah.",sad,anger,salah,0.930044,0.007018,0.001393,0.002542,0.008396,0.050607
+126,"kita selalu brsama, senang sedih kita lalui brsama disaat kita sudah lulus sekolah kita mulai brlanjak dewasa, brpisah unt mr_anoncyber",neutral,sad,salah,0.000841,0.001187,0.022204,0.001311,0.31888,0.655578
+127,sama. gw biasa jalan dipaling pinggir sambil blg sorry,neutral,neutral,benar,0.000104,0.000229,0.000249,0.000226,0.998951,0.000241
+128,"di komplek aku jg gini. kakek jual lap pel memelas cerita sedih, aku kasian dong aku beli dgn harga mahal, eh besoknya dia gt lagi ngarang bgt jd aku marahin trs kabur. ada nenek pengemis gt jg tiap hari aku kasi duit kasi makanan, ketemu di indoapril lg nuker duit 1,5jt/hari",anger,sad,salah,0.001993,0.001914,0.000143,0.000379,0.000407,0.995163
+129,ogeb bat dah pake sok sok an kaget,fear,fear,benar,0.001131,0.994797,0.002733,0.000297,0.000857,0.000184
+130,"kaget kirain akun temen ku, dn sama ava sama",fear,fear,benar,0.000274,0.998091,0.000758,0.000238,0.000474,0.000165
+131,"w ngerasa cringe bgt anjir dr kmrn, kayak mau ngetik kak tuh a nya suka ilang jd kk emg sama aja si.. cm kan kesannya baku banget kyak w ngetik kakak tp di singkat jd kk hehe, kocak and ngakak deh pokknya",joy,joy,benar,0.000408,0.000642,0.99435,0.003033,0.001315,0.000251
+132,semangat kak,joy,joy,benar,0.000288,0.000314,0.993467,0.000359,0.005036,0.000536
+133,"haai, sender! selamat pagi, aku mau kenalin anak aku namanya kaitlyn () yang bisa banget kamu ajak food date mcflurry hari ini loh. kalau untuk varian mcflurrynya, kaitlyn suka yang mana aja kok atau nanti kamu bisa obrolin lagi sama kath ya, sender. --",joy,love,salah,0.000905,0.003659,0.322099,0.63932,0.033357,0.000659
+134,apa kabar hari ini?,neutral,neutral,benar,0.000191,0.000338,0.000267,0.000274,0.998441,0.000489
+135,syaraf bin edan..g puny malu goblok cebong tolol sama dngn s mukidi,anger,anger,benar,0.998634,0.000228,0.000424,0.000151,0.000176,0.000387
+136,"aq dh 5 kali approach..smua ke reject..sedih siot..siap depress..tu la nk ckp takut nk approach dulu x la tp effect after approach tu yg prob..klau diterima ok..lau x sedih,malu,marah semua ad..and its effect ur life..kdg rasa penat dah nk hadap",anger,fear,salah,0.000202,0.997087,0.00093,0.000189,0.000253,0.001338
+137,"baikk banget, banyakk banget kebaikan yg dikasih mama ke gue ga akan muat tapi paling suka mama tuh selalu ngutamain anaknya dan selalu berusaha buat ngertiin anaknya contohnya kalau gue lagi bad mood pasti ditanya ""kamu kenapa dek, ada masalah?"" terharu rasanya pengen nangis",love,joy,salah,0.000573,0.00067,0.945718,0.048912,0.002083,0.002043
+138,joonyoung.. paling merinding sama sedih jadi 1,fear,sad,salah,0.000197,0.000206,0.000276,0.00025,0.000633,0.998439
+139,layout mu keramat aku jadi takut ajakin barengan,fear,fear,benar,0.000234,0.998131,0.000914,0.00029,0.000318,0.000114
+140,"jangan terlalu banyak memikirkan sesuatu,pikirkan saja apa kepentingan mu dan apa yg menjadi tujuanmu, sisanya lupakan saja.",neutral,neutral,benar,0.000928,0.000208,0.000297,0.000603,0.996991,0.000972
+141,"happy birthday sender!! wish u all the best, be happy ya bsk giliran harinya aku tp pasti g ada yg ngucapin jg, ya gpp dah biasa",joy,joy,benar,0.000226,0.000432,0.987738,0.001999,0.009331,0.000274
+142,"haus, udah biasa nahan laper soalnya",neutral,neutral,benar,0.001962,0.005,0.410582,0.001639,0.579014,0.001804
+143,"jd yg berhak marah disini ya kamu. dia berhak khawatir karena temen, tapi ga berhak buat bertindak ampe jemput kamu begitu, karena udh terlalu ngatur. mungkin sebelum maksa jemput harusnya bisa bujuk lewat chat baik2 biar kamu luluh dan akhirnya mau pulang. but idk",neutral,anger,salah,0.985835,0.002753,0.00051,0.000482,0.009436,0.000983
+144,"ada yang suka sama bill skasgard reply sama favorit movie dong, gue lagi nunggu banget doi adu peran di ""boys kills word"" sama yayan ruhiyan perannya jadi bisu dan tuli mvs",love,love,benar,0.000468,0.001711,0.059045,0.927233,0.010727,0.000816
+145,masih mendung cerah,neutral,neutral,benar,0.000918,0.003333,0.010782,0.003535,0.74196,0.239472
+146,"lah siapa lagi wkwk teman sedih senang aku dari lama banget yaampun, dia mau curhat aja aku rela ghosting dunia.",neutral,sad,salah,0.000458,0.000198,0.000228,0.000206,0.000479,0.998431
+147,"kelas gue ya gitu deh kayak kelas biasa, sesi a ribut bgt tp sesi b nya sepi bgt huhu hobinya ngevlog dikelas apa aja kalau ada kegiatan selalu dibikin vlog",neutral,neutral,benar,0.000144,0.000251,0.000618,0.000506,0.998043,0.000439
+148,"bukan cinta atau suka tapi lebih ke persaudaran yang sempat terjalin jangan sampai lepas begitu saja, saya masih mengingatmu dan tak akan lupa kebaikanmu ku tunggu di salatiga. meskipun ga pernah kontaka""an semoga kamu baca ini ya",neutral,neutral,benar,0.000461,0.002926,0.029868,0.350608,0.60698,0.009158
+149,"pagi pagi buka twt langsung dapet kabar baik, jimin udah negatif dan tinggal pemulihan pasca operasi. seneng banget aku tuh, udah lega rasanya. terus jaga kesehatan ya baby mochi",joy,joy,benar,0.000228,0.001059,0.996554,0.00081,0.000905,0.000444
+150,"rada kaget ngeliat hasil semester kemarin, tapi ya mari tingkatin lagi di semester sekarang",fear,fear,benar,0.000709,0.85008,0.00273,0.000616,0.144582,0.001284
+151,"cr7: kenapa sedih banget tampaknya kau adekku? elanga: iya bang, mo gimana lagi ga sedih, lha wong abang kesayanganku, si bang anthony martial pergi. cr7: stress.",sad,sad,benar,0.066318,0.008305,0.001348,0.001614,0.035951,0.886463
+152,"pagi neng, semangat sekolahnya",joy,joy,benar,0.000861,0.00081,0.965655,0.001645,0.030145,0.000884
+153,"malu sama oc sendiri pengen sih kykny juga lebih santuy drpd fandom police tapi gak kesampean, sedihhh",sad,sad,benar,0.000928,0.000851,0.000116,0.000552,0.000115,0.997438
+154,semangat ya kak ;3 pasti bisa ;3,joy,joy,benar,0.000254,0.000284,0.994946,0.000336,0.003779,0.000401
+155,eh ini banyak idol yang habis kena c word udh selesai loh. ini ga ada kabar sama sekali helloo??,neutral,neutral,benar,0.001891,0.011767,0.046302,0.001534,0.930914,0.007592
+156,"mari thn 2024 semua bangsa ini pilih pks, agar negara indonesia bisa seperti syiria, irak, yaman, iran, afganisthan, krn sbg bgs indonesia bosan kan..?? klau adem ayem saja. khan bahagia klau lagi bercinta sebelah kita bom meledak, truss ada yg jual anak gadis kita bisa beli..? idiot",anger,anger,benar,0.995489,0.00015,0.000824,0.000311,0.002297,0.000929
+157,biasa didamel teh demi menafkahi diri sendiri,neutral,neutral,benar,0.000159,0.000185,0.000231,0.000213,0.997594,0.001619
+158,"pagi-pagi ada kabar baik kalo jimin sudah sembuh, dan tinggal menjalani masa pemulihan doang. alhamdulillah, sehat-sehat terus jimin!",joy,joy,benar,0.000215,0.000324,0.997378,0.000611,0.001319,0.000153
+159,"yang biasanya pendiem banget, kalo tiba-tiba oversharing itu kadang suka ngga kekontrol, terus akhirnya nyesel udah cerita jadinya takutan",fear,sad,salah,0.001619,0.002746,0.000116,0.00136,0.000597,0.993562
+160,penontoon kok sepi sih? tarak tarak tass,sad,neutral,salah,0.000469,0.000268,0.000291,0.000249,0.996829,0.001893
+161,"alhamdulillah..12 set lagi pagi ini dgn nafas ngos..ngossan..sebab kata adinda melawan si umi hrs dgn olah raga, istirahat cukup dan makan enak, ya kan,",neutral,joy,salah,0.003273,0.0013,0.890061,0.000564,0.100645,0.004156
+162,hidupnya dari bangun tidur sampai tidur kembali diatur oleh sang ibu yang percaya apa yang dilakukannya adalah untuk kebaikan. samidare tumbuh besar menjadi kurang berekspresi. namun untuk menyalurkan idenya dia memiliki hobi membuat puisi. setidaknya ada yang membuatnya bahagia,neutral,neutral,benar,0.000575,0.000459,0.112216,0.005161,0.879207,0.002382
+163,menghindari perzinahan kok poligami sih tolol banget goblokkkkk. makanya titit nya gausah gatel liat perempuan tetangga.,anger,anger,benar,0.998486,0.00016,0.000493,0.000202,0.000232,0.000428
+164,eh ini judul kartunnya apa sih kak kalau boleh tauu? aku suka banget nontonnya,love,love,benar,0.000457,0.001127,0.010505,0.987118,0.000545,0.000248
+165,min mending pc nya dibanyakin deh supaya kejadian yg merugikan ga terjadi lg. kontrak dgn dreamies nya setahun kan? nah banyakin pc nct dream nya selama setahun ini. supaya kita2 kebagian semua. sedih sih ga dpt2 photocardnya,sad,sad,benar,0.001381,0.000321,0.000156,0.000352,0.000262,0.997527
+166,rambutnya lucu banget mbaa suka bgt,love,love,benar,0.00039,0.000537,0.001095,0.997327,0.000329,0.000321
+167,anak susah makan? kurus? bunda jgn sedih. mrpro atasi msalah gngguan susah mkan order: wa 085799289494 bbm:d19cb7a3,neutral,neutral,benar,0.000209,0.000345,0.000673,0.000276,0.997933,0.000564
+168,"imam al-barbahari rahimahullah: jika engkau melihat seseorang duduk bersama ahli bidaah, ingatkan dan beri tahu dia. jika ia masih saja duduk bersama ahli bidaah setelah mengetahuinya, jauhilah dia karena sesungguhnya dia adalah pengikut hawa nafsu syarhus sunnah 144/121",neutral,neutral,benar,0.001695,0.00076,0.001614,0.001476,0.989205,0.00525
+169,"semoga cepat sembuh pak,, salam untuk keluarga besar. tetap semangat,,",joy,joy,benar,0.000243,0.000257,0.993555,0.000435,0.005291,0.00022
+170,",, ayok semangat jaga kesehatan maka minum istirahat teratur dan asupan yg bergizi jgn lupa selalu bersyukur dan berdoa setiap saat alhamdulillah aamiin yaa allah yaa rabbal alamin,keren nih pak mentri bumn erick thohir semangat sehat pak,",joy,joy,benar,0.000211,0.00024,0.996269,0.000505,0.002612,0.000164
+171,"ngga suka jeruk tapi nggapapa deh, menyiksa banget sariawan",sad,sad,benar,0.043642,0.126345,0.00226,0.00626,0.00243,0.819062
+172,"scorpio, asmara: jika sudah punya kekasih, maka perlu kesetiaan dan perasaan cinta yang tinggi, jangan suka bermain api.",neutral,neutral,benar,0.002498,0.003482,0.009295,0.12214,0.861174,0.001411
+173,"mau genre apapun, kalo ceritanya bikin sedih aku pasti nangis. ini tadi aku nangisin zombie di all of us are dead :)",sad,sad,benar,0.000703,0.000758,0.087637,0.005806,0.004302,0.900795
+174,marah kat diri sendiri,anger,anger,benar,0.996145,0.000227,0.000237,0.000242,0.000239,0.002909
+175,lihat endingnya saja..,neutral,neutral,benar,0.000351,0.000229,0.000144,0.000401,0.996251,0.002625
+176,haii po di mirfa yuk dp 100k bookslot 50k aja dicicil santai dom tangerang bisa shopee all payment,neutral,neutral,benar,0.000152,0.000215,0.000218,0.000227,0.998858,0.000331
+177,wkwkwk lu sih tolol,joy,anger,salah,0.989622,0.000189,0.008425,0.000657,0.000394,0.000712
+178,"ya allah ya balik atuh, sepi gada kakak",sad,sad,benar,0.001126,0.000476,0.000311,0.000394,0.007663,0.99003
+179,"12 tahun lebih bareng terus, gimana ga sedih pas ditinggalin",sad,sad,benar,0.000884,0.000457,0.001589,0.000613,0.03479,0.961667
+180,pagi yg cerah dapet kabar baik dari bighit,joy,joy,benar,0.000185,0.000246,0.997458,0.00043,0.001482,0.0002
+181,wkkw ribet banget. udah paham kok di paksain jadi tolol gak paham. hadeh,anger,anger,benar,0.998064,0.000182,0.000747,0.000247,0.000109,0.000651
+182,"wta, kalo gini gimana biar kaya normal lagi? money!",neutral,joy,salah,0.035841,0.000806,0.933424,0.001926,0.02748,0.000523
+183,but again aku ga registrasi beneran cuma stop di situ aja soalnya takut kualat kan udh dibilangin yg gap registrasinya tgl 14 hehe dah gitu aja,fear,fear,benar,0.000218,0.99816,0.001015,0.00022,0.000262,0.000125
+184,serius? takut salah info,fear,fear,benar,0.000248,0.997705,0.001192,0.00027,0.000485,1e-04
+185,"jika istrimu membuatmu kesal sekali lagi, tahan sabarmu lagi. jangan pukul dia. kalo memang sudah di batas kesabaranmu, kembalikan dia pada saya. saya siap untuk menjadi satu-satunya lelaki yang mencintai dia sekali lagi.""",neutral,neutral,benar,0.001723,0.000617,0.00577,0.004224,0.985803,0.001864
+186,"kayanya dlu gua suka honeystar deh, udh lama banget ga makan cereal",neutral,love,salah,0.000287,0.000485,0.002102,0.99638,0.000423,0.000323
+187,lg marah? wkwk,neutral,joy,salah,0.014667,0.002346,0.962146,0.001116,0.019269,0.000457
+188,jelas agar orang ngga takut sama tni..,neutral,neutral,benar,0.00329,0.011612,0.002085,0.001044,0.981477,0.000491
+189,suka banget,love,love,benar,0.000514,0.000549,0.000913,0.997252,0.000336,0.000436
+190,segerr..selamat pagi sabtu basah sabtu ceria..yuks ngeroom ..,joy,joy,benar,0.000343,0.000239,0.997151,0.000654,0.001381,0.000232
+191,"oh jadi gitu ya army harus banget wajib banget suka semuanya, padahal setiap orang punya kriteria idolanya masing masing mengejutkan ya",love,love,benar,0.000503,0.001093,0.002859,0.99375,0.001449,0.000345
+192,"ketika air aki sudah terlihat berada di dawah batas normal, segeralah beli air aki yang di bengkel-bengkel terdekat.",neutral,neutral,benar,0.000123,0.000131,0.000307,0.00037,0.998623,0.000445
+193,aduhh butuh roll film yg ready stock fdi sini:( takut gak sampe ntar sebelum hari sabtu huee,fear,fear,benar,0.000235,0.997024,0.001921,0.000451,0.00018,0.000189
+194,"kalau gak punya siapa2 sih bodoamat ya, adanya tl sepi sih join agency wkwk",neutral,sad,salah,0.000878,0.004249,0.019129,0.000746,0.099572,0.875426
+195,"sederhana saja kami sadar bagi rakyat biasa, ""yang berjuang kalah dengan yang beruang""",neutral,neutral,benar,0.000167,0.000102,0.0002,0.00022,0.998419,0.000892
+196,"kadang aku kalau lagi mode reader suka dm authornya apalagi kalau alurnya bagus. sayang gitu kalau puebinya acak2an. tp sekarang udah nggak sih, kalau diminta aja ngasih krisannya. sempet ada yg marah2 dulu di wp gara2 readernya ngoreksi tulisan dia, padahal bahasanya sopan2",neutral,love,salah,0.000428,0.003247,0.002215,0.9679,0.005525,0.020685
+197,loh aq aja bisa nangis lagi pas scene ini. nyampe bngt. selama ada irvan sakit sampe meninggoy dan full jessy nangis spy nyampe sedihnya ke pononton. tapj aq kok ga bisa ikutan sedih. cuma pas andin sesengukan di makam itu aq sempet ikutan sedih.,sad,sad,benar,0.000273,0.000161,0.000122,0.000313,0.000388,0.998743
+198,"dengerin kata abang , dulu abang umur 19 tahun bisa dapet piala fa. kalo ade gagal gpp semangat perjalanan masih panjang tapi abang pesen jangan kaya si kayu ijo itu yak!!",neutral,joy,salah,0.001378,0.000482,0.991286,0.000565,0.006192,9.8e-05
+199,ngeri brodi kapal sebelah,fear,fear,benar,0.00021,0.998498,0.00066,0.000193,0.000216,0.000224
+200,kayaknya ini udah lama bangt gue nggak marah-marah abis baca ff..,anger,joy,salah,0.000871,0.002676,0.767752,0.002399,0.223429,0.002874
+201,"iya, mau kelarin! suka banget sama adaptasinya karena kebetulan director fav gue wes anderson, tapi belum sempet. pake kotep gitu emang nanti rapih? haha semangat. bener juga makasih idenya! kamu biasanya journaling tentang apa?",love,joy,salah,0.000918,0.001579,0.680846,0.314773,0.001578,0.000306
+202,"kalo pasangannya tau, bakal marah nggak ya?",anger,neutral,salah,0.015026,0.027321,0.010733,0.003871,0.942642,0.000407
+203,"wkwkkw malu bat anjg, bilang kangen kangen tapi gada yang peduli",fear,fear,benar,0.003176,0.509737,0.473275,0.009713,0.00279,0.001309
+204,"schapp! pendaftaran ut bisa lewat snm ga sih? trivia: pada statistika inferensial, distribusi normal disebut juga distribusi gauss.",neutral,neutral,benar,0.00018,0.000955,0.002622,0.000374,0.995705,0.000164
+205,sedih:(,sad,sad,benar,0.000509,0.000152,0.000123,0.000475,0.000241,0.9985
+206,"pagi"" ujaann enak bgt buat tidur",joy,joy,benar,0.000279,0.000315,0.995817,0.000456,0.002883,0.00025
+207,guru gue campur campur aksennya anjir.. suka kudu teliti banget liattin gerak bibirnya t_t,anger,love,salah,0.034968,0.319467,0.00547,0.614586,0.021953,0.003556
+208,belum sarapan sih.. ini lagi ujan indomie soto plus telur enak kali ya,neutral,joy,salah,0.00043,0.001779,0.913507,0.00046,0.083001,0.000823
+209,suka banget enak keras2 alot,love,love,benar,0.00073,0.000411,0.001583,0.996638,0.000404,0.000233
+210,jd malu trims,fear,fear,benar,0.009667,0.864686,0.046913,0.000642,0.076595,0.001496
+211,tetap mendukung walau sering kecewa. -fans mu,neutral,neutral,benar,0.001938,0.001457,0.310316,0.094734,0.578616,0.01294
+212,"km luarnya klo ada mbak?as kebersihannya enak jd ada yg bersihin tiap minggunya. yaa krn bareng2 jd kurang privasi aja km dalemnya privasi terjaga, kl mlm ga usah keluar kmr. kl kamarnya kecil jd lembab, rawan binatang2 kecil, bau huhu (klo g rajin bersihin ya)",fear,fear,benar,0.004221,0.723896,0.042737,0.005543,0.216929,0.006673
+213,emang bener bangsat,anger,anger,benar,0.998149,0.000109,0.000765,0.000273,0.000221,0.000483
+214,"soale takut ada yg macem macem, kalo bawa temen kan seenggaknya ada yg bisa bantuin.",fear,fear,benar,0.000254,0.99786,0.001178,0.000313,0.000282,0.000114
+215,"anjing kaget, typing lo minta di tabok apa gimana?",anger,fear,salah,0.005253,0.991406,0.001333,0.00025,0.001587,0.000171
+216,orang bodoh bisa berbahagia dengan kebodohnya,neutral,neutral,benar,0.203877,0.000727,0.005633,0.001175,0.776974,0.011615
+217,heran banget langganan luka kena pager kosan kalo mau mudik hari hari biasa (alhamdulillahnya) gaperna padahal,neutral,fear,salah,0.080264,0.886837,0.004329,0.000718,0.0228,0.005052
+218,"semangat buat hari ini, have a great day",joy,joy,benar,0.000953,0.000674,0.971741,0.002005,0.023533,0.001095
+219,malu woiiiiiiiii,fear,fear,benar,0.000694,0.995728,0.002163,0.000699,0.000301,0.000415
+220,sudah biasa,neutral,neutral,benar,0.000194,0.000291,0.000252,0.000185,0.998802,0.000276
+221,lagian sih kemarin siapa sih yg milih ini gubernurr ???? wong dudul koyok ngene .,anger,neutral,salah,0.092302,0.012328,0.076446,0.001015,0.816276,0.001632
+222,"lucu banget kuenya bentuk chikin hidup amen makasih banyak lis, kamu juga ya sukses terus karirnya. waduh dikasih salonpas tau aja aku suka encok kalau dance huft. makasih banyak lisa",love,love,benar,0.000359,0.000819,0.014119,0.984045,0.000407,0.000252
+223,oh gitu ya? kalau w mah dr awal w masa bodoh dg corences w ga minta ya tp kalau w mati dibunuh dia w ora urus berarti itu emang suratan takdir w sampai skrg aja w anti vaksin kq dr awal w anggap corences itu sama dgn flu kalau w ada gejala cukup w menjauhi org aja,anger,anger,benar,0.997175,0.000554,0.00058,0.000185,0.001246,0.00026
+224,masa bodoh sama virus maksudnya,neutral,anger,salah,0.99845,0.000143,0.000594,0.000171,0.000265,0.000378
+225,aku sedih nder:(,sad,sad,benar,0.00035,0.000205,0.000121,0.000403,0.000217,0.998704
+226,weh takut limit,fear,fear,benar,0.000329,0.998161,0.000861,0.000285,0.000254,0.00011
+227,"maklum mereka sdh pada gila semua .. gila cari untung untuk pindah ibu kota gila cari untung dengan uang pasokan aseng gila cari untung dengan akhir masa jabatan lalu sama sama rampok nkri, bangsat..",anger,anger,benar,0.998674,0.000136,0.000496,0.000187,0.000155,0.000351
+228,"saya pernah resign, dan memutuskan untuk berbisnis, setelah saya resign, saya tetap bangun pagi dan pakai kemeja, trus nongkrong kerja di cafe sampai sore, agar tetap terlihat bekerja semua itu saya lakukan agar ibu dan bapak saya tidak khawatir dengan keadaan saya .. cukup menyedihkan",sad,sad,benar,0.001187,0.000284,0.000263,0.00031,0.00251,0.995446
+229,niat mau bikin 13112th1)4y tvv1130n tertahan karna lagi bimbang ragu,fear,fear,benar,0.000165,0.996553,0.000331,0.000195,0.001319,0.001438
+230,"denger kata, foto-in satu-satu mukanya. dan yang bilang jendral bintang 4, mantang pangkostrad. warga kehormatan kopassus dan tentunya pimpinan tertinggi angkatan darat. ngeri bos..wkwk",fear,fear,benar,0.000529,0.991779,0.006408,0.000593,0.000484,0.000208
+231,siap huaa takut loh aku,fear,fear,benar,0.000317,0.996808,0.001887,0.000367,0.000506,0.000114
+232,"terimakasih allah, terimakasih abah. skrg ni abah tak pernah pun salahkan mimi dah kalau porch sepah sbb kucing dan monyet, tak marah mimi kalau tak masak sbb abah akan tolong masak perubahan ni sejak kitaorg kena ujian covid raya lepas, abah masak nasi lemak hybrid nasi ayam",joy,joy,benar,0.000932,0.000839,0.829513,0.002406,0.165913,0.000396
+233,bahagia melihat tanda2 kehidupan,joy,joy,benar,0.000253,0.000405,0.982282,0.000501,0.016254,0.000305
+234,pangeran kodok sama siapa ya dulu? ya allah dulu suka banget sama ni sinetron,love,love,benar,0.000326,0.001434,0.001696,0.995332,0.000808,0.000404
+235,"bangsat orang yg suka minjem duit pas ditagih"" malah lari gausa dikasi ampun",anger,anger,benar,0.998128,0.000172,0.000767,0.000327,0.000311,0.000295
+236,malu tapi,fear,fear,benar,0.00037,0.998037,0.000811,0.000256,0.000373,0.000152
+237,bo** tuh apa ya?? boring? bodoh?,neutral,anger,salah,0.998347,0.000253,0.000735,0.000186,0.000311,0.000167
+238,semangat dipagi hari,joy,joy,benar,0.000305,0.00031,0.992996,0.000369,0.005434,0.000586
+239,ga enak bgt bangun bangun badan panass:(,sad,sad,benar,0.002282,0.044471,0.000878,0.00117,0.000361,0.950838
+240,"percaya banget, soalnya mamaku cakep banget.. terus sampe skrg aja suka ada bapak2 genit (huek) yang godain mamakku..",neutral,love,salah,0.001106,0.003055,0.006106,0.988043,0.001212,0.000478
+241,takut gua dicium macan pendekar biru!,fear,fear,benar,0.000536,0.997497,0.001299,0.000342,0.000223,0.000103
+242,"gue paling suka romansa sama jolly, wanginya manis tapi pas. kalo yg manis banget itu charming, soft tapi manis banget. kalo pengen gak terlalu manis bisa coba yg fantasia. kalo freshy aroma manisnya beda, gak soft gitu manisnya lebih ke nyegerin. this is my opinion.",joy,love,salah,0.000257,0.000738,0.007957,0.98913,0.001478,0.00044
+243,ihh sedih bgtt,sad,sad,benar,0.000583,0.00015,0.000174,0.000447,0.000238,0.998407
+244,kok marah,neutral,anger,salah,0.997241,0.000409,0.001162,0.000282,0.000706,0.000201
+245,"iya kan? mana kadang ada yang out of context banget deh replynya. kalau si adi ini kayaknya agak ngegas orangnya, nggak kayak si audsun yang somewhat terkesan lebih chill? nah, tapi si audsun nih suka ngereply random banget dah. tapi eh jangan-jangan mereka berdua temanan..?",neutral,love,salah,0.000319,0.001533,0.001814,0.993794,0.002086,0.000454
+246,kalo ada orang mukanya murung fix fans mu,neutral,neutral,benar,0.000285,0.000203,0.001951,0.00036,0.990249,0.006952
+247,rata² 84 milih unpad keperawatan cih wkwk terlalu nekat abis klo milih jurusan yg sepi peminat takut salah jurusan.. gpp la cb aja msh ada pmdp poltekkes semoga sy lolos pmdp poltekkes kep bogor / keb bogor aamin,neutral,fear,salah,0.000258,0.979717,0.014376,0.000917,0.004583,0.000149
+248,aku buncit dan pacarku malah suka banget. katanya gemesin. dia suka cubit2 perutku kalo lagi motoran,joy,love,salah,0.000801,0.002694,0.002545,0.992089,0.001419,0.000452
+249,bodoh punya orang ! aku doakan makanan yg kau beli jatuh terburai tanpa sempt kau masuk mulut pun. amin,anger,anger,benar,0.996418,0.000487,0.002086,0.000322,0.000387,0.000301
+250,ada dua pengaruh rasa sakit : rasa sakit yang membuatmu kecewa dan rasa sakit yang mengubah dirimu,neutral,neutral,benar,0.00057,0.000232,0.000449,0.00049,0.9936,0.00466
+251,"b aja, karna ada nama kembaran ak si haechan jadinya luar biasa",neutral,neutral,benar,0.000282,0.000463,0.001255,0.000327,0.997495,0.000177
+252,"menteri bumn erick thohir mengajak para warga manfaatkan lahan perumahan mjd lokasi pertanian. erick thohir pun mnggagas program energi tani (et). energi tani brtujuan mmbumikn semangat bertani shingga masyrkt mnghasilkn produk"" pertanian scra mandiri.",neutral,neutral,benar,0.000344,0.000449,0.001587,0.000457,0.996578,0.000586
+253,"rindumu sajak sentuhan. kalimatku pernah pucat pula. sama halnya dengan keriput lengan ibunda; mengelus hangat, sepi kulitku.",sad,love,salah,0.001159,0.002174,0.177485,0.598084,0.074531,0.146567
+254,"fauzan yang mendengarkan kemurkaan sang ayah ketika dirinya mengutarakan mimpinya merasa kecewa. ia pikir, dirinya tak akan disuruh mengikuti ego sang ayah. seperti kakaknya, ronan, yang dipatahkan jua mimpinya untuk menjadi seorang pemusik.",neutral,sad,salah,0.001334,0.000856,0.000346,0.000759,0.005566,0.991138
+255,"hi, pasti lagi nyari jasa un-sus un-lock ya? bisa ke yap | unlock all case 5k / acc | unlock umur 7k / acc | unsus biasa 10k / acc payment dilakukan di akhir a¼ close uns permanen semi perm",neutral,neutral,benar,0.000456,0.000564,0.000277,0.000156,0.998215,0.000332
+256,suka banget makan sate ayam,love,love,benar,0.000444,0.000469,0.001053,0.997267,0.000377,0.00039
+257,si gabisa santai kl pake blush ampe jengkelan,neutral,neutral,benar,0.053996,0.014224,0.006503,0.003305,0.867632,0.05434
+258,"mau bikin thread reason why i am fall in love with 13 guys of seventeen. soalnya ini udah menjurus ke sayang sama mereka, udah bukan suka sebagai idola lagi. 1. mereka talented banget! mereka ini self producing, lagu+lirik : vocal grup terutama uji sbg produser",love,love,benar,0.000291,0.000608,0.001065,0.995892,0.000872,0.001272
+259,"baru bangun tidur, trus ngecek twt trus dapet kabar jimin sembuh tuhh masya allah senengg bangett, langsung senyum2 sepagi ini wkkwk i vote for at the 2022",joy,joy,benar,0.000259,0.000159,0.997107,0.00118,0.001009,0.000287
+260,anjwengg panik dikit ada,fear,fear,benar,0.00059,0.995868,0.002699,0.000307,0.000427,0.000108
+261,"tuhan, semoga istirahatku malam ini kau damaikan, dan pagiku kau indahkan dengan harapan dan semangat baru. aamiin",joy,joy,benar,0.000456,0.000973,0.944834,0.000748,0.05258,0.000409
+262,sepi amat,neutral,sad,salah,0.006954,0.0011,0.000486,0.001179,0.027867,0.962414
+263,"kalo suka lauren layne, samantha chase, boleh banget ngobrol2",neutral,love,salah,0.000359,0.000801,0.007464,0.990535,0.000646,0.000196
+264,"kalau yg berkunjung ke suatu daerah itu spt , , dijamin pasti sepi kerumunan, ga ada satu pun masyarakat yg keluar!! kuncinya jgn yg ke daerah, biar mrk aja yg ke daerah.",neutral,neutral,benar,0.010745,0.001196,0.131869,0.002403,0.853202,0.000585
+265,"gataww y gw happy pagi keekk ngalir aja, semangat rawr mwah lvyu",joy,joy,benar,0.000571,0.000623,0.975911,0.000838,0.021603,0.000455
+266,aku sedih bet,sad,sad,benar,0.000368,0.000229,0.000122,0.000427,0.000213,0.998641
+267,"mjb, tapi baca ini ngakak banget, pura pura kaget :d",joy,joy,benar,0.000446,0.020831,0.974722,0.002451,0.001188,0.000362
+268,"kak, semoga semuanya baik-baik aja yaa, jangan lupa makan yang enak dan dengerin musik yang bikin tenang supaya keadaannya sedikit membaik.. semangat ;33",joy,joy,benar,0.000171,0.00047,0.99573,0.000521,0.00281,0.000298
+269,"untuk comeback kemaren dan adanya hiatus. hiatus untuk mempersiapkan hati lockey biar tidak luka, iya tidak ada luka tapi sakitnya tetap ada. thanks buat member yang lain telah melewati ini, pasti mereka sedih dan sakit juga. udah sampi di sini aja, aku mau lanjut nangis",sad,sad,benar,0.000377,0.000136,0.000313,0.000305,0.00133,0.997539
+270,entah suka banget kalo denger musiknya wagakki band.,joy,love,salah,0.000419,0.000752,0.00181,0.99577,0.000618,0.000631
+271,lu berdua sodaraan tp lg flirty tolol gini aku yg stress,anger,anger,benar,0.97756,0.000441,0.000457,0.000561,0.000171,0.02081
+272,kalau emang mau negakin syariat jangan setengah2 dan yang enak aja. orang2 kayak gini yang bikin citra poligami buruk dimata orang2. banyak orang jadi nganggap poligami karna sangean doang. bikin emosi,anger,anger,benar,0.998721,0.000137,0.000255,0.000252,0.000189,0.000446
+273,acc real sepi? yuk join. admin member baik hati dan tidak sombong'-')b,neutral,neutral,benar,0.000337,0.000204,0.001228,0.000361,0.996118,0.001752
+274,"wkwkww kadang mo ngelarang nyanyi dia nya dah kepede en dlasal bunyi aja , asbun.. dan bahagia buat dia",joy,joy,benar,0.000394,0.000172,0.996966,0.000967,0.001346,0.000154
+275,ternyata abang masih inget dirikyuu jadi pengen malu akyuu,joy,joy,benar,0.000572,0.096336,0.889355,0.010104,0.002657,0.000976
+276,"gue ngga sakit atau sedih gara"" foto itu sih,gue percaya sama bw siapa pun kapal mereka di series mereka bakalan always together, cuma gue sedih gara"" komen yg ngedrag w, sama ngebandingin momen bw sama kapal sebelah, yg jelas"" bedahnya tuh jau banget dan ngga sama",sad,sad,benar,0.001035,0.000262,0.000119,0.000365,0.000911,0.997309
+277,anjayy lebih enak itu sih daripada bagas,joy,joy,benar,0.000295,0.00024,0.996321,0.000618,0.002248,0.000279
+278,"thank you! lagi kangen banget sama exo. btw ceritanyaa sama banget suka exo dari kyungsoo huhu! doain ya semoga ada rezeki, mau ikut konser juga",love,love,benar,0.000183,0.001025,0.012548,0.98521,0.000593,0.000441
+279,dan juga suka kasih something biar kamu bisa seneng kalau pacaran sama aku atau maybe nanti aku jd abang kamu bisaa. untuk avail nya aku hari ini bisa kok kalau tertarik langsung check atau dm ke agensi aku,love,love,benar,0.001464,0.008989,0.015717,0.782346,0.190602,0.000883
+280,done bismilah makasih giveawaynya kak semoga sehat selalu panjang umur dan banyak rezekinya amin jangan lupa istirahat dan jaga kesehatan ya kak mau jeno ecan jga gapapa kak yang penting di kasih semuanya suka kak,love,love,benar,0.000298,0.000538,0.018194,0.979863,0.000788,0.00032
+281,santai din,neutral,neutral,benar,0.001623,0.000344,0.004497,0.000521,0.980067,0.012948
+282,both aje dah agar kau puas dan bahagia t__t,sad,joy,salah,0.003144,0.000347,0.987237,0.000753,0.007989,0.00053
+283,"fess ini es krim enak bangett tpi kok skrg susah ya carinya, sender sedih ni",sad,sad,benar,0.000536,0.000175,0.000159,0.000383,0.000255,0.998493
+284,"usaha banget cari duit.. btw yg jajan di kantor ku suka gitu pas misal gak masuk apa gk jajan maksa gitu nitip2in jajan .. akhir nya besok nya tak bilangin .. ""besok2 jangan gitu ya.. soalnya emang lagi gk pengn jajan.. """,neutral,anger,salah,0.856554,0.076545,0.01091,0.010867,0.038884,0.00624
+285,baru saja mengirim foto kantor badan pertanahan parepare,neutral,neutral,benar,0.000186,0.000199,0.000232,0.000227,0.997373,0.001783
+286,"untuk meraih sukses, kita perlu motivasi kuat! namun untuk bahagia, kita bisa menikmatinya justru saat istirahat & bersyukur. (anonim)",neutral,joy,salah,0.001182,0.000497,0.879138,0.005053,0.113752,0.000377
+287,wuihh luar biasa,joy,joy,benar,0.001201,0.000679,0.93174,0.001497,0.06453,0.000353
+288,"ihh pdhal enak yang beras merahh, malah diganti, syeddih",sad,anger,salah,0.98811,0.000668,0.006268,0.000466,0.003005,0.001483
+289,"kata2 motivasi dari ibuku buat aku gak ada yang namanya hidup itu bahagia terus, jadi kalo ada masalah itu udah lumrah. jadi adek jangan sedih lama lama karena hari ini baru dapet musalah, gak papa yang penting kita sabar dan tetap bersyukur pasti bisa ngelewatinnyaa",neutral,neutral,benar,0.002743,0.001066,0.213309,0.003013,0.778729,0.001139
+290,"dikepung, dikejar2, ditangkapi, ditakut-takut i.",fear,fear,benar,0.000324,0.997117,0.000927,0.00035,0.001142,0.000139
+291,mula murung pastu tak murung dah hehe,joy,sad,salah,0.000265,0.000148,0.000212,0.000311,0.000837,0.998227
+292,"duhh alus banget masnya pas ngomong ""soon guys, soon"" heheh suka",love,love,benar,0.000368,0.000362,0.001928,0.996428,0.000621,0.000292
+293,"kadang"" suka bingung ama cewe yg nyari sugar daddy pengennya yang baik,tulus,pengertian giliran di apa""in gamau ya itu bapak lu kan ada tolol kalo konteksnya sama",anger,anger,benar,0.997901,0.000499,0.000283,0.000576,0.000119,0.000623
+294,"mimpi pergi bareng ma papuy vespaam, pulkam nek mobil, hft ternyata suka rindu juga",love,love,benar,0.000435,0.000527,0.001321,0.996257,0.000817,0.000643
+295,makin suka sama dia abis nonton one spring night gua jadi banyangin kalo di kehidupa asli nya junghaein itu emg seromantis dan sayang bgt sama pasangan dia,love,love,benar,0.000254,0.000534,0.001444,0.995892,0.000798,0.001078
+296,disini sepi banget,neutral,sad,salah,0.000461,0.000159,0.000119,0.000416,0.001293,0.997551
+297,"assalammualaikum wr. wb jangan lupa bahagia di pagi ini, nikmati kopi meski kopi itu pahit sambil dengarkan musik classic rock bila engkau izinkan hengky supit cover by:obay kusut",neutral,neutral,benar,0.000598,0.000684,0.297111,0.002173,0.688111,0.011323
+298,kak vil cepet sembuh semangat recoverynya biar bisa nyusul jimin sembuh jugaa!,joy,joy,benar,0.000266,0.000329,0.9967,0.000281,0.002199,0.000225
+299,"in family your trust (2018) terlihat harmonis belum tentu sebuah keluarga akan baik baik saja. meninggalnya sang kakek membuat sebuah keluarga besar hancur, hingga membuat pembunuhan berantai(?). lantas siapa dalang dari perpecahan ini?",neutral,neutral,benar,0.001943,0.000438,0.004124,0.000284,0.990962,0.00225
+300,"orang yang suka berkata jujur mendapatkan tiga hal, : kepercayaan, cinta, dan rasa hormat",neutral,neutral,benar,0.00023,0.000286,0.001619,0.002798,0.99473,0.000336
+301,"pesan semangat mangkalnya, unnie!",joy,joy,benar,0.000269,0.000246,0.996348,0.000557,0.002423,0.000157
+302,sesiapa yang membuat ibu dan bapaknya gembira (memberi keridhoan) maka sesungguhnya ia mendapat ridho allah s.w.t. (hadis riwayat bukhari) perjuangan penerapan syariah ..,neutral,neutral,benar,0.000623,0.000182,0.002235,0.000416,0.996052,0.000492
+303,jangan sedih dong karina,sad,neutral,salah,0.001542,0.000263,0.002011,0.001272,0.948683,0.046228
+304,itu lengkong bego,anger,anger,benar,0.996938,9.6e-05,0.000565,0.000251,0.000736,0.001413
+305,ni sume sbb rakyat bodoh!! pi pilih lagi org yg menyusahkan rakyat tu watpe?? asal melayu isle tu betul la?? hanggok hang!,anger,anger,benar,0.998154,0.000132,0.000862,0.00024,0.000206,0.000406
+306,semangat snmptn,joy,joy,benar,0.00027,0.000314,0.993416,0.000328,0.005137,0.000534
+307,"jadi inget author yang ngedrama dulu, eh gila gue ikutin banget hahah. karena karya nya sih sebenernya makanya gue suka.",love,love,benar,0.000362,0.000632,0.002611,0.995651,0.000387,0.000358
+308,makasih nokaav bahagia selalu juga,joy,joy,benar,0.000176,0.000261,0.99772,0.000325,0.001321,0.000198
+309,malu ah,fear,fear,benar,0.000661,0.997282,0.000915,0.000325,0.000614,0.000203
+310,"engga dendam, cuma diotak mikir kok bisa kaya gini?",neutral,neutral,benar,0.067157,0.002451,0.029239,0.002694,0.896797,0.001662
+311,"idih nuning kabur dari space ka ciba .,, takut yah",fear,fear,benar,0.000259,0.998129,0.000939,0.000334,0.000184,0.000154
+312,"sedih juga sih, sebenarnya mungkin mrk masih punya rasa bersalah maki2 ulama kcuali pki asli tp krn ekonomi sengaja di rontokkan, drpd mencuri di gebuk dan dibakar org sekampung, pdhl perut lapar smoga yg masih punya iman, cepat nyadar",sad,sad,benar,0.001565,0.000186,0.000191,0.000354,0.00035,0.997354
+313,"gunakan syukur ketika kamu dicintai, dan gunakan sabar ketika kamu dibenci. jangan ada sesal, jangan ada sebal.",neutral,neutral,benar,0.003776,0.000343,0.00198,0.001017,0.992269,0.000615
+314,"jangan pernah merasa sedih dikala sendiri, coba lihat kelangit, mataharipun selalu sendiri tapi tetap memberikan cahaya sin",neutral,neutral,benar,0.000411,0.000165,0.0018,0.000754,0.99405,0.00282
+315,"ini sepi bgtt.. pada di fb semua yakk, gw juga sih td bisa²nya bangun tidur yang dicek fb dulu",sad,sad,benar,0.006097,0.002849,0.001294,0.001169,0.408291,0.580298
+316,"beuuhh, rambo semua modelnya nihh.. pantess dianggap saudaraa..(ngeri kalii maksudnya)..",fear,fear,benar,0.000549,0.986429,0.010937,0.001083,0.000395,0.000608
+317,pengen banget punya kerjaan yang santai bisa sambil jalan jalan tapi gaji tetep oke,neutral,love,salah,0.000818,0.00054,0.007386,0.989304,0.001281,0.000672
+318,"yaallah rumah impian gue banget, ga besar tapi ga kecil banget. suka banget ih, adem banget keliatannya :(",love,love,benar,0.000392,0.000955,0.002487,0.995089,0.000517,0.00056
+319,"sebagian wanita suka banget dg kalimat yg diucapkan oleh pasangannya. salah satu kalimat itu adalah "" yank, sini aku checkout kan sopimu""",love,love,benar,0.000472,0.000736,0.002457,0.993357,0.002596,0.000382
+320,tiba2 tidur bangun2 terus. tiba2 gak enak pikirannya. tiba2 pengen nangis tp ndak tau sebabnya. yok kompromi yok,sad,anger,salah,0.58584,0.371656,0.00343,0.001218,0.008622,0.029235
+321,[+] enak banget kalo gerimis gini alun2 sepi jadi bisa dikit2 buka masker [-] gerimis,neutral,joy,salah,0.000277,0.000391,0.989926,0.00075,0.007629,0.001028
+322,"kdm ahjussi ini tuh ganteng banget walau suka dapet karakter nyebelin, jarang banget ada yang bahas dia disini huhu.",love,love,benar,0.000762,0.002034,0.006279,0.98412,0.006134,0.000671
+323,"ruhut kader terbaik dlm hal menjilat..bego di pelihara, ga punya urat malu",anger,anger,benar,0.998296,0.000141,0.000443,0.000227,0.000502,0.000392
+324,"ijab qobul jagalah anaku spt engkau jaga ibumu, sayangi dia, cintai dia dan bimbing dia di jalan yg benar. bila engkau bosan jgn tinggalkan dia sendiri, bila marah jgn kau sakiti, kembalikan saja padaku pada keluargaku, selama aq masih hidup pasti ku terima kembali. kata bpk",neutral,neutral,benar,0.004947,0.000338,0.001598,0.000703,0.991388,0.001026
+325,"hii ayaa, semangat ya buat hari inii, have a great day ;33",joy,joy,benar,0.000199,0.000338,0.995701,0.000612,0.002791,0.000358
+326,"lah ada ahah, aku kira orang biasa pas lewat gasadar, makasi judith uwu",joy,neutral,salah,0.000268,0.000231,0.000307,0.000204,0.99882,0.000169
+327,level ketika pms lu bukan nahan marah lagi atau bt tapi nahan y,neutral,neutral,benar,0.031833,0.000959,0.001389,0.000544,0.960776,0.004498
+328,halahh cuma bisa memenangkan pilkada lewat isu sara saja kok bangga.trus kerja nyatanya yang pling kelihatan adalah klewar klewer berkata kata.tapi buktinya 0% seperti rumah dp0%,neutral,anger,salah,0.800257,0.004282,0.02187,0.003042,0.168399,0.002149
+329,"oke, kak wulan. sama-sama ya. beyar senang mendengar kabar baiknya. selamat menikmati layanan indihome-nya kembali dan selamat berakhir pekan :) -beyar",neutral,joy,salah,0.00011,0.000254,0.997077,0.00066,0.001743,0.000156
+330,"sebagai anak perempuan bapak yang suka bangun siang terus dibangunginnya karena perkara disuruh makan aja, gak relate kalau harus berjuang sendirian demi laki-laki. aku dicintai begitu penuh sama cinta pertamaku :d",love,love,benar,0.000832,0.000829,0.001461,0.994067,0.000683,0.002129
+331,pgn ketawa gue klo lu emosi,joy,anger,salah,0.998418,0.000489,0.000402,0.00017,0.000259,0.000261
+332,makasiih.. iya ya ampun kaget bangett,joy,fear,salah,0.000308,0.996721,0.001349,0.000367,0.000288,0.000967
+333,benci bat sama kumpulan ibu ibu,anger,anger,benar,0.998452,0.000101,0.000239,0.000243,0.000318,0.000646
+334,"anjr kesal bgt sm yg suka curi"", semangat ashh smoga lancar jd bisa di td punya si pencuri mana judulny dari yg keren jdi cuman bridge, tree, fragment",anger,anger,benar,0.995936,0.000451,0.001371,0.000833,0.001131,0.000278
+335,"semut aja semangat, masa kamu tidak, semangatttt",joy,neutral,salah,0.004317,0.000965,0.283727,0.001185,0.703605,0.006201
+336,"lah kakak gue yang umur 33 harus manggil gue yang umur 23 apaan anjrit kalo bukan adek? ""oh saya anak tunggal, ada anak perempuan satu lagi punya ayah ibu saya"" gitu? tolol ih.",anger,anger,benar,0.99847,0.000183,0.000473,0.000234,0.000112,0.000529
+337,tolong leon jangan sampe kebawa emosi ya,anger,anger,benar,0.998235,0.000247,0.000559,0.000435,0.00023,0.000296
+338,buset sedih tp wkwk,sad,sad,benar,0.000213,0.000173,0.000188,0.000368,0.000281,0.998777
+339,"tp di kls 11 tuh pling ga suka sm bahasa gw alkwlwl, kek kasar banget beda sm dulu2, ngomong anjrt aja lngsng istighfar",love,anger,salah,0.996906,0.000716,0.00021,0.000361,0.000386,0.001422
+340,iya juga¦ gak ada dia dunia tl sepi,sad,sad,benar,0.000994,0.00083,0.000426,0.000366,0.083223,0.914162
+341,"haha kamuu gemes banget puol, kamu suka dijadiin temen aja kah?",love,love,benar,0.000364,0.000651,0.004959,0.993185,0.00058,0.000262
+342,silky drink yg blue citrus jg enak bgtttt,joy,joy,benar,0.000165,0.000205,0.99745,0.000443,0.001483,0.000254
+343,"pas ketemu, ngak jdi marah, jdi tambah syg hmm",anger,joy,salah,0.01334,0.147829,0.782935,0.006308,0.046426,0.003162
+344,"udah biasa di panggil ibu sekarang, ibu boss",neutral,neutral,benar,0.00276,0.000573,0.002758,0.000608,0.992942,0.000359
+345,takan ada kesempatan kedua jika tahun ini kalian masih bego semua data hasil kaya saya sia sia buat cerdaskan kalian,anger,neutral,salah,0.193527,0.001413,0.004979,0.001124,0.791256,0.007701
+346,"asli ikutan sedih banget denise out, aku suka banget suaranyaa:(",sad,sad,benar,0.000281,0.000461,0.000183,0.003773,0.00039,0.994911
+347,"dulu marah marah, skrg diem aja terus marahnya ke yg dipercaya",anger,neutral,salah,0.196118,0.001566,0.001606,0.001934,0.777177,0.021599
+348,gue suka banget june di sini.,love,love,benar,0.000381,0.000523,0.000813,0.997513,0.000348,0.000421
+349,"kata-kata indah cinta: satu hal yang tak aku suka tentang cinta: semakin aku menyangkalnya, semakin dia membuatku jatuh cinta. betul?",love,love,benar,0.000314,0.001254,0.001853,0.988846,0.003825,0.003907
+350,yah kecewa dak do stiker nyo lagi,sad,sad,benar,0.00161,0.000393,0.000122,0.000464,0.000161,0.99725
+351,"kemarin ada yg menyandingkan bung karno dengan munarman, sekarang giliran haikal ngoceh ttg bung karno. kelihatan terstruktur dan sistematis. ada nuansa adu domba (supaya pdip dan nasionalis lainnya ngamuk). ada pula nuansa mengaburkan sejarah. ngeri..",fear,fear,benar,0.000557,0.99777,0.00092,0.000244,0.000213,0.000295
+352,"hoho ga kokk sunbaenimm, aku tuh baik budimann, cuma emang tingkat hormon isengku tuh diatas batas normal",neutral,neutral,benar,0.00216,0.002205,0.08619,0.002275,0.906936,0.000234
+353,"makanya baca mbak baca. itu disuruh gembira brrti jgn panik. klo panik imun turun. tanya yg ahli, org genbira biar imun bgus apa sebaliknya? bikin kesel aja",anger,anger,benar,0.997392,0.001039,0.000714,0.000246,0.000452,0.000155
+354,"suka banget sama toko ijo, beli barang harga ratusan sampe jutaan ongkirnya ttp 2k doang",love,love,benar,0.001131,0.000552,0.004935,0.987713,0.004665,0.001005
+355,"malu-maluin punya temen kayak lo, idiot!",anger,anger,benar,0.997988,0.000254,0.000719,0.000302,0.000219,0.000518
+356,"nah ini yg gw ksl gw si b aja lah liat si bright sm tu soalnya kek phinong bet tpi yg gw benci klo kek gt suka ngelunjak anjr fans nya mn ngejelek""in iwin lgi trs pasti udh kek berasa real bet pdhl cmn fanservice",anger,anger,benar,0.997596,0.000201,0.000339,0.001022,0.000383,0.000459
+357,"gaiss, boleh saranin aku micellar water untuk skintype normal to dry yang sensitif sama kandungan fragrance ga? terima kasih!!",neutral,joy,salah,0.000606,0.002109,0.972408,0.020965,0.003634,0.000278
+358,"iya tp ga enak badanku keseringan pp, ni lagi nunggu si teteh buat ngerokin.. maklum remaja jompo",sad,sad,benar,0.010412,0.104082,0.019777,0.002647,0.015119,0.847963
+359,gini kan enak,neutral,joy,salah,0.000339,0.000281,0.994345,0.000336,0.004305,0.000395
+360,yg kaca lebih enak menurutku tapi boleh tu dicoba versi kemasan kotaknya~,neutral,joy,salah,0.000166,0.00038,0.993761,0.000819,0.004681,0.000192
+361,sumpah bikin emosi aja pagi pagi,anger,anger,benar,0.998404,0.00012,0.000645,0.000296,0.000194,0.000342
+362,gue baru bangun tidur dan semalem tidur cepat krn g enak badan batuk pilek tau2 bangun denger denis bikin pengumuman kontrak sdh habis makin nambah sakit vine masih diem ampe skrng g keluarin pengumuman juga kah? agensi anehsemoga baik2 saja :(,sad,sad,benar,0.000273,0.001582,0.000179,0.000265,0.001,0.996701
+363,dia pasti ngerasa bersalah banget sama sone dasar agensi bangsat,anger,anger,benar,0.99766,0.000166,0.000319,0.00029,0.000111,0.001455
+364,alhamdulillah jimin ganteng bangun bangun pagi dapat kabar bahagia.,joy,joy,benar,0.000231,0.000233,0.997054,0.000428,0.001837,0.000218
+365,"diselingkuhin mereka belum sampe pacaran sih, tapi main belakang aja. diem diem gitu tapi ga mulus, bego banget mereka pdktnya jadi ketauannya cepet",anger,anger,benar,0.992431,0.000763,0.000382,0.00088,0.00274,0.002805
+366,akuu suka banget,love,love,benar,0.000385,0.00047,0.001073,0.9974,0.000328,0.000344
+367,sekolah itu biasanya ramai tapi ramai karna makhluk tak kasat mata wkwkwk bikin merinding,fear,joy,salah,0.000684,0.194664,0.792802,0.002683,0.003863,0.005303
+368,"kemarin mencoba wedang ronde jago salatiga. memang beda dengan wedang ronde biasa selain isian bolaa"" rondenya yg padat, ada semacam manisan jahe di dalamnya, renyah dan tentu saja nampah pedas jahe perlahana"". mantap",joy,joy,benar,0.00022,0.000245,0.992377,0.001845,0.005057,0.000256
+369,"omg!! finally ada kabar baik pagi ini. jimii syg kuat banget, hebat banget. bangga sama jimii skrg banyak2in istirahat dulu yaa syg! mam yg banyak. jangan capek2. semoga semakin cepet pulih, kesayangan lulls",joy,joy,benar,0.00031,0.000235,0.996712,0.001417,0.001202,0.000123
+370,sedih foto sopinya diapus,sad,sad,benar,0.000302,0.000184,0.000125,0.000458,0.000233,0.998698
+371,"profesor begini, saya resign dari kampus mendingan, bikin malu almameter, kesel",anger,anger,benar,0.998647,0.000238,0.000428,0.000211,0.000176,0.0003
+372,"disini taehyung gak salah sih menurut aing,masalah marah?wajar refleks krna ngelihat jisoo begitu. taehyung juga wajar kan ya lebih fokus ke hanna sementara krna keluarga nya di sna dan kurang fokus ke jisoo,krna kalau kebalik bisa2 ketahuan dong taehyung juga berusaha nanya2kn",neutral,neutral,benar,0.010203,0.00097,0.001552,0.000593,0.986277,0.000405
+373,"jika temen kalian hari ini marah marah, mungkin dia fans mu",neutral,neutral,benar,0.000715,0.000375,0.000963,0.001985,0.995546,0.000417
+374,mbakk.. aku kalo jadi kamu bakalan malu banget sihh coba bikin statement permintaan maaf dulu trus abis itu rest hehe tp semoga ga blunder lagi ya soalnya aku liat tweet kamu akhir2 ini suka blunder,fear,fear,benar,0.003382,0.976425,0.00343,0.00055,0.015844,0.00037
+375,pengen pede buat mens team tp takut jg kesandung wkwk cmn kayany grup neraka sih inimah,fear,fear,benar,0.000219,0.997244,0.001827,0.000348,0.000208,0.000154
+376,"iyaa, apalagi kalau udah yang sakit banget yang susah makan gitu suka minta suapin mama terus kalau tidur harus ditemenin papa juga t__t",sad,sad,benar,0.003579,0.213167,0.001727,0.001916,0.001398,0.778213
+377,konyol og.. ngajak 'panas-panas'-an neng grup chat.. ketemu langsung laah gontok-gontok-an ketok moto sekalian.. tapi bar kui beres ga ono dendam/rasan-rasan.,anger,anger,benar,0.997736,0.000168,0.000928,0.000228,0.000616,0.000324
+378,"gue pernah nih dapet cerita soal begini dari mulut anak cowo langsung, yang diginiin tuh anak cewe yang kebetulan emang gk terlalu di sukain sama anak kelas. walau gue juga gk suka sama nih cewek karena kelakuannya yang begitu tapi keterlaluan banget gue denger ceritanya juga”",anger,anger,benar,0.98379,0.001626,0.0004,0.006795,0.000769,0.006621
+379,baru saja mengirim video,neutral,neutral,benar,0.000384,0.000327,0.000157,0.000293,0.996046,0.002794
+380,sedih kudu ppg dulu,sad,sad,benar,0.000398,0.000209,0.00013,0.000391,0.000219,0.998654
+381,"cukup unsurnya? semoga saja rakyat mengambil pelajaran kedepannya bisa lebih cerdas memilih wakila""nya yg menjunjung tinggi etika dan moral, aamiin",neutral,neutral,benar,0.000157,0.000205,0.000934,0.000154,0.998323,0.000227
+382,nunggu banget nanti malam karena mau lihat konfliknya nunggu banget nanti malem karena mau lihat siapa penulis barunya *biasanya suka muncul tuh di opening,joy,neutral,salah,0.002015,0.087969,0.001697,0.003772,0.899805,0.004743
+383,"goblok bin bodoh. kalau kamu ateis kamu akan memfollow akun2 sains, bukan perasan. bahkam dalam berbohong pun kamu bodoh sekali sekarang ngaku ateis? iya?",anger,anger,benar,0.998475,0.00016,0.000397,0.000207,0.000395,0.000366
+384,baru bangun dapet kabar baik,joy,joy,benar,0.001053,0.002272,0.613448,0.001426,0.377197,0.004604
+385,udah lama ga denger suara denise. jadi pas dia ngecover lagu day6 sedih gue jdi +++++,sad,sad,benar,0.000253,0.000172,0.000121,0.000354,0.000426,0.998674
+386,"singkat cerita sampailah kami di jalan grabag. tiba-tiba.. jalan dialihkan ke sekitar pemukiman warga. di situ kami masih biasa aja, nggak berpikir aneh-aneh. toh juga pemukiman warga, pasti ramai dan banyak rumah-rumah :))",neutral,neutral,benar,0.000127,0.000492,0.008213,0.0008,0.99002,0.000348
+387,hmm. enak sih. tp manis banget wkkwkw,joy,joy,benar,0.002618,0.002915,0.68866,0.014739,0.232028,0.059039
+388,kayak nya pada panik simpen permanen data ya?,neutral,fear,salah,0.001353,0.968619,0.00974,0.000708,0.019466,0.000114
+389,malah minyak satu harga adanya cuma di awang awang.. kudu produksi sendiri minyaknya..,neutral,neutral,benar,0.003185,0.000315,0.000641,0.000368,0.993136,0.002356
+390,semangat kerjanya ayang,joy,joy,benar,0.000441,0.00042,0.978159,0.00056,0.019581,0.00084
+391,heemm gua gamau emosi ya,neutral,anger,salah,0.998541,0.000255,0.000398,0.000211,0.000106,0.00049
+392,terong ga enak flop bgt,joy,anger,salah,0.955378,0.007918,0.002531,0.002092,0.000303,0.031778
+393,"may all goes well ya kakaak walaupun gitu-gitu aja like you said. oh iya stay safe and stay healthy soalnya kasus di sana udah mulai naik.. it™s concerning t . t i™m doing all fine kok, stress sedih dikit tapi gapapa aku kuat hihi :3",sad,sad,benar,0.000781,0.000985,0.082521,0.002227,0.022826,0.890659
+394,"banyak yangg aku mau belii, tapi mungkin aku beli 1/2 buku ajaa aksks pengennya wishlist aku ke coret semua aku dari dulu emang suka banget baca buku kayak novel genre nya bebas deh kecuali komik soalnya pusing baca nya",joy,fear,salah,0.001331,0.842817,0.007958,0.02948,0.115972,0.002442
+395,a”luar biasa banget :( kadang suka iri sama anak ipa 3 dulu kenapa bisa ambis dan kompak secara bersamaan :( anak kelas gue malah berkelompok mulu kalo apa-apa jadinya males :(,sad,sad,benar,0.014537,0.184063,0.005768,0.005186,0.060328,0.730118
+396,no 3 sama 4 tolol banget bngst,anger,anger,benar,0.997801,0.000147,0.000609,0.000275,0.000186,0.000982
+397,"sorry to sayy, kbe harus takedown jujur sedih bgt tp mau gmn lg teh rasanya tuh aduh sekalian jg nanti ak mw debutin kisah baru mungkin ini kbe mau reborn tp ceritanya berubah 360° lah pokoknya jd lebih ringan alurnya aduh sorry bgt dan tungguin cerita selanjutnya yaa",sad,sad,benar,0.00028,0.000237,0.000118,0.000432,0.000233,0.998701
+398,malu akuu. ga lagi deh komen2 di postingan yg war,fear,fear,benar,0.000591,0.997656,0.000694,0.000271,0.000509,0.000279
+399,semangat trus mbull,joy,joy,benar,0.000401,0.000328,0.990506,0.000394,0.00775,0.000621
+400,sedih baru ngeh jimin ngerayain tahun baru di rumah sakit ya,sad,sad,benar,0.000273,0.001039,0.000161,0.000422,0.000161,0.997945
+401,milet kayak biasa suara nya outstanding banget + ditambah alunan piano nya hayato sumino,neutral,neutral,benar,0.000252,0.000339,0.013164,0.00066,0.98524,0.000345
+402,lagi suka bgt sama muka aku akhir2 ini sehat banget padahal aku lg haid,love,love,benar,0.000223,0.000652,0.002422,0.995938,0.000318,0.000448
+403,hihi ada ada saja,neutral,neutral,benar,0.000366,0.000194,0.0003,0.000263,0.997985,0.000892
+404,"halo, salam kenaal! glody yang tag kamu di fcv aku pfp kamu chaehyun, aku suka banget chaehyun dari gp99 karena dia mantan sm trainee juga. kamu ngerp jadi dia kaah?",love,love,benar,0.000351,0.000581,0.008613,0.989693,0.000541,0.000221
+405,takut banget yatuhan sama cowo begini. padahal saya sendiri cowo,fear,fear,benar,0.000285,0.998034,0.000848,0.000484,0.000234,0.000115
+406,azab jualan ayat lha bego,anger,anger,benar,0.99847,0.00014,0.000578,0.000205,0.000307,0.000299
+407,dia memberi kekuatan pada yang lemah dan menambah semangat kepada yang tiada berdaya,neutral,neutral,benar,0.000242,0.000167,0.003873,0.00044,0.991354,0.003923
+408,huta suka banget robekin celana sih,love,love,benar,0.001136,0.001205,0.001675,0.994441,0.001172,0.000371
+409,masih pagi jadi harus semangat dong!!,joy,joy,benar,0.000385,0.000358,0.994866,0.000385,0.003537,0.00047
+410,"uish. kena tarik pt la bang. sem 1 teruk, sem 3 tak dpt pt. selang satu sem. kes aku, pointer sem 3 bawah 2.0, sem 5 tak dpt pt. maka survive la korek saving sendiri tanpa pengetahuan ahli keluarga sbb takut kena marah haha",anger,fear,salah,0.000517,0.994092,0.004414,0.00049,0.000228,0.00026
+411,"mimpi ku malem ini sedih tapi gaje. sedih karna bestie aku meninggal, gaje karna guru mtk aku jadi tni au sekaligus dosen",sad,sad,benar,0.000356,0.000309,1e-04,0.000401,0.00026,0.998574
+412,"selamat hari sabtu juga ibukk, semangat buat hari ini",joy,joy,benar,0.000195,0.000224,0.994055,0.000871,0.004457,0.000197
+413,awali harimu dengan mendoakan seluruh keluargamu dan hidupmu agar bisa melalui hari ini dengan bahagia.,neutral,joy,salah,0.000273,0.00022,0.991035,0.000591,0.007678,0.000203
+414,elu jangan bikin gue marah,anger,anger,benar,0.998754,0.0003,0.000323,0.000202,0.000213,0.000207
+415,luv emyuu tolol sumpah,anger,anger,benar,0.998324,0.000122,0.000691,0.000324,0.000179,0.000359
+416,"chubby baby suka banget sama episode yg ini. suaranya mix wkwk told ya, if i have a brother like earth no need a bf wkwk",love,love,benar,0.000519,0.001991,0.095667,0.9006,0.000903,0.00032
+417,bapak itu biasa yang membawa gerobak sekarang hilang,neutral,neutral,benar,0.000202,0.000145,0.000167,0.000255,0.998695,0.000536
+418,"buset! parah banget ya logika ibu ini, ini keluarga ibu yang jadi karyawan ga ada yang merasa keberatan ya, dengan kebijakan timpang ini. u cek deh lapangan, banyak penganggur, pesangon dari perusahaan suka ga jelas, ngomongi jkp, ga semua orang juga mau di jkp ampe kesel w",anger,anger,benar,0.998565,0.000242,0.000398,0.000274,0.000147,0.000374
+419,"suka banget sama mie goreng ayam bawang, maknyuss",love,love,benar,0.000355,0.00043,0.002026,0.996427,0.000376,0.000387
+420,"suka banget sama konsep yang dipake, taeyeon cantik banget udah kaya dewi artemis (/ )",love,love,benar,0.000411,0.000516,0.001095,0.996735,0.000393,0.00085
+421,"mon maap tapi sy ngerekam nya ga niat malu bah, jelek bgt wajah sy :'",fear,sad,salah,0.008728,0.134156,0.001556,0.002211,0.000472,0.852877
+422,"nyenye nye, cowok sekarang banyak yang bangsat",anger,anger,benar,0.996995,0.000263,0.001165,0.000538,0.00043,0.00061
+423,sibuk santai hehe,neutral,neutral,benar,0.000986,0.000354,0.003824,0.000655,0.984989,0.009192
+424,"tapi seru juga ya bacain tweet yang kemaren kemaren feeling orang gilanya dapet banget, aku suka ngetawain nasibku sendiri",joy,love,salah,0.00157,0.003486,0.324061,0.657183,0.013163,0.000537
+425,apa aku beres 2 rumah dulu ya?? biar enak,neutral,neutral,benar,0.000419,0.000502,0.001101,0.000127,0.99726,0.000591
+426,kudu semangat,joy,joy,benar,0.000437,0.00067,0.984813,0.000355,0.012654,0.001072
+427,"1. jangan main klarinet. 2. jangan pernah melambaikan lampu senter ke depan dan ke belakang terlalu cepat. itu dianggap undangan. 3. jangan pernah berhenti menatap sekitar. 4. jangan makan keju, kecuali yang kotak. 5. jangan pakai topi sombrero. 6. jangan pakai baju bodoh.",anger,anger,benar,0.491575,0.002636,0.005882,0.007938,0.488703,0.003267
+428,"dari ke 5 varian, aku suka yang jasmine sih. wanginya ga nusuk terus kecium & tahan lama, kaya apa ya wanginya.. mirip teh melati gitu. kalo yang lavender itu soft banget wanginya.",love,love,benar,0.000417,0.001023,0.026909,0.967292,0.00385,0.000509
+429,"suka tidak selalu berarti cinta, bisa saja rasa kagum",neutral,love,salah,0.000658,0.016494,0.004234,0.941432,0.034934,0.002249
+430,sebaiknya d kasi penghargaan saja,neutral,neutral,benar,0.000265,0.00028,0.000131,0.000551,0.994963,0.003811
+431,"kena razia rok plisket padahal yg ngerazia pake rok plisket jg (kating) takut kalah saing padahal gada niat nyaingin, cm mencontoh",fear,fear,benar,0.000281,0.995128,0.003034,0.000454,0.000966,0.000136
+432,gue nangis bgttttttt da ah malu seneng kaget jd satu amatt,fear,sad,salah,0.001716,0.345305,0.035761,0.002873,0.002368,0.611977
+433,hapuskan semua gelisah,neutral,neutral,benar,0.038485,0.000875,0.004632,0.000991,0.951719,0.003298
+434,luar biasa pak,joy,neutral,salah,0.000182,0.000264,0.00021,0.000171,0.998817,0.000357
+435,"justru aku seneng banget ama event ini dan lebih suka ini dibandingkan lantern rite (tpi demen cut scenenya bagus), lucu liat kichiboushi, paimonnya juga gemesh, liat lumine ngejawab setiap pertanyaannya juga lucu2",love,love,benar,0.000454,0.001224,0.096894,0.899765,0.001311,0.000352
+436,"hwaah jadi malu dibilang wendy og. tetap bersyukur :d makasih banyak, kiel",joy,joy,benar,0.000178,0.000691,0.996584,0.001437,0.000786,0.000323
+437,malu bgtt anjrot hahahahahhaa ngakak,joy,joy,benar,0.000355,0.008269,0.988524,0.000924,0.001614,0.000314
+438,puji tuhan ku bahagia banget rasanya dapet kabar jimin udah sembuh..,joy,joy,benar,0.000253,0.000279,0.997472,0.000471,0.001262,0.000264
+439,"diorang ni semua dah lama nak borak dengan kau. tak fun kata diorang, kalau tak dengar kau buat lawak bodoh satu hari. tu dulu la jepp. haha. kitorang dengar kau tengah on satu projek. big project. semua bercakap pasal kau jo. takde la. benda takde pape lagi.",anger,anger,benar,0.528667,0.009711,0.371238,0.004459,0.082431,0.003493
+440,jaga kesehatan yaa dhe jangan smpe sakit dan tetap semangat ya cindvia_jkt48 ^_^,joy,joy,benar,0.000174,0.000236,0.997519,0.000404,0.001451,0.000217
+441,makin banyak orang tolol asu goblok,anger,anger,benar,0.998311,0.000136,0.000772,0.000201,0.000263,0.000316
+442,kaget.. heran.. akhh..,fear,fear,benar,0.001004,0.997467,0.000704,0.000292,0.000358,0.000174
+443,"gemini plin plan banget, suka bgt ngerubah rencana seenaknya. mn orgnya ga jls",anger,anger,benar,0.998148,0.000273,0.000379,0.000357,0.000337,0.000505
+444,"ponakan aku kalo berdoa pasti ""ya allah minta mobil oh"" apa-apa mobil apalagi mobil oleng suka banget",love,love,benar,0.180868,0.224107,0.014327,0.400296,0.17642,0.003982
+445,ya allah smoga bapaknya lekas sembuh yaa i hope there is a good news for them! buat temennya snder jangan menyerah sama hidup kalo nyerah nanti orang tua kamu sedih. masih banyak hal indah yg menanti jd terus hidup yaa kita sama2 berjuang! semangaat,neutral,joy,salah,0.000712,0.000333,0.942702,0.001558,0.053496,0.001198
+446,suka banget sama semuanya,love,love,benar,0.000404,0.00052,0.000941,0.997218,0.000393,0.000525
+447,kalo takut malu jangan dikasih palu mas,fear,fear,benar,0.000822,0.988329,0.004617,0.000515,0.005641,7.6e-05
+448,sedih banget gila denise,sad,sad,benar,0.000411,0.000212,0.000117,0.000656,0.0002,0.998404
+449,"gaa, oke semangat nyucinya",joy,joy,benar,0.000989,0.000959,0.973823,0.001016,0.022111,0.001102
+450,"duh tuh anaknya nanti kelakuannya mirip gue banget deh. biar bisa dinasehatin terus tiap hari. daripada dulu suka nyindirin gue berkedok self reminder, mending langsung kasih copy pastenya aja ke mereka tuhan haha",anger,joy,salah,0.028047,0.107505,0.841472,0.019195,0.001948,0.001834
+451,opini lu jelek bro. menutup keburukan dg agama lu benarkan. poligami untuk menghindari zina? tolol! palkon banyak bacot ttg agama ya gini,anger,anger,benar,0.998602,0.00014,0.000539,0.000184,0.00022,0.000315
+452,"hanya dirimu yang bisa membuatku tenang, tanpa dirimu aku merasa hilang dan sepi, dan sepi.",sad,sad,benar,0.000369,0.000277,0.00015,0.000516,0.001201,0.997488
+453,group b se ngeri itu ya allah…,fear,fear,benar,0.000218,0.998182,0.000965,0.000254,0.00023,0.00015
+454,"untung aja bener, jadi ga malu-maluin",joy,neutral,salah,0.002591,0.002438,0.156867,0.001123,0.836502,0.000478
+455,"sangat, sangat kesal dan merasa tidak enak. aku biasa memperkenalkan suasana keseluruhan album melalui highlight clip untuk setiap album.. tujuannya adalah untuk memaksimalkan dan meningkatkan karakteristik musik secara visual melalui video dengan kualitas terbaik.",anger,sad,salah,0.024023,0.000515,0.001896,0.003918,0.045012,0.924635
+456,masih bisa sampai tanggal 14 jangan panik tenang aja,neutral,neutral,benar,0.004046,0.082664,0.031684,0.001245,0.880089,0.000271
+457,"gara2 the whole local thingy discussion ini jadi kepikiran kalo seungmin tuh anak smandel banget nak ips ketos suka lomba debat atau ikut olim, selalu 5s tiap ketemu guru, sering dispen buat jadi perwakilan sekolah, tinggal di menteng kawasan perumahan atau apartemen elite",neutral,neutral,benar,0.008722,0.050696,0.050032,0.088045,0.801388,0.001116
+458,"suka rebahan, tapi pengen dapet cuan tambahan? bisa banget sob.. yuk gabung di sobat indihome sekarang juga dan dapatkan uang hingga ratusan ribu rupiah dengan modal hanya smartphone kamu dimanapun dan kapanpun..",neutral,neutral,benar,0.001426,0.001536,0.05248,0.011774,0.930222,0.002562
+459,"langsung aku unfoll loh, ternyata alasan orang2 pada ga suka sama dia sekarang jelas banget orgnya bikin ngerian",fear,anger,salah,0.973627,0.001831,0.001354,0.001215,0.021032,0.000941
+460,"bahagia itu sederhana, cukup dengan selalu bersyukur ke pada allah swt..",neutral,neutral,benar,0.000345,0.000195,0.027855,0.000738,0.970477,0.00039
+461,kaget liat reply.. fans sultan smua keknya,fear,fear,benar,0.001136,0.996853,0.000666,0.000403,0.000739,0.000203
+462,ga takut tp gapernah,neutral,fear,salah,0.001062,0.964696,0.006991,0.00068,0.026395,0.000176
+463,"koyok e dendam deh nih kocheng, grgr mau subuh tak kancing i lawang",fear,anger,salah,0.997988,0.000292,0.000845,0.000308,0.000384,0.000184
+464,lupa banget caranya nangis.. kadang biar nangis gw pancing pake nonton film sedih ttp aja susah.. gmn ini ya takut sistem air mata udh ga bereproduksi lg,sad,fear,salah,0.000141,0.99804,0.000678,0.000218,0.000199,0.000724
+465,make notion enak juga wkwk tau gitu dari dulu make ini app satu,joy,joy,benar,0.000131,0.000221,0.997299,0.000558,0.001638,0.000153
+466,berita palsu jangan sebar! tindakan tegas akan diambil,fear,anger,salah,0.996546,0.000342,0.00137,0.000328,0.001178,0.000237
+467,ini yg kelimaa anjing sial mulu dalam seminggu bangsat ntar besok apa lagi nih taiik,anger,anger,benar,0.998505,0.000167,0.000719,0.000193,0.000136,0.000281
+468,"aku biasa sarapannya setelah wo, nunggu 15-30 menit pas beres bgt wo nya atau sampe ngga terlalu keringetan",neutral,neutral,benar,0.000147,0.000296,0.000551,0.000312,0.99801,0.000685
+469,"09.15 simpang air putih : antrian kendaran normal dikeempat kaki simpang, situasi arus lalulintas lancar",neutral,neutral,benar,0.000178,0.00025,0.000305,0.000258,0.99822,0.000789
+470,"tapi sayang aku gabegitu suka foto foto, tapi kadang suka iri melihat hasil foto dari iphone. hmm",neutral,love,salah,0.001232,0.003656,0.000831,0.94343,0.001723,0.049129
+471,"ga ada waktu, apa takut ada mata2 ww",fear,fear,benar,0.00025,0.995288,0.001049,0.000261,0.003009,0.000143
+472,"biasa aja tauu, gantengan juga kamu",neutral,neutral,benar,0.000195,0.000279,0.000278,0.000266,0.998654,0.000327
+473,emosi bgt liatnya,anger,anger,benar,0.99682,0.000139,0.000612,0.000354,0.000276,0.001799
+474,"is astagaa pengen beneh mencok aaaaa sesantap, is asinan enak jua gaknya sabar len masih blm buka puasa masih lama",joy,joy,benar,0.000347,0.000201,0.995457,0.000493,0.003299,0.000203
+475,kayaknya bakalan enak banget,neutral,joy,salah,0.000292,0.000328,0.994645,0.000328,0.004,0.000407
+476,mending gausah deh daripada kecewa,fear,sad,salah,0.371499,0.001724,0.008216,0.002722,0.081608,0.534231
+477,"alhamdulillah beneran jeongwoo, aq jadi tidak malu nanti awoaowkakw",joy,joy,benar,0.000169,0.000386,0.997328,0.000911,0.001111,9.5e-05
+478,"kangen dunia bxg, tp udh nggak semangat layarin kapal huftfft",sad,joy,salah,0.002097,0.000993,0.95945,0.000482,0.029863,0.007115
+479,karna saya bego,sad,anger,salah,0.986324,0.000143,0.001196,0.000623,0.002613,0.009101
+480,"beria lah hype cerita ku kira kau rumah tu, tgk tgk tak sedih pun.. ni semua marketing indo ceh",neutral,neutral,benar,0.124147,0.001393,0.011491,0.00403,0.471277,0.387662
+481,semangat semangat haha hihi,joy,joy,benar,0.00024,0.000358,0.993312,0.000354,0.005119,0.000616
+482,"aquarius gak pinter bohong, to the point banget dan kadang karena to the pointnya dia itu suka bikin sakit hati jadi takut ketemuan",fear,fear,benar,0.000977,0.98159,0.001951,0.007577,0.007502,0.000403
+483,"masih pagi, udah marah marah aja",anger,anger,benar,0.997222,0.000224,0.000503,0.000235,0.001403,0.000413
+484,bangsat tau aja lg lu dip,anger,anger,benar,0.99798,0.000207,0.001012,0.000301,0.000282,0.000218
+485,enak pastii,joy,joy,benar,0.000604,0.000569,0.942511,0.000615,0.053381,0.00232
+486,jangan lupa minum ya abis makan. takut keselek,fear,fear,benar,0.000279,0.99816,0.000918,0.000265,0.000246,0.000132
+487,"jika basah karena hujan saja engkau resah, lalu bagaimana mungkin kau bilang akan membasuh hati yang lesu?..",sad,fear,salah,0.017344,0.830191,0.001991,0.001243,0.016327,0.132904
+488,"keluarga besar aku, jgn risau sbb korg termakan hasutan puki lahanat adik-beradik aku.kecuali bapak si murni. kau hina si syahirah ni gile,makan gelojoh,hitam,buruk. anak kau pon gile lah bodoh lagi teruk dari syahirah.anak aku lyn baik je anak kau siall!!- ayah suratman",anger,anger,benar,0.998133,0.000145,0.000595,0.000292,0.000371,0.000465
+489,sedih sih tp yaudalah hhe,sad,sad,benar,0.000355,0.000137,0.000137,0.000367,0.000352,0.998652
+490,kalian kadang bingung ga sih kalau diajak keluar outfitnya pake apa? padahal ya yang ngajak teman biasa,neutral,neutral,benar,0.000448,0.026678,0.001256,0.001577,0.968407,0.001634
+491,sedih bangett dia dapetnya kacang garuda,sad,sad,benar,0.000346,0.000245,0.000124,0.00052,0.000176,0.998589
+492,"selamat pagii princess!,semangat berkegiatan, tetep jaga kesehatan ya !",joy,joy,benar,0.000226,0.000208,0.997629,0.000674,0.001111,0.000153
+493,"ya kan, sedih amat",sad,sad,benar,0.000551,0.000222,0.000144,0.000318,0.000356,0.998409
+494,"ketika dia enggak ada kabar, belum balas chat. itu sudah lebih dari cukup untuk bikin was-was dan ngebatin, ""ada apa lagi nih?""",neutral,fear,salah,0.006086,0.804113,0.002033,0.000784,0.178374,0.008612
+495,"minta maaf abis cerita gitu? aku jadi bersyukur banget punya bestie, dia yg kujadiin tempat cerita sedih selalu ada, buat cerita random juga selalu ditanggepin sama dia. dia juga gitu ke aku, kalo nyeritain pacarnya bisa sampe berjam-jam.",joy,joy,benar,0.000337,0.001566,0.961514,0.014561,0.0123,0.009722
+496,hi gue suka banget final chorusnya,love,love,benar,0.000439,0.000433,0.000956,0.997512,0.000323,0.000337
+497,aku ini multi talenan karna ketutup sm rasa malas saja jd nya tidak terlihat bakatku,neutral,neutral,benar,0.00051,0.00052,0.000558,0.000377,0.996634,0.0014
+498,"pagii, ngga nih cerah disinii",joy,joy,benar,0.000291,0.000812,0.978905,0.000585,0.018017,0.001391
+499,"ini kalo ga ada yang kelas, sepi dong",sad,sad,benar,0.010404,0.003173,0.00181,0.001029,0.3579,0.625685
+500,"mau tau promonya dong, sapiens sm sepi itu jadi brp yaa?",neutral,neutral,benar,0.00151,0.002719,0.01516,0.002938,0.977201,0.000471
+501,suka itu masalah rasa..dan kalo sudah tresno akan terus d puja..sama seperti para pendukung pak anies dan pak ganjar yg tidak pernah goyah sedikitpun walao kabar negativ menerpa,neutral,neutral,benar,0.001643,0.000296,0.000772,0.002094,0.991335,0.003861
+502,nanti tunggu free aja biar enak sleepkol dan vc nua,neutral,neutral,benar,0.000126,0.000152,0.000971,0.00018,0.998133,0.000438
+503,ready dadakan yah main santai open bo buat bayar kamar hotel,neutral,neutral,benar,0.000284,0.000299,0.000221,0.000282,0.995873,0.003041
+504,gua benci dimana setiap gua mulai suka sama orang kenapa orang itu seakan-akan menghindar,anger,anger,benar,0.996614,0.000359,0.000152,0.000687,0.000243,0.001945
+505,"dulu .. ustadz/ustadzah, kata serapan dari bahasa arab yang aslinya berarti guru, sebutan ini khusus bagi guru ngaji (baca-tulis qur'an) dan juga ilmu agama saja. sebutan ini poluler dalam kalangan pesantren",neutral,neutral,benar,0.000327,0.000179,0.000225,0.000355,0.997963,0.000952
+506,"manusia tuh beda-beda, isi kepalanya juga beda. ga semua orang suka dan nyaman dengan konten mlm wlw makanya dikasih tag. straight ship aja ada tagnya sendiri kok di base wkwkwwk kita bukannya homophobe tapi preventing dari adanya potensi keributan di dalam fandom",love,joy,salah,0.00117,0.000963,0.90482,0.021976,0.070871,0.0002
+507,"denger kamu kecelakaan kaget banget, dan khawatir bagaimana keadaan kamu. aku nggak tau seberapa sakit kamu menghadapi ini semua, tapi percayalah kami selalu ada disampingmu i love you bunny",love,love,benar,0.000749,0.256376,0.031638,0.706496,0.002039,0.002702
+508,ledik jancuukk tai anjingg setann tolol babi monyett,anger,anger,benar,0.998456,0.000152,0.000698,0.000272,0.000127,0.000294
+509,"tapi lebih nyaman kalo aku ga suka dia end then dia suka aku sih, jadi lebih ngerasa di cintai bgtt.",love,love,benar,0.000298,0.000883,0.000845,0.995671,0.00083,0.001474
+510,nanti derang keluarkan la statement minta maaf dan senarai alasan bodoh tu. macam tak biasa.,anger,neutral,salah,0.015648,0.000483,0.000674,0.000622,0.981465,0.001107
+511,"polos banget kamu v ada yang hate kamu malah kamu anggap bercanda, bener"" gak nyangka msh aja ada yng gak suka ama org baik seperti ini",anger,anger,benar,0.530219,0.004691,0.131083,0.097543,0.228713,0.00775
+512,kalau begitu mendingan golput aja ngapain pilih wakil2 rakyat percuma saja,neutral,neutral,benar,0.004789,0.001008,0.00075,0.000373,0.987382,0.005697
+513,bangun tidur tiba2 sedih,sad,sad,benar,0.000437,0.000142,0.000114,0.000386,0.000275,0.998647
+514,aku dah biasa jadi kaunter pertanyaan,neutral,neutral,benar,0.000194,0.000444,0.000298,0.000236,0.998607,0.000221
+515,tolong ini temennya siapa cinta drama pake banget,love,love,benar,0.343803,0.054691,0.02603,0.571282,0.00213,0.002064
+516,"sebagai manusia lo harus punya 1 dari 3 aspek ini. kecerdasan, sikap, fisik. biar ada ""tapi""nya. dia kan bego, jelek, tapi sopan banget dia, suka nolongin gw. atau ni anak galak tukang boong, jelek pula tapi dia pinter si nilai gw bagus temenan sama dia. minimal punya 1.",neutral,neutral,benar,0.04749,0.001956,0.016567,0.028123,0.904859,0.001005
+517,"terus tadi gue sempet stalk ig nya gitu terus lo tau?? gue ga sengaja click like anjir demi allah gue langsung ah mau menghilang dari bumi!! terus kalau di sekolah kan suka papasan gitu gue suka pengen nyapa tapi takut, duh gimana ya cara kenalan nya? kasih tips dong",fear,fear,benar,0.000655,0.994219,0.003567,0.000934,0.000537,8.8e-05
+518,wkwkwk mana uah mau end kan. emg si adnan suka banget bikin kita kepikiran. wkwkkw,joy,love,salah,0.000403,0.000867,0.00202,0.995911,0.000501,0.000298
+519,turun bb 8kg (testi wmp) solusi diet enak tanpa repot hanya rutin minum wmp juice aj order bbm wa 089654598758,neutral,neutral,benar,0.000512,0.000353,0.003641,0.000308,0.994364,0.000822
+520,"buat kamu fans emyu tetap sedih dan jangan semangat ya, aing sering kok ngalamin kek gini di football manager wkwk",sad,joy,salah,0.000405,0.00059,0.904158,0.00143,0.081512,0.011905
+521,hanya orang bodoh melakukan kesalahan yg sama berulang2 kali ..,neutral,anger,salah,0.993077,0.000393,0.000195,0.00019,0.001323,0.004822
+522,supaya generasi yg sekarang jadi bodoh..kan mudah di begoin,anger,anger,benar,0.862446,0.000647,0.001206,0.00103,0.125222,0.00945
+523,ni nder ayo semangat,joy,joy,benar,0.000281,0.000353,0.993761,0.00031,0.004792,0.000502
+524,jahat banget!! buat kalian laki laki tolong jgn suka jajan sembarangan dong!!,anger,anger,benar,0.997959,0.000254,0.000916,0.000428,0.000123,0.00032
+525,"bangsat, ngagetin aja",anger,anger,benar,0.997747,0.000145,0.000986,0.000348,0.000388,0.000386
+526,"ini belum mulai dm, udah mules takut di block.",fear,fear,benar,0.000186,0.997975,0.001075,0.000318,0.000288,0.000157
+527,"gila, sepi bgt rumah gue berasa nge kos nying takut ah",fear,fear,benar,0.000198,0.998348,0.000715,0.000302,0.000144,0.000294
+528,"penghargaan ini adalah untuk gubernur sebelumnya, anies hanya terima saja, colek pdip",neutral,neutral,benar,0.000156,0.000106,0.000455,0.000257,0.998552,0.000474
+529,"sebagai penderita agoraphobia, anna gabisa keluar rumah guys, dia bakalan panik dan takut kalo terjebak di suatu ruangan atau bahkan situasi yang ngga familiar gitu. jadi susah ya ges si anna gaboleh keluar rumah dah intinya.",fear,fear,benar,0.00108,0.996146,0.001499,0.000508,0.000512,0.000255
+530,lagi suka banget sama foto bang jhope yg ini tysm for ga & wish me luck,love,love,benar,0.000335,0.000592,0.001267,0.997232,0.000278,0.000297
+531,semangat bebebkuu,joy,joy,benar,0.000301,0.000281,0.992521,0.000333,0.005965,0.000598
+532,wkwkwk tolol,anger,anger,benar,0.515107,0.001016,0.476396,0.002418,0.003374,0.001688
+533,"ah denise nyanyi yeposo gue jadi double sedih. sedih karena denise, sedih karena jae. hdh",sad,sad,benar,0.000725,0.000214,0.000129,0.000406,0.000253,0.998273
+534,"dua mode satu ekspresif satu diem. kalau ekspresif berarti masih biasa aja, kalau udah diem berarti udah marah bgt",neutral,neutral,benar,0.002389,0.000342,0.000227,0.000382,0.994391,0.00227
+535,"suka ada kok yang jual set, baru semalem juga ada di go 375k dapet set, malah biasanya ada yang jual di bawah itu juga. kalo cuma melet doang 150k aja udah overprice apalagi 250k. mending sabar dulu kak walau ada uangnya tapi jangan kasih buat seller ga waras.",neutral,neutral,benar,0.073658,0.004121,0.01262,0.007639,0.889925,0.012036
+536,"suka heran sama orang yang udah ngasu tp ga ada effort sama sekali buat mastiin gue sakit ati gak, gue kecewa gak.maksudnyaa lo tuh sadar gasih kalo habis ngejahatin gue, emang repot kalo kita ga pernah ngambek sekalinya ngambek dianggep yaudah, mungkin ga ngambek beneran!!",anger,anger,benar,0.93654,0.001044,0.000426,0.001476,0.000174,0.060341
+537,"i ain't lockey but i feel bad for that. buat para lockey jangan sedih terus yaa! i wish all the best for denise, secret number, and lockey. semangat terus lockey buat dukung denise sn!!",sad,joy,salah,0.000198,0.000192,0.995566,0.001096,0.002488,0.00046
+538,"kagaa kyknya, sedih banget",sad,sad,benar,0.001048,0.000267,0.000133,0.000413,0.000223,0.997916
+539,normal la tu aku kena reject,neutral,neutral,benar,0.005329,0.000976,0.000904,0.000348,0.991082,0.00136
+540,"semangat buat hari ini ya!! u deserve to be happy. anw, jgn lupa sarapan agas",joy,joy,benar,0.000359,0.000233,0.995107,0.001202,0.002836,0.000264
+541,"duren kalo langsung ngga enak, kalo olahan baru enak, takut cium baunya",fear,fear,benar,0.000228,0.998065,0.000972,0.000289,0.00033,0.000116
+542,malu bingitttsssss,fear,fear,benar,0.000853,0.995075,0.002816,0.000618,0.000424,0.000215
+543,"siapa tau ada yg sayang aku, jadi ini kan h-1 karna aku ga suka coklat dan akunya lagi seneng bgt olahraga boleh request ga kalo dikasi yg berguna buat olahraga gitu. semisal sepatu / kaos juga gapapa yg ptg bisa buat olga. wkwkwk",love,joy,salah,0.00047,0.00162,0.839047,0.155208,0.003048,0.000608
+544,"ular ,buaya , tikus jg klw udah dipanggang pasti enak",neutral,neutral,benar,0.153015,0.002931,0.197052,0.002333,0.640454,0.004215
+545,"gatau ya mungkin bkn dia benci, cuma cemburu aja ngiranya aku ngambil kepunyaan dia. well namanya org ga mungkin sempurna kan, udh berusaha jdi org baik juga yg gasuka pasti ada.",neutral,anger,salah,0.979412,0.010872,0.002335,0.001044,0.005258,0.001079
+546,"tau nih, padahal mah enak aku dm. yg lain udah di block duluan tuh :(",sad,sad,benar,0.007015,0.013153,0.000801,0.001119,0.000139,0.977772
+547,"ya, sdikit tp biasa sih",neutral,neutral,benar,0.000178,0.000577,0.000256,0.000252,0.998222,0.000515
+548,baru seminggu vegie kangen banget dah makan ayam goyeng. terakhir makan ayam di kereta beli ayam mekdi yg spicy di st gambir maem bareng ayang nyuapin ayang padahal dia gak terlalu suka ayam tapi karna w mau mekdi doi mau gak mau ikut makan. sekarang dia seneng w gak makan ayam.,love,neutral,salah,0.002214,0.001407,0.078437,0.229864,0.394078,0.294
+549,paling penting aku taknak jadi bodoh sebab orang,neutral,neutral,benar,0.142351,0.001764,0.136498,0.010332,0.707555,0.0015
+550,takut aku kecewa,fear,fear,benar,0.000323,0.998358,0.000615,0.000276,0.000239,0.000189
+551,"dear! hi aku umur 19 punya sepupu cewe umur 22 nahh dia mau nikah trus dikira mua nya aku yg mau nikah, si sodaraku ini bilang intinya mukanya borosan aku, ada ngga sih skincare yg gabikin muka boros, sedih banget dikatain gitu :(",sad,sad,benar,0.001745,0.000432,0.000163,0.000406,0.000128,0.997127
+552,"pagi ruby, apa kabar?",neutral,neutral,benar,0.00016,0.000867,0.000964,0.000331,0.997472,0.000205
+553,"hari ke 17, selamat pagi safiya, semangat terus ya nak, pagi ini ayah ga kesiangan, nunggu dokter idham dateng, nanti ibu dateng juga ya, semoga kita bisa ketemu semoga ada kabar baik hari ini ya sayang aamiin",love,joy,salah,0.000183,0.000284,0.994279,0.000847,0.004265,0.000142
+554,ga suka banget kalau didominasikan. yaudh jangan di gua klu gua ya kesetaraan,love,anger,salah,0.606784,0.241834,0.00498,0.128124,0.005209,0.01307
+555,"kadang ak yg perempuan aja suka iri ama mukanya dia kecil banget heyy, matanya juga belo pengen punya muka kayak gtuuuu",love,love,benar,0.00085,0.019149,0.002042,0.973565,0.001428,0.002965
+556,"diam, adalah jawaban terbaik untuk menghadapi orang bodoh!",anger,joy,salah,0.374479,0.002455,0.581138,0.006926,0.034183,0.000819
+557,"jadi inget waktu kakak menikah, ayah juga bilang hal yang sama. dia bilang, ""sebelum ada lelaki lain yang mencintai dia (kakak), ada seseorang yang mencintai dia terlebih dahulu. itu adalah ayah. jika memang istrimu membuatmu kesal, tahan kesabaranmu, jangan pukul dia.",neutral,neutral,benar,0.004473,0.000567,0.008407,0.004532,0.980121,0.001899
+558,ya allah mau nyerah tapi harus semangat :(,sad,joy,salah,0.003589,0.003088,0.564749,0.001605,0.031169,0.395801
+559,kita dipertemukan oleh sepi dan dipisahkan karna gengsi,neutral,sad,salah,0.001935,0.000301,0.000149,0.000596,0.001003,0.996017
+560,bgt! sepi dan serem,fear,fear,benar,0.003181,0.990017,0.001072,0.000384,0.000936,0.00441
+561,"ini yang gue takut, kalo uda mulai berharap sama orang, tkut kecewa.. :)",fear,fear,benar,0.000245,0.998134,0.000532,0.000239,0.000222,0.000628
+562,"i suka kat you gila. and semua pasti tau pasal benda ni. tapi sekarang you pandang i pun tak. apa i boleh buat? kalau leveling lagi penting dari perasaan. you pergi la layan level you, i tetap dengan perasaan 'kasih sayang' yang allah beri ! perasaan bukan kita punya, allah punya",love,love,benar,0.003135,0.00111,0.003558,0.989917,0.001399,0.00088
+563,sgt enak,joy,joy,benar,0.000387,0.000298,0.991749,0.000415,0.006345,0.000806
+564,"iya emang episode awal aja, mulai pertengahan emosi kita dipermainkam pdnim. apalagi 3 episde terakhir",neutral,anger,salah,0.719702,0.001547,0.00199,0.001295,0.267885,0.007581
+565,ini sebenarnya pak richi ada rasa sama ibel tapi takut,fear,fear,benar,0.000194,0.998044,0.001038,0.000326,0.00027,0.000128
+566,ga deng beneran cemas karna pd posting dikit2 kelar sidang kan jd cemas,fear,fear,benar,0.000239,0.998011,0.000963,0.000216,0.000453,0.000118
+567,kecewa rage wi,sad,sad,benar,0.000675,0.000148,0.00012,0.000645,0.00042,0.997992
+568,ah kalok dilihat si gak enak,neutral,anger,salah,0.930474,0.002357,0.009958,0.000791,0.001516,0.054906
+569,"kemarin sedih sedihan, hariini bahagia yaa",joy,sad,salah,0.000347,0.00017,0.000311,0.000299,0.001978,0.996894
+570,"bismillah, pacar 2, dedek 2, gimana uas kemarin? semangat! tinggal seminggu lagi, tapi kangen :c",joy,joy,benar,0.000175,0.000213,0.992632,0.001359,0.005146,0.000476
+571,"pebenda lah org penuh dgn emosi last episode, time tu jugak dia nak sumbat ppl",anger,anger,benar,0.99831,0.000134,0.000276,0.00017,0.000425,0.000686
+572,hah? kaya dendam bnaget sama ibu,anger,anger,benar,0.998641,0.000283,0.000419,0.000174,0.00024,0.000243
+573,"uwaha pagi lagi~ [menepuk kepalanya sekilas] hmm, aku rasa biasa saja..namun aku terlalu lelah merapihkan tasku kemarin, sampai tertidur di stasiun. untung saja aku dibangunkan. kamu sendiri? apakah ada kendala?",neutral,neutral,benar,8.1e-05,0.000566,0.001572,0.000242,0.997303,0.000236
+574,"hey, semangat!",joy,joy,benar,0.000659,0.00049,0.990164,0.00142,0.006904,0.000363
+575,malaysia ni. tokey besar la jadi payung orang politik. sebab tu nak kawal harga barang pun takut. nak tekan orang tengah tak berani. tokey besar bagi komisen banyak kat orang politik. subprojek dekat tokey besar. dapat komisen pun dah boleh kaya 7 keturunan,anger,fear,salah,0.00141,0.985014,0.002612,0.000438,0.010391,0.000136
+576,"masa kecik aku belajar puasa dari makan, minum, dan tak korek hidung (hahah). dah baligh sikit, baru rajin pergi tarawih. dewasa belajar kawal pertuturan, emosi, dan banyak buat refleksi diri. untuk selanjutnya, mungkin kena belajar sesuatu dari buku ni pula.",neutral,neutral,benar,0.002814,0.001851,0.011464,0.008654,0.973028,0.002187
+577,"sabar ya mbak, bingung mau berkata apa. kalau aku pribadi jdi mbaknya bakalan marah besar sih",fear,neutral,salah,0.013882,0.001741,0.001206,0.000435,0.979899,0.002837
+578,"iyhh, jadi sepi bngett huhuu",sad,sad,benar,0.001569,0.000326,0.000632,0.000635,0.002736,0.994102
+579,khai lu bego bgt tolol brengski oon gblok aaaak ksel bgt gw kesell,anger,anger,benar,0.99807,0.000117,0.000771,0.000359,0.000152,0.000531
+580,di bilang kalau sudah hatinya hitam mana ada bisa bedain putih atau hitam. yg pintar bisa mendadak bodoh kalau sudah hatinya penuhin dengan penyakit hati,anger,anger,benar,0.982199,0.001289,0.000592,0.000574,0.013467,0.001879
+581,aduh jadi malu,fear,fear,benar,0.003989,0.94655,0.045365,0.000937,0.000743,0.002416
+582,sedih,sad,sad,benar,0.000305,0.000154,0.000132,0.00036,0.000345,0.998704
+583,padahal mereka juga yang suka shipping aneh banget,love,fear,salah,0.023533,0.802082,0.002859,0.077653,0.09083,0.003043
+584,ga semangat karna ga di semangatin ayang,sad,sad,benar,0.003665,0.001683,0.005237,0.000646,0.045305,0.943465
+585,"46. hi, pasti lagi nyari jasa un-sus un-lock ya? bisa ke yap | unlock all case 5k / acc | unlock umur 7k / acc | unsus biasa 10k / acc payment dilakukan di akhir a¼ close uns permanen semi perm",neutral,neutral,benar,0.000401,0.000375,0.000275,0.000164,0.99832,0.000464
+586,ngga enak badan,sad,sad,benar,0.002836,0.000525,0.001015,0.000558,0.001326,0.99374
+587,"gua benci sama orang yg hidupnya kaya mp3, banyak lagunya",anger,anger,benar,0.995853,0.000217,0.000439,0.001132,0.000893,0.001466
+588,"alhamdulillah,, dapat kabar baik",joy,joy,benar,0.000339,0.000352,0.971984,0.000523,0.026157,0.000646
+589,semangat pagi.. semoga hari ini dilimpahkan banyak rejeki.. aamiin,joy,joy,benar,0.000172,0.000249,0.996379,0.000346,0.002611,0.000243
+590,"1. tikung dia di sepertiga malam 2. sebut nama dia waktu solat hajad 3. chat an, bahas apa aja (terutama tugas) 4. (gue pribadi) ga suka terlalu clingy, biasa aja ges. tp klo dia udh mulai excited bahas sesuatu nah disitu lu boleh berlebihan",neutral,neutral,benar,0.000484,0.000489,0.000787,0.007092,0.990657,0.000492
+591,di tlp ex bisa biasa aja tapi kalo ketemu jantung saya tidak aman,fear,neutral,salah,0.000107,0.001954,0.000282,0.00015,0.997109,0.000397
+592,mari kita lihat manusia tolol,neutral,anger,salah,0.997609,1e-04,0.000441,0.000282,0.000554,0.001014
+593,"hwaa denisee!! sedih sih, tapi yg terbaik buat denise dan semoga sukses untuk kedepannya ya. kamu sangat berbakat denise",sad,sad,benar,0.000349,0.00018,0.000228,0.000448,0.000397,0.998398
+594,"kalo dia marah pacarnya di gandeng. tanya punya surat ijin pacaran gak. kalo mukul lapor polisi dong, 'penganiayaan'",neutral,anger,salah,0.975073,0.010008,0.000923,0.000868,0.012365,0.000764
+595,"pagi2 denger kabar kawan main yg kieu pisan pindah rumah ke luar kota ikut suaminya udah kawan sedikit, segala beda domisili );",sad,fear,salah,0.005676,0.352885,0.036778,0.003924,0.300075,0.300662
+596,"itu normal attack set is for hima maksudnya dia bisa make arte yg bonusnya na buat dps kayaknya, macam 4 gladi 4 hod gt",neutral,neutral,benar,0.000301,0.000264,0.000292,0.000141,0.998664,0.000338
+597,"akibat dari telat bangun, anak ikut bangun dan dapur dan rumah tidak kepegang sampe jam segini. sedih karena berantakan, tp gppa dehh penting anak dah mandi dan kenyang dulu. alon-alon asal kelakon",sad,sad,benar,0.003052,0.000153,0.000236,0.000408,0.000578,0.995573
+598,"serius, jadi kaget gue",fear,fear,benar,0.002159,0.806283,0.024659,0.001163,0.163487,0.002249
+599,si kapitalis politik yg bodoh,anger,anger,benar,0.997236,0.000119,0.000493,0.000273,0.000405,0.001473
+600,ngp y klo pc udh sold tbtb banyak yg dm nanyain masj ada apa ga knp pas udh sold bamyak yg cariirurigkekf *marah*,anger,anger,benar,0.997263,0.00052,0.000274,0.000249,0.000269,0.001425
+601,betul banget. yang suka perzombian harus banget nonton kingdom sih,love,love,benar,0.00056,0.001339,0.014412,0.98216,0.001315,0.000214
+602,walah konangan para tdk normal,neutral,neutral,benar,0.001798,0.001796,0.001919,0.00022,0.990845,0.003422
+603,"lebih nyaman sendiri sebenernya karena ngga nyusahin orang lain. cuma kadang suka mikir masa ma sendiri terus, emang aku ngga se worth it itu tes tes nangis",sad,sad,benar,0.000369,0.003186,0.000403,0.001114,0.000891,0.994037
+604,"inilah yang sudah lama kunanti. akhirnya ngadain webinar yg topiknya nendang banget, yaitu tentang toxic relationship. yuk lah bestie yang masih suka galau2 masalah percintaan mending ikutan ini!!",joy,joy,benar,0.000524,0.001165,0.974032,0.018678,0.005284,0.000317
+605,kok lu tolol bgt sih nder,anger,anger,benar,0.99827,0.000142,0.00051,0.000268,0.000145,0.000665
+606,"baru mau sedih kenapa close, endingnya bikin emosi. semoga hari lo senin terus",anger,anger,benar,0.981903,0.000411,0.000361,0.000404,0.001777,0.015144
+607,"aku senang, jangan ganggu mood bahagiaku",joy,joy,benar,0.002339,0.002674,0.800992,0.001989,0.189141,0.002864
+608,"thankyou gale! kamu perhatian banget sama aku, suka sama aku ya?",love,love,benar,0.000414,0.000938,0.026246,0.971492,0.000695,0.000215
+609,"3. sementara utk 6 sampel, diambil 2 relatif dekat transportasi massal (dibawah 1 km - tergantung posisi rumah) smtr 4 lokasi jauh (2 km) atau tanpa opsi transportasi massal (kecuali citra raya cikupa ada bis feeder swasta). dari lokasi saja, tentu sdh condong ke non transit",neutral,neutral,benar,0.000195,0.000204,0.000293,0.000328,0.997566,0.001413
+610,"ketemu cowo itu di pekanbaru. masi ingat banget semua hal sama dialah walaupun ga pernah jadian. ya sesayang itu dulu. sekarang sih dpt yg better. tapi dgn kejadian itu aku bs blg ke anak perempuanku one day, jgn mau di blg suka trus km ambil hati kalo ga diofficialin :/",sad,love,salah,0.000771,0.014009,0.01461,0.939856,0.002689,0.028064
+611,masih semangat retwit nggak?,neutral,neutral,benar,0.000719,0.002903,0.370273,0.000773,0.623735,0.001597
+612,langit tau banyak yg lagi sedih makanya turun,sad,sad,benar,0.003103,0.000798,0.001257,0.002124,0.288462,0.704256
+613,"mau kaya gini pas ultah mendatang, tapi takut malah dijadiin bahan bullyan..",fear,fear,benar,0.000215,0.998336,0.000842,0.000253,0.000199,0.000157
+614,"bangun pagi dengan perasaan bahagia inget kalo kemaren mark rilis child, lagunya disukai banyak orang, dan chartnya bagus bikin sender banyak beryukur sama tuhan atas segala hal termasuk hari ini bisa beraktivitas sambil streaming lagu sebagus ini! itu kan yg selalu,",joy,joy,benar,0.000187,0.00024,0.996937,0.001115,0.001354,0.000167
+615,"sorry. kesel banget sama orang2 kaya gini. harus berapa kali gue jelasin. capek. lo pada suka anime lah, bola lah, blabla gue mana ada sih komen??!?!",anger,anger,benar,0.998521,0.000157,0.00056,0.000374,0.000143,0.000245
+616,"cape nyari kerja, nyari judul ta, masalah di rumah, ditambah diputusin pacar wkwk murung bbrp hari di kostan tp ada my bestie yg selalu bilang gini. alhamdulillah skrg udah dapet kerjaan yg bener bener aku pengen, dan lupa sama kesedihan2 sebelumnya",joy,sad,salah,0.000321,0.000533,0.000254,0.000293,0.000487,0.998111
+617,"petai cina ampuh turunkan gula darah. nah, kali ini mintani mau bertanya, siapa yang suka makan petai cina? yuk ngacung. mintani suka banget dengan yang satu ini. apa saja sih manfaatnya dari petai cina ini? yuk kita sama simak infografis berikut..",neutral,neutral,benar,0.003994,0.011029,0.228104,0.332539,0.422838,0.001495
+618,mantaf. pg jg semangat,joy,joy,benar,0.000432,0.000366,0.989283,0.000443,0.008677,0.000799
+619,aku gak bisa makan apa² nder sedih,sad,sad,benar,0.000459,0.000194,0.000129,0.000342,0.000217,0.998661
+620,cakap senanglah.. tapi memang senang pun kalau hati kering. haha.,joy,joy,benar,0.000312,0.000577,0.971499,0.000629,0.026374,0.000608
+621,"fans jepang kalau bikin fanart wenzhou pasti suka ada cl nyempil, cl tuh anak wenzhou. gemes banget liatnya huhu",love,love,benar,0.000357,0.000586,0.004133,0.994098,0.0004,0.000426
+622,lah kann pada salty ngapa dah ak baru twt kaget anjir,fear,fear,benar,0.001582,0.993745,0.001416,0.000226,0.002656,0.000377
+623,"kata mama harus baik samaa orang lain tpi kalo orang itu ngelunjak yaudah diemin aja tapi gue orangnya ga tega an.. jdi ya gtu, jatohnya malah tolol ngebantuin orng yg ga bisa usaha sendiri",anger,anger,benar,0.998224,0.000222,0.000368,0.000318,0.00025,0.000618
+624,keren!! temenmu pasti suka banget,love,love,benar,0.000517,0.00038,0.00194,0.996643,0.000311,0.000209
+625,ngeri editannya,fear,fear,benar,0.000228,0.998457,0.000606,0.000241,0.000233,0.000234
+626,gue sebagai mantan yeen lovers merasa malu semoga dia cepet tobat dan bantink stir jadi yeen pobic ya.. gws buat temen kamu,neutral,fear,salah,0.001239,0.73421,0.214923,0.003105,0.04576,0.000765
+627,beraso nok makan biskut raya awal eh takut tokdei raya tahun ni,fear,fear,benar,0.000236,0.998177,0.000946,0.000271,0.000259,0.000111
+628,enak aja,neutral,neutral,benar,0.000931,0.001725,0.048668,0.000731,0.942842,0.005102
+629,dia tuh anak word of affirmation banget bund kaya aku wkwk maaf ya aku suka cheesy juga,love,love,benar,0.00033,0.000465,0.001895,0.996708,0.000356,0.000247
+630,woww meniaga angin tuhan bagi free pon boleh kaya raya. kera bodoh tipu manusia bijak pandai. berjaya plak tu,neutral,anger,salah,0.997735,0.000201,0.000689,0.000196,0.00068,0.000499
+631,sepi banget yuk join cuman rep doang gausah follow!,neutral,anger,salah,0.722749,0.006389,0.015118,0.008464,0.156153,0.091128
+632,"dari sebuah rumah pinggir jalan, seorang pria tua keluar membawa sepiring makanan. aku tidak memperhatikan isinya, lalu ia meletakkannya begitu saja di gang sempit samping rumahnya. tiba-tiba ada yang menghampiri, kira-kira 5-6 ekor. aduh, kalian, apa tidak pakai jaket?",neutral,neutral,benar,0.001081,0.004051,0.002726,0.001097,0.989773,0.001272
+633,"kaget ngeliat notif, disebut kqkwkw",joy,fear,salah,0.001607,0.984672,0.012144,0.000634,0.000738,0.000206
+634,"kalo yg sa in gua adalah org yg gua lumayan suka juga ya bisa jadi jadian kalo nyaman.. kalo yg sa in gua cuma gua anggep temen, ya kadang masih bisa jadi temen, tapi ada jg yg nge block, pdhal yg suka dia bukan gua tapi ngamok :( dan juga ga pernah ngobrol, ya gua kan bingung",sad,sad,benar,0.104367,0.163632,0.001525,0.084436,0.040444,0.605596
+635,harus semangat nyampe go nanti!,joy,joy,benar,0.000339,0.00028,0.995532,0.000342,0.003258,0.000249
+636,"morning, semangat tipes nya.",neutral,joy,salah,0.000579,0.000503,0.982184,0.000841,0.015478,0.000416
+637,"akuu bisa, biasa ngelaprak jg kak sinii",neutral,neutral,benar,0.000439,0.001315,0.001232,0.000351,0.996258,0.000405
+638,"pcr atau antigen aja, di dewasa gejalanya mild biasanya kayak flue biasa",neutral,neutral,benar,0.000346,0.000451,0.000339,0.000238,0.998325,0.000301
+639,anaknya jadiin model aja bund biar bisa balas dendam,anger,anger,benar,0.993621,0.000257,0.000517,0.000363,0.004632,0.00061
+640,sedih banget muka nya,sad,sad,benar,0.000421,0.000166,0.000142,0.000512,0.000244,0.998515
+641,kdrun bego tuh..,anger,anger,benar,0.99765,0.000107,0.000643,0.000255,0.000486,0.000859
+642,"nyaman gitu aja, suka juga gitu aja suka",love,love,benar,0.000816,0.000828,0.002237,0.990719,0.004534,0.000865
+643,memang bagusnya denise sendiri yg klarifikasi biar lockey ga fitnah sana sini kalo dari agensi nanti dikira denise yg dikeluarin padahal ga mungkin vine melakukan hal bodoh,neutral,anger,salah,0.98335,0.000579,0.0006,0.000743,0.009678,0.00505
+644,bersabar dengan emosi yang ada di dalam diri ini.,anger,neutral,salah,0.005479,0.000291,0.003307,0.001253,0.987766,0.001903
+645,"dari subuh udh ga mood, pas main ml pun jdi emosi an",anger,anger,benar,0.997975,0.000168,0.000274,0.000293,0.000337,0.000953
+646,"terus yg paling aku suka chapter yg best friend to lovers troops!! sumpah itu gemesin banget, gimana ada anotasi mcnya huhu. rekomen pol ini buku!!",love,love,benar,0.00085,0.001158,0.252226,0.744234,0.000982,0.000551
+647,"gue kagk,gue suka jedotin cewe gue ke lampu merah karena benci gue lamer lama banget,lbh lama lamer drpd masak mie",anger,anger,benar,0.997683,0.000289,0.000224,0.001007,0.000366,0.000431
+648,"""simpati itu teman dan dendam itu musuh !"" - kogoro mouri",neutral,anger,salah,0.996297,0.000182,0.001158,0.000225,0.001859,0.000279
+649,"sorot matanya tidak bersinar seperti yang dulu , ini terlihat sedih ya",sad,sad,benar,0.000515,0.000184,0.000126,0.000582,0.000331,0.998262
+650,"bangun, ngumpulin nyawa, tiba-tiba ngerasa sedih.. ""anak jepangku kemana ya?!"" inilah gambaran pagiku selama dua minggu gada kabar dr tp harus ttp semangat! pasti bisa!",sad,sad,benar,0.002644,0.001317,0.45975,0.002634,0.028717,0.504937
+651,lo harus semangat nan yok semangat yook,joy,joy,benar,0.000327,0.00033,0.993754,0.000351,0.004856,0.000382
+652,"awalnya nemunya random dan cuma sekedar suka sama style dan tone warna yang dipake, sekarang tiap liat hasil karyanya berasa nano nano sedih iya tapi berasa anget kek dipeluk dipukpuk",sad,sad,benar,0.00027,0.000194,0.000118,0.000685,0.000598,0.998136
+653,"idm selamat pagii!! seneng banget dapet kabar jiminie hari ini buat kalian, sehat2 terus yaa!! jgn lupa sarapan",joy,joy,benar,0.000185,0.000237,0.997826,0.000625,0.001015,0.000112
+654,"morning, nie semangat yaa",joy,joy,benar,0.000562,0.000443,0.991956,0.001022,0.005582,0.000436
+655,takut limit wkwkw,fear,fear,benar,0.00045,0.995839,0.002872,0.000466,0.000217,0.000156
+656,"yash, seneng banget hari ini dapet kabar jimin sembuh! i vote for for at the 2022",joy,joy,benar,0.00031,0.000215,0.997137,0.001533,0.00065,0.000156
+657,jadi takut pacaran,fear,fear,benar,0.000273,0.997963,0.000958,0.000396,0.000275,0.000135
+658,"baik, trs bisa ngertiin aku, trs suka ngelawak ga jelas, absurd, aneh. negatifnya dia ya cukup aku aja yg tau. selebihnya aku sayang sama dia. dari dia yg suka ngelawak ga jelas, selalu support aku, rela nganterin aku ke tempat jauh wkwk trs pendengar yang baik juga dia.",love,love,benar,0.000509,0.000664,0.001494,0.995542,0.001204,0.000587
+659,"demi allah.. yang kena siapa, yang nangis siapa.. gua jadi peran badguy banget klo begini pdhl gua yg dibikin sedih",sad,sad,benar,0.002553,0.00043,0.002369,0.001096,0.001605,0.991947
+660,pakistanis hv the attitude of woh apni zidh nah choorein hum apni wahzah kyun badalein.imran khan insan hai.essa ka assah nahi joh zameen pai marah tou sub seedhay ho jahein gai.yahan har koi apna uloo seedha karta hai boss thts the reality.,neutral,anger,salah,0.996588,0.000656,0.001469,0.000332,0.000836,0.000119
+661,"di udahin segitu aja sepi ya, kalo dilanjutin bingung juga",sad,sad,benar,0.003058,0.004137,0.000249,0.00039,0.023774,0.968392
+662,ipk 3.3 itu udah bagus ga sih?? takut banget mau kasih tau bokap kalo ipk segitu,fear,fear,benar,0.000213,0.99755,0.001494,0.000329,0.0003,0.000114
+663,sedih banget kan,sad,sad,benar,0.00048,0.000127,0.000137,0.000438,0.000387,0.998431
+664,"ngga, aku biasa sendiri nder",neutral,neutral,benar,0.000157,0.00063,0.00023,0.000315,0.998338,0.00033
+665,"sok""an kaget , dasar beban",anger,fear,salah,0.002611,0.990755,0.002485,0.000271,0.00321,0.000668
+666,"gapapa masih ada besok, ayoo tetap menyerah jangan semangat!! :(",sad,sad,benar,0.005671,0.002384,0.049209,0.001135,0.005806,0.935795
+667,ibu gurunya menjelaskan siswanya biasa saja tidur ngumpet,neutral,neutral,benar,0.000135,0.000383,0.000148,0.00019,0.998503,0.000641
+668,kalo lu ky gt ya sama aja donh sama kawan2 lu itu yg kalo deadlock ujung2nya cari serep. padahal lu sendiri yg bilang kalo kawan2 lu yuh pada bego. kerja kok modelan ky gt ga nyari mandiri.,anger,anger,benar,0.998626,0.000231,0.00033,0.000195,0.00031,0.000308
+669,"ga blh sedih"" yaa",neutral,sad,salah,0.000407,0.000134,0.00019,0.000319,0.001105,0.997844
+670,"jibe kajja lah.. sedih bgt bye.. nangis di rooftop juga sedih,",sad,sad,benar,0.000672,0.000244,0.000159,0.000432,0.000339,0.998154
+671,"keluarga gregory diberkati dengan anak yang luar biasa. samidare, adalah anak yang cepat tanggap dalam pelajaran sihir. membuat kedua orang tuanya berharap terlalu besar agar anaknya kelak akan menjadi penyihir hebat.",neutral,joy,salah,0.000815,0.001931,0.79534,0.120078,0.081011,0.000823
+672,"luffy : selain bodoh, kau juga pengecut! aku tidak menyukaimu..!",anger,anger,benar,0.992588,0.000703,0.002519,0.001787,0.001965,0.000439
+673,emm hampir setiap waktu gitu sampe panik?,fear,fear,benar,0.00203,0.992184,0.00375,0.000313,0.001603,0.000121
+674,benci tau rasanya harus bertengkar sama perasaan diri sendiri,anger,anger,benar,0.998491,0.000145,0.000276,0.000201,0.00024,0.000647
+675,aww biasa ajh .g,neutral,neutral,benar,0.000167,0.000225,0.000242,0.000141,0.998912,0.000313
+676,download video 2021 indonesia terbaru,neutral,neutral,benar,0.000246,0.000334,0.002029,0.000867,0.99565,0.000875
+677,aku kurg tau jg yg yedamtpi kok yedam pas dia buka masked nya pada kaget gtu yaa brarti klo jwoo ntr brarti udh pada tau dongg,neutral,fear,salah,0.000981,0.919458,0.002472,0.000619,0.076066,0.000405
+678,"ditungguu, semangat tinn",joy,joy,benar,0.000904,0.000893,0.938451,0.002145,0.056579,0.001028
+679,"alhamdulillah pagia"" dapet kabar baik",joy,joy,benar,0.000355,0.000401,0.972587,0.000521,0.025467,0.00067
+680,"mimpinya kayak nyata, diakhir-akhir dia pergi, nangiss aku sedih beneran anjir, rasanya sedih pake banget",sad,sad,benar,0.000494,0.000215,0.000113,0.000359,0.000307,0.998513
+681,aaksks tp w takut ntar mendadak s massal,fear,fear,benar,0.000577,0.990735,0.007433,0.000566,0.000586,0.000103
+682,"terimakasih sllu dukung bang,selamat akhir pekan sehat dn bahagia",joy,joy,benar,0.00025,0.000162,0.995152,0.001036,0.003224,0.000176
+683,tangis,sad,sad,benar,0.000863,0.000154,0.000249,0.00028,0.000471,0.997983
+684,luar biasa,neutral,neutral,benar,0.000194,0.000274,0.000188,0.000196,0.998612,0.000535
+685,kaget bener suka tetiba logout tapi ga limit,fear,fear,benar,0.000599,0.995857,0.001641,0.001352,0.000424,0.000127
+686,benci bangett,anger,anger,benar,0.997972,0.000104,0.000627,0.000399,0.000256,0.000643
+687,"hujan tak kunjung reda, setiap hari hujan mulai menemani nih,.. jadi males keluar rumah,,untungnya wifi rumah pakai indihome jadi g takut internet lemot",fear,joy,salah,0.002515,0.171878,0.550511,0.003391,0.269348,0.002358
+688,"suka banget kk flo,, yuk kita beli kk flo !!",love,love,benar,0.001867,0.0005,0.004148,0.992926,0.00031,0.000249
+689,"kita gabisa misahin org yg bucin meski pasangannya toxic. udah habis hampir 10 tahun nelen stress tentang hal yang gabisa gue kendalikan, kena imbas mental juga sampai bablas selfharming depan mereka. histeris saking meledak. kalau dia sedih gue gaperlu menyalahkan diri sendiri",neutral,sad,salah,0.2252,0.005184,0.00079,0.001603,0.020115,0.747108
+690,baru saja mengirim foto ngaringan klumpit,neutral,neutral,benar,0.00036,0.000293,0.000173,0.00024,0.996358,0.002577
+691,tadi aku lagi makan dapet notif kan kaget,fear,fear,benar,0.000184,0.996344,0.001295,0.000225,0.001759,0.000192
+692,kamu ngga zendirian kak zcazca.. kadang kakak zama temennya zuka bilang gini karena zaya dewaza zekali dan tau zcara bikin ibu koz ga marah zama zaya,neutral,neutral,benar,0.006833,0.013611,0.002864,0.000779,0.97543,0.000482
+693,sedih kiraiin lemburan ampe malem dibayar ternyata kaga,sad,sad,benar,0.00044,0.000255,0.000115,0.000372,0.000184,0.998634
+694,kangen dan sedih+overthinking wkwk. apalagi kalo baca komen2 di buku lama,sad,sad,benar,0.000335,0.000127,0.000139,0.000544,0.000507,0.998347
+695,semangat ych hari ini,joy,joy,benar,0.000213,0.0003,0.994901,0.000399,0.00374,0.000446
+696,"suka banget sama lagu barunya kangen band, gak tau udah berapa lama gak ngehype mereka dan biasku kak izzy masih tetep ganteng sama kayak belasan tahun kemaren",love,love,benar,0.000257,0.00024,0.004182,0.993664,0.000833,0.000825
+697,"coba tebak, siapa yg baru saja tersingkir dari fa cup?? inisial emyu.",neutral,neutral,benar,0.003383,0.001238,0.002596,0.00112,0.991178,0.000485
+698,enak atuh,joy,joy,benar,0.001588,0.001348,0.789425,0.001064,0.196503,0.010073
+699,semangatt walaupun dalam hati berkata bangsat,anger,anger,benar,0.94231,0.000572,0.050283,0.001119,0.003439,0.002277
+700,iya pusing apalagi lucu2. bayangin aku udh jajan 2 leot belum ada jeda seminggu aak tp aku seneng tp sedih jg kenapa bs lemah sm leot lucu kawkakaw,joy,sad,salah,0.000373,0.000554,0.000175,0.00027,0.000236,0.998392
+701,"berkoar-koar sajalah yg kek gini sudah di sumpal pakai duit la diem la termasuk yg ngamuk-ngamuk di sebut jin buang anak, jin nya saja gak marah kok..yg manusianya ngamuk-ngamuk, sadarkah kalian itu sudah di provokasi woii ? di kampung saya jg ada tempat yg disebut gitu",anger,anger,benar,0.989055,0.000477,0.000872,0.000366,0.00876,0.00047
+702,kaget liatnya,fear,fear,benar,0.000765,0.99757,0.000895,0.000303,0.000252,0.000216
+703,ko sedih banget diisi ciba biar ga kosong,sad,sad,benar,0.000816,0.000182,0.00011,0.000437,0.000214,0.998242
+704,full sedih maszehh,sad,sad,benar,0.000382,0.000174,0.00014,0.00039,0.00023,0.998684
+705,"benci banget sistem kredit. ok lah mereka mau cari untung lebih, tapi ngotak dikit lahh.. pantes emak w bacot bgt kalo 1% itu banyak beli cash di suruh indent 1 bulan udah gitu di diemin (gak ada basa basi atau nawarin lain). kalo kredit dah tuh heboh sendiri mereka nihh",anger,anger,benar,0.998707,0.000117,0.000368,0.000268,0.00024,0.000301
+706,kalau belum biasa masukin pc ke insleeve mending beli uk 6x9,neutral,neutral,benar,0.00044,0.005212,0.001445,0.000981,0.991262,0.000661
+707,fokus aja ngembangin identitas tim utk di masa depan mu sudah ancur2an sejak lewat sepertiga musim yuk mu semangat benahi tim,joy,neutral,salah,0.002082,0.000883,0.21955,0.00062,0.775338,0.001526
+708,"obs, aku udah excited banget dari awal, episode 1-3 bahkn aku sampe rewatch karna seru bgt, tp dipertengahan capek, karna aku ga terlalu suka sama drama yg alurnya lambat, kesel sendiri, padahal suka bgt sama choi ung",love,love,benar,0.009206,0.004186,0.20228,0.770887,0.010694,0.002748
+709,aku masih megang cs juga (buka preloved buku) dan suka dapat pertanyaan detail kaya gini meski mereka gajadi beli. awal-awal agak males sih tapi makin kesini aku sadar juga karena zaman sekarang banyak yang jual barang palsu dgn harga normal. jadi penjual emang harus sabar,neutral,neutral,benar,0.001606,0.001968,0.004976,0.015923,0.973652,0.001874
+710,halloo pagi pagi buka hp dapet banyak kabar baik,joy,joy,benar,0.000482,0.000528,0.920487,0.000732,0.077501,0.000269
+711,ya sukurin aja biar gk nyinyir nyebar fitnah. biasa aja keles.,anger,neutral,salah,0.000254,0.000409,0.000148,0.000218,0.998428,0.000543
+712,"nelayan sejahtera, rakyat bahagia..semangaatt gus ketum",joy,joy,benar,0.000809,0.000455,0.981282,0.0009,0.016111,0.000443
+713,"janganlah jadi serangga, jadi manusia, agar kita boleh sayang menyayangi, cia cia cia",love,love,benar,0.008294,0.002143,0.024479,0.834508,0.128101,0.002476
+714,"w clingynya suka peluk peluk bkn ini anjing, ini apaan gajelas banget",anger,anger,benar,0.890497,0.031965,0.004116,0.068869,0.003432,0.001121
+715,"iyaa bestie tp saya ky orang bego kalo online, ini krn banyak yg positif soalnya:(",anger,fear,salah,0.031512,0.480077,0.0056,0.006458,0.005562,0.470791
+716,"dikit2 kaget dikit2 kaget, kaget koq cuma sedikit",neutral,fear,salah,0.000281,0.997642,0.000645,0.000184,0.001114,0.000134
+717,asli gue sedih bgt tai,sad,sad,benar,0.000458,0.000167,0.000111,0.000481,0.000222,0.99856
+718,"ada yang buat dakwah melalui kempen. ada yang buat dakwah dengan memberi kesedaran. ada yang buat dakwah dengan polisi. ada yang buat dakwah dengan penguatkuasaan. yang sedih, yang memperlekeh mana² usaha.",neutral,sad,salah,0.001566,0.00031,0.000515,0.001095,0.083598,0.912916
+719,"kok stabilitas negara, memange 10 thn negara tdk aman, bahkan sby menyuburkan ormas2 radikal, intoleran, teroris, yg berafiliasi ke partai tertentu..narasi klhtn intelektual tp bodoh..",anger,anger,benar,0.99831,0.000235,0.000331,0.000143,0.000277,0.000704
+720,boleh dong. aku jg biasa sore,neutral,neutral,benar,0.000139,0.000279,0.000236,0.000225,0.998904,0.000216
+721,padang enak,joy,joy,benar,0.000368,0.000276,0.99225,0.000315,0.006386,0.000404
+722,nggak kaget. ada pula management rating apps di play store,neutral,neutral,benar,0.000271,0.000428,0.000906,0.000278,0.998012,0.000105
+723,pernah nonton filmnya bener2 sepi sih tpi boom! nangissss bgtttt,sad,sad,benar,0.000973,0.000295,0.006425,0.001053,0.020174,0.971081
+724,"paddy mcnair: ""luar biasa. kami memulai babak pertama dengan sangat lambat, tetapi kami pantas menang secara keseluruhan. mereka tidak memanfaatkan peluang mereka dan itu memberi kami dorongan. kami berada dalam performa yang sangat bagus.""",neutral,neutral,benar,0.000314,0.000814,0.015948,0.000772,0.980934,0.001218
+725,kok gue senyam senyum sendiri bacanya.. semangat ya!!,joy,joy,benar,0.000148,0.000364,0.9961,0.00032,0.002687,0.000381
+726,"pagi ini syahdu banget~ dingin, hujan, sepi. cocok buat rebahan anyway, morning moots. have a great weekend",joy,joy,benar,0.000876,0.000732,0.894946,0.050194,0.025172,0.028081
+727,pengen makan seblakk tp lagi irit duiitt takut ga cukup sampe akhor bulan wkwkw,fear,fear,benar,0.000298,0.995452,0.003328,0.000528,0.000181,0.000212
+728,semangat untuk hari ini,joy,joy,benar,0.000211,0.000226,0.995314,0.000377,0.003476,0.000397
+729,iganteng banget ya pacar kamu. tapi percuma kalo matanya masih suka ngeliatin masa lalu,love,love,benar,0.030748,0.078374,0.197297,0.50357,0.181759,0.008252
+730,terus ujaran naon? ujaran bangsat? ujaran kunyuk?,anger,anger,benar,0.99722,0.000231,0.001019,0.000278,0.001074,0.000177
+731,takut puasanya ga sah,fear,fear,benar,0.000291,0.998158,0.000875,0.000258,0.0003,0.000118
+732,"ketika ragu menghampiri, ikuti kata hati. beri pertanyaan, rasakan jawaban. terkadang, kamu harus belajar untuk mempercayai hati.",neutral,neutral,benar,0.000576,0.000659,0.00264,0.005454,0.990374,0.000296
+733,kalau takut kelupaan atau ga keburu bisa mintol temen buat login nder :'d semoga bisa cepet login lagi yaa,neutral,fear,salah,0.00071,0.740173,0.240299,0.00377,0.014734,0.000314
+734,gk enak bgtt iki,sad,sad,benar,0.002875,0.00049,0.002487,0.000526,0.004333,0.989288
+735,malu kali,fear,fear,benar,0.000451,0.998073,0.000616,0.000226,0.000407,0.000226
+736,kalau ketemu dongkrak antik apa gak malah takut itu bocah?,neutral,fear,salah,0.000364,0.99555,0.002301,0.00033,0.001379,7.6e-05
+737,"dibilang setia itu tuntutan. aneh bgt anjingg kalo emg udh namanya sayang mah bakal setia dgn sendirinya tanpa diminta, apalagi kl udh nikah hrsnya punya kesadaran sendiri buat setia sm pasangannya lah. tolol bgtt kesel pagipagi udh dibikin emosi",anger,anger,benar,0.998645,0.000173,0.000282,0.000309,0.000115,0.000476
+738,aku diajak nikah jaemin karena dia suka sama aku anjir beruntung banget di game ini,love,joy,salah,0.000328,0.003724,0.894936,0.09713,0.00359,0.000292
+739,aku suka british accent pas masuk kuping itu keren banget tapi ya itu ngga paham jadi suka bingungan,love,love,benar,0.000494,0.001059,0.001078,0.99658,0.000531,0.000257
+740,kebiasaan deh kasur suka posesif banget.,love,love,benar,0.001175,0.001341,0.000767,0.99505,0.001024,0.000642
+741,"kenapa single? karna tiap suka sama orang, aku doang yang suka, dianya kaga alias cinta bertepuq sebelah tangan ;/3",sad,love,salah,0.001985,0.011107,0.000998,0.649633,0.01153,0.324748
+742,sinyal kenapa suka banget bapuk tibatiba y. emosi allahu,anger,anger,benar,0.998511,0.000338,0.000212,0.000316,0.000101,0.000522
+743,takut ah tp wkwk,fear,fear,benar,0.000349,0.995871,0.002889,0.000457,0.000297,0.000137
+744,ini org kayaknya suka banget sama bruno mars,neutral,love,salah,0.00032,0.000897,0.001305,0.996698,0.000389,0.000391
+745,"iya sama"" jadi semangat abil liat vidio kamu",joy,joy,benar,0.000207,0.000307,0.993233,0.000315,0.005548,0.000391
+746,"memulai pagi dengan bismillah.... mari kita memulai ikhtiar kembali.,semangat pagi.., eeeaa",joy,joy,benar,0.000163,0.000235,0.996358,0.000324,0.002712,0.000208
+747,"the only thing i like about this 11t pro is charge cepat. less than 20 minutes dah full. tapi kadang tu selalu jugak la overcharge sebab tinggal2 je time charge pastu terus lupa. masa charge, phone panas gila. taktau la kenapa. benda nie aku tak suka ye. tapi time normal use ok",neutral,love,salah,0.003974,0.002042,0.042969,0.514478,0.416637,0.0199
+748,kalah ya,neutral,anger,salah,0.978057,0.002137,0.011199,0.0004,0.001279,0.006927
+749,kaget.. kok telat!,fear,anger,salah,0.548401,0.405948,0.038429,0.002093,0.004444,0.000685
+750,lagii rame kalo suami boleh pukul istri yaa. kalo pukul bercanda ga bikin lebam aku sih biasa ajaa tp aku tipe org yg gasuka disakitin jd kalo aku dipukul kupukul balik soalnya sayah semasa hidup gapernah pukul aku marah aja ga pernah krn ak anak satu2nya,anger,neutral,salah,0.000345,0.000406,0.000161,0.000225,0.99851,0.000353
+751,masih sepi ya,neutral,sad,salah,0.000462,0.00015,0.000125,0.000394,0.001148,0.997722
+752,ayo nder lirik dia sebelum mootsnya makin khawatir btw ini thread jualan dia ya nder,neutral,fear,salah,0.000158,0.997006,0.0015,0.000321,0.000912,0.000104
+753,srs rasa nak main member haha takut nak mintak,fear,fear,benar,0.000233,0.997955,0.001103,0.000355,0.000172,0.000182
+754,gue juga dibebasin dulu sama bapak mau main sampe jam berapa. tapi kalo sampe pagi ya tau diri aja. bapak ga marah yg was wes wos. tapi diem. ini mending ada yg ngingetin. karna sekarang ya taulah. gada tempat yg aman buat kaum hawa,anger,anger,benar,0.630836,0.00528,0.009007,0.002329,0.342979,0.009569
+755,"amit amit banget gila kek bangga bgt tu orang suka ngentot sana sini, kek big rewards buat dia, sinting banget goblok",anger,anger,benar,0.998248,0.000216,0.000473,0.000599,0.000151,0.000312
+756,gue benci sama lo!,anger,anger,benar,0.998527,0.000145,0.000616,0.000268,0.000184,0.000259
+757,"udah ikhlas kok, tapi masih sedih aja kalau di inget inget lagi",sad,sad,benar,0.000491,0.000228,0.000205,0.000401,0.001816,0.99686
+758,ini twitter knp sih?? suka banget nyesi ga,anger,love,salah,0.008505,0.032549,0.002302,0.951681,0.004144,0.000818
+759,aku selama dapet nilai nggak remidi disyukuri saja,neutral,neutral,benar,0.000167,0.0004,0.000442,0.000163,0.996668,0.002159
+760,"perbuatan salah adalah biasa bagi manusia, tapi perbuatan pura-pura itulah sbenarnya yang mnimbulkan permusuhan dan penghianatan",neutral,neutral,benar,0.001842,0.000222,0.000294,0.000324,0.996502,0.000815
+761,"good morning gantengnya aku ;3 iya maaf aku baru bangun jadi gabisa nemenin kamu sarapan, makasih loj udah buatin aku sarapan, pasti enak banget apapun buatan ayang aku suka sih *malu*",love,love,benar,0.000584,0.008445,0.018962,0.970684,0.00076,0.000565
+762,"klarifikasi di ig nya mz katanya ke resto sblm tau kl positif, itu lg nunggu hasil. pdhl kan bisa nunggu di mobil trs kl mau makan ya tinggal drive thru, gue nunggu hasil pcr aja ga kemana2, ngeri kl hasilnya positif bakal nularin, lah dia malah santai aja anjir",fear,fear,benar,0.002965,0.983614,0.001432,0.000349,0.011132,0.000508
+763,"ga punya ayang, sedih jadi fans man utd, sedih sedih²",sad,sad,benar,0.000583,0.000266,0.000143,0.000356,0.000339,0.998313
+764,"mau seburuk apapun lo, mau sebanyak apapun kesalahan lo jangan sampe lo benci diri lo sendiri karena yang harus lo lakuin cuman satu, belajar dari semua yang udah terjadi. lo bakal spesial bagi orang yang tepat.",neutral,neutral,benar,0.021571,0.00181,0.13432,0.046807,0.794383,0.001109
+765,"ya walaupun kadang gue kalo kesel suka kelewat batas. tp skrg gue lg berusaha banget biar ga negatif"" amat jadi orang minimal sopan lah",neutral,anger,salah,0.582478,0.011855,0.010689,0.008514,0.381999,0.004465
+766,selamat pagi juga teh gimana kabar dipagi ini semoga tuhan memberikan kesehatan dan dilimpahkan rejeqi nya,neutral,neutral,benar,0.000391,0.001581,0.459048,0.001749,0.536682,0.000549
+767,"jangan sedih jangan galau gue punya mbah dukun langganan yang mujarab, kalau mau gue kasih alamatnya nanti nih.",neutral,neutral,benar,0.000794,0.000996,0.001578,0.000711,0.994781,0.00114
+768,klo bener semua takut,fear,fear,benar,0.000252,0.996678,0.001069,0.000202,0.001701,9.8e-05
+769,ada yang mulai sebar bacot!! pesan prabowo ke seluruh kader gerindra: jangan jauh-jauh dari ulama!,anger,anger,benar,0.972031,0.000621,0.015574,0.001381,0.009892,0.000501
+770,"di negara taiwan tu lo joss kedelai jadi minyak goreng, biji matahari bisa jadi minyak goreng, bunga2 warnanya kuning ke emasan jadi minyak goreng, luar biasa di indonesia lo kaya raya bahan baku kok masih langka minyak goreng. stop goreng menggoreng dehh di rebus aja masaknya",neutral,neutral,benar,0.000516,0.000191,0.001586,0.000327,0.996915,0.000465
+771,knapa dh suka banget nyerang love language gue,anger,love,salah,0.00443,0.020533,0.001479,0.969745,0.002919,0.000893
+772,"mjb, itu janji jiwa nya biar udah dua hari masih enak rasanya? gk basi?",fear,neutral,salah,0.00178,0.00058,0.002026,0.000162,0.994849,0.000603
+773,pls ini tuh tipe yoongi banget tiap nge prod laguu. terus ini tuh tipe jungkook banget yang suka ngasih adlibs di bagian yang kosong. kayakk yaampunn yoongi jungkook tuh emang diciptain buat saling ngelengkapin. t__t,love,love,benar,0.09621,0.044253,0.008769,0.777161,0.047604,0.026002
+774,senang bangett,joy,joy,benar,0.00031,0.0003,0.992579,0.000518,0.005698,0.000595
+775,"tapi kalau pengin paham lebih enak baca recap di youtube?google daripada pas lagi dalam in game, coba search dan baca2",neutral,neutral,benar,0.000264,0.000919,0.000786,0.000256,0.997613,0.000161
+776,demi allah benci banget sama gwinam,anger,anger,benar,0.99838,0.000133,0.000295,0.000238,0.000178,0.000776
+777,nugget dan sosis rebus itu enak ygy,joy,joy,benar,0.000451,0.000278,0.979273,0.000633,0.019111,0.000254
+778,aku hanya manusia biasa yang tak sempurna adn kadang salah..,neutral,neutral,benar,0.001628,0.001275,0.001112,0.001497,0.948107,0.046381
+779,kok pada berani ya sama stranger.. apa ga takut h-word? tetep safe sex ya nder.,fear,neutral,salah,0.006673,0.323078,0.227758,0.006595,0.435599,0.000298
+780,"eh aku ganti dn, masi kenal gakk? lagi suka banget sama nama panggilan ai sksk",love,love,benar,0.000733,0.001431,0.002133,0.992573,0.002406,0.000724
+781,"glad to know that, semangat sender! itu tiap semester udah ada peningkatan bagus bgt. semoga dilancarin skripsinya ya ;3",joy,joy,benar,0.000129,0.000359,0.997403,0.000972,0.000862,0.000276
+782,word cant describe it. gue suka banget sama bc sekarang ini top 1 anime kesukaan gue sih,love,love,benar,0.000271,0.000437,0.0035,0.994656,0.00089,0.000246
+783,sing semangat mbake..,joy,joy,benar,0.000301,0.000411,0.992552,0.000387,0.005621,0.000729
+784,"manusia bodoh, sm anak kecil aja begitu. kalo gk suka yaudah tinggal skip. jgn rasis gitu, hadeehh setan setan, itu yg komentar pasti lebih serem dri setan",anger,anger,benar,0.997555,0.000719,0.000402,0.000348,0.000775,0.000202
+785,kaget kirain kelirik taunya bukan as lihat akunnya,fear,fear,benar,0.000326,0.998215,0.000766,0.000199,0.000354,0.000141
+786,"dari sekian banyak komenan army kenapa si s*tan yang ke notice si . emang bener, seberapa baik manusia tetep ada aja yang ga suka, tapi tae jangan khawatir masih banyak army yang sayang tae. ilysm ;3 we love you taehyung",love,love,benar,0.000348,0.000543,0.000965,0.997163,0.000526,0.000455
+787,masih dongg wkkwkwtar klo gk semangat gk bisa bucinin bebep2 aku,joy,joy,benar,0.000276,0.000533,0.984058,0.000311,0.014412,0.00041
+788,"sedih, melas, tur kecewa sama diri sendiri. ngedumel wae nanging raono perubahan e. kudu pie nek wes ngene??",sad,sad,benar,0.00149,0.000311,0.000144,0.00061,0.000202,0.997243
+789,aku suka loh ama kamu kpn bisa ketemu sayang,love,love,benar,0.000376,0.000529,0.000686,0.99752,0.000354,0.000535
+790,"ini penilaian objektif ya nder, menurutku dari pemikiran yg km ungkapkan di menfess ini bahkan menunjukkan km belum cukup matang dan dewasa nder, yg diliat jgn imajinasi masa depanmu yg bahagia, pikirinnya kira2 nanti resiko cerainya seberapa besar ya? u will think twice",neutral,neutral,benar,0.000609,0.001596,0.034619,0.001053,0.961612,0.000512
+791,"semoga lancar lancar saja,lanjut pekerjaan yg kemarin.",neutral,neutral,benar,0.00014,0.000318,0.000939,0.000162,0.998057,0.000385
+792,"ralf rangnick: ""di babak pertama kami seharusnya dengan mudah dapat unggul 3 gol, dan babak kedua kami juga memiliki peluang. kami seharusnya memenangkan pertandingan di waktu normal. melalui adu penalti, kami tahu apa pun dapat terjadi.""",neutral,neutral,benar,0.000691,0.000841,0.004655,0.000663,0.992426,0.000724
+793,"wow sangat berbeda hahah, semoga hari sabtunya ikutan cerah juga",joy,joy,benar,0.000117,0.000317,0.995774,0.000452,0.003091,0.000249
+794,semangat y yang lain ueueu,joy,joy,benar,0.001416,0.000674,0.933723,0.00296,0.059866,0.001361
+795,kali ini suka banget sm layout nya,love,love,benar,0.000366,0.000451,0.000951,0.997556,0.000313,0.000364
+796,"hehehe..kalau aku kasian ke diri sendiri karena kelemahan dan kekurangan-kekurangan yg aku punya jujur aja aku membenci hal itu, aku benci kelemahan dan kekurangan-kekuranganku banyak hal-hal yg gk bisa kulakukan karena hal itu doakan aku semoga bisa jadi lebih baik",sad,anger,salah,0.988913,0.000724,0.000313,0.001089,0.001144,0.007817
+797,semangat mbak,joy,joy,benar,0.000334,0.000339,0.992448,0.000341,0.005971,0.000569
+798,enak dong :),joy,joy,benar,0.000746,0.000934,0.940996,0.00063,0.054453,0.002242
+799,bukan siapa2 tapi merasa prihatin saja sebagai sesama anak bangsa,neutral,neutral,benar,0.000824,0.002411,0.001054,0.001566,0.649743,0.344402
+800,plis yah gua tuh benci bgt kalo udh rapi tapi tiba tiba kebelet berak,fear,anger,salah,0.998694,0.000239,0.000258,0.000319,9.3e-05,0.000397
+801,"gue dicegat sama diaa firasat gue udh nggak enak nih sumpah. dia bilang ""za, gue kangen sama lu"" gue kaget dong anjritt, gue diem kek org bego sumpah trs dia langsung pergi gitu ajaa ninggalin gue yg lagi cengo.",joy,fear,salah,0.022057,0.970488,0.001777,0.000943,0.001421,0.003314
+802,"cjr bangsat! perusak moral ! masih kecil udh ngajarin cinta""an, belum sunat aja sombong ! dah sono pergi kelaut aja ! cc : all comati",anger,anger,benar,0.998318,0.000164,0.00083,0.000238,0.000238,0.000212
+803,bodoh,anger,anger,benar,0.997783,0.000145,0.001042,0.000242,0.000372,0.000417
+804,paling benci kalo emak bapak udh ngomongin jodoh. im still fuckin 19,anger,anger,benar,0.997676,0.000202,0.00086,0.00054,0.000308,0.000413
+805,"anjay ini 2p kegedean ternyata gampang lepas pula, takut kececer jadinya",fear,fear,benar,0.00024,0.997495,0.001468,0.000401,0.000263,0.000133
+806,pengen berduaan tengah malem di tempat sepi sm suami sampe kita digrebek polisi/satpol pp terus tunjukin aja buku nikah kita ke depan komuknya,neutral,neutral,benar,0.001938,0.003392,0.002474,0.011027,0.979843,0.001326
+807,"sesaat sebelum lepas landaas, biasanya gk begitu sedih, kok skrg sedih..campur ngantuk juga",sad,sad,benar,0.000344,0.000151,0.000196,0.000359,0.003367,0.995584
+808,"gue yang cewe aja ngeliat ini sukaaaa banget, gila sih.",love,love,benar,0.001129,0.002061,0.00094,0.994416,0.000778,0.000677
+809,"salah satu manfaat revenge kill them with kindessâ adalah gaperlu musuhan, ga perlu cape marah marah, ada saatnya mereka see your worth and come to you.",neutral,neutral,benar,0.007788,0.001175,0.196874,0.021831,0.771083,0.001249
+810,sedih hati syafakillah my fav girl. cepat2 positive cantik n chumils jehh!! see you soon.,sad,sad,benar,0.000373,0.000182,0.000161,0.001494,0.000295,0.997494
+811,"eitss jangan marah marah mom, nanti asi enggak keluar",anger,anger,benar,0.957618,0.004018,0.014093,0.001387,0.022226,0.000658
+812,skr baru luu semua bikin gerakan cuci tangan??belajar dulu sana sama dokter odgj gk tau malu bangsa ini,anger,anger,benar,0.56837,0.047808,0.036052,0.00139,0.345408,0.000972
+813,sedih ya,sad,sad,benar,0.000368,0.000157,0.00015,0.000381,0.00031,0.998633
+814,yuk istirahat lebih cepat semoga besok dapat kabar baik,joy,neutral,salah,0.000243,0.000452,0.004899,0.00021,0.993392,0.000803
+815,gw sih malu..klo digituin,fear,fear,benar,0.0003,0.998016,0.001005,0.00025,0.000288,0.000142
+816,berani untuk tidak nyuru jokowi turun dari mobil atau datang kesuatu tempat agar tidak terjadi kerumunan saja mereka tidak mampu. padahal lebih mudah cuma satu orng yg dilarang.,neutral,neutral,benar,0.003272,0.000317,0.000909,0.000351,0.994597,0.000554
+817,semoga hari ini ada kabar baik,neutral,neutral,benar,0.000149,0.000763,0.006091,0.000285,0.991789,0.000923
+818,mungkin karena orang dewasa sudah biasa menahan perihnya kehidupan. makanya samponya dibikin perih juga.,neutral,neutral,benar,0.000616,0.007075,0.000909,0.000302,0.99023,0.000868
+819,wes kesel + kecewa,anger,anger,benar,0.995583,0.000164,0.000848,0.000339,0.000168,0.002899
+820,"saat itu juga pengen gua tonjok tapi ditahan jadinya gua dorong aja ampe jatoh dari bangku kalo suka tu bilang, lah ini malah bikin 3 kelas benci gua semua manaan ada yang bikin grup ""haters nya bella"" kenapasi alay banget goblok",anger,anger,benar,0.998681,0.000128,0.0004,0.000323,0.000143,0.000326
+821,"berarti gravity probe-b sudah menyerah? oke. fix. kamu ini baperan, bodoh dan ingin terlihat pinter. ngaku psnteis, yang dibicarakan perasaan. huek. pakai simbol biar kelihatan anak pinter ngerti atom, padahal nggak tahu apa2. malu aku malu, karena ketahuan bohong",anger,anger,benar,0.988245,0.008332,0.00174,0.000375,0.000823,0.000486
+822,"kenapa ya orang suka banget ujar kebencian, ga mikirin perasaan orang lain tuh sedih atau kepikiran gituu, aku jadi takut makin banyak orang jahat",fear,fear,benar,0.02047,0.971964,0.002114,0.003642,0.001304,0.000507
+823,aku sih suka. kayak solar system gitu. huhuhu entah kenapa aku suka banget liatnya.,love,love,benar,0.000351,0.000588,0.001166,0.997061,0.00037,0.000464
+824,kasi garam biar enak,neutral,neutral,benar,0.008848,0.001087,0.406976,0.002042,0.576174,0.004874
+825,"sumpah ya tuhan, maaf banget. tapi semoga dia dpt balasan karma setimpal krn ga adil dan suka nipu bawahannya.",anger,anger,benar,0.677465,0.011779,0.00235,0.003939,0.000894,0.303573
+826,terlihat meyakinkan namun menyakitkan suatu sat kau akan mengingat ku entah sbg org bodoh yg berhasil engkau tipu atau sbg org baik yg kau sia2kan,sad,sad,benar,0.01344,0.000529,0.00021,0.000644,0.000636,0.984541
+827,pliezt walaupun gw gatau yg lakik tp lucu banget kl di gabungin wkwkkw karena suka gemes sm yuh nya ariana grendong,love,love,benar,0.000495,0.000936,0.020877,0.976845,0.000561,0.000286
+828,memfilter org org yg toxic yg suka ngurusin hidup orang. parah banget ngerinya,fear,anger,salah,0.997708,0.000276,0.000325,0.000335,0.000262,0.001095
+829,"ihh, mau marah!!",anger,anger,benar,0.997669,0.000229,0.001374,0.000285,0.000209,0.000234
+830,tag doinya biar gak sepi liburannya,neutral,neutral,benar,0.00025,0.000266,0.000387,0.000193,0.997551,0.001353
+831,jujur takut digetok mami beli hoodie lagi,fear,fear,benar,0.000226,0.997392,0.001536,0.000406,0.000326,0.000115
+832,7 arti mimpi menggali kuburan yang menakutkan: tak perlu takut saat mengalami mimpi menggali kuburan.,neutral,neutral,benar,0.000905,0.014924,0.002407,0.002246,0.978578,0.000941
+833,"kadang gue sedih kenapa jd orang yg kalau ada apa2 diampet dewe, kan jd mumet dewe",sad,sad,benar,0.000477,0.000556,0.000113,0.000875,0.000235,0.997743
+834,"ada ga sih cewe yang tulus ke aku, takut patah hati",fear,fear,benar,0.000206,0.998186,0.00054,0.000395,0.000219,0.000454
+835,but today presentasi geo malu banget tapi legaaaa wkwkwk,joy,joy,benar,0.000264,0.007217,0.990563,0.000924,0.000619,0.000413
+836,"hihi, semangat trs ka bikin au nyaa! tulisan kk bagus bagus bgtt soalnya",joy,joy,benar,0.000226,0.000195,0.99639,0.000673,0.002346,0.00017
+837,"pagi ini gk sengaja ketemu bestie yang baru nikah, seperti biasa kalau ketemu suka cerita dari hal yg gk penting sekali pun. sampai dimana! dia gk sengaja bilang kalau gk bahagia, dan gk ada rasa sama lakinya. syok? pasti! jadi intinya, nikah gk cukup hanya dengan kata' ""mampu""",joy,fear,salah,0.000805,0.977331,0.010985,0.001243,0.005316,0.00432
+838,"dipakai untuk acara pernikahan tuh, bodoh.. kunjungi ke tkp jangan cuma maen jempol aja luu.. keree gk punya ongkos, gw bayarin dah, gw mah gitu orangnya",anger,anger,benar,0.998729,0.000159,0.000375,0.000207,0.000192,0.000338
+839,"hidup hanya sekali, jadi nikmai saja kawan :d",neutral,neutral,benar,0.000416,0.000448,0.001599,0.000602,0.946009,0.050926
+840,"gue jg tadi salah nder jawabnya, tpi bomat, who cares? biarin ajaa. lagian lu dah hebat mau dan berani jawab pertanyaan gurunya, jadi gausah malu ya nder",neutral,neutral,benar,0.321936,0.031497,0.257423,0.005327,0.383056,0.000761
+841,"aku loh sering banget begini,sampe temen-temenku suka sampe sumpah serapahin aku asli lupa banget,kayak berasa udah ngebales,eh taunya aku balesnya dalem hati sampe ada yang 6bulan kemudian batu ku bales,itupun aku ngehnya gara2 scroll chat,kalo ngga scroll bisa setahun:""(",sad,love,salah,0.013504,0.04246,0.003073,0.723044,0.048181,0.169737
+842,sedih suffer kecewa,sad,sad,benar,0.000464,0.000159,0.000134,0.000472,0.000234,0.998537
+843,"aku pake charming wanginya tahan lama bahkan klo kringetan, wanginya tambah nempel di baju. klo freshy wanginya bunga banget, aku gk begitu suka bunga jd charming worth to try buat aku",love,love,benar,0.000421,0.00137,0.005783,0.984219,0.006786,0.001422
+844,"happy b'day dedek jiee. adek nuna udah gede. ttap jd maknae yg sabar menghadapi kelakuan abang2ny yah. nuna syang jisung. bahagia terus yh. tenang aja, jisung ttap jadi maknae kesaayangan & yg pling kiyowok,,",joy,joy,benar,0.000392,0.000394,0.993523,0.003048,0.002517,0.000126
+845,"happy birthday, valee. bahagia selalu!! ;33",joy,joy,benar,0.000172,0.00033,0.997099,0.001442,0.000664,0.000294
+846,"pagii!! mau ngenalin anak lama yg ak pribadi suka banget sm backstorynya krn kyk fabel xixi ini malam sm senja. dulunya mereka hewan asli, lho. tp dewi bulan dan matahari ngerestuin mereka jd manusia krn beberapa hal",joy,love,salah,0.000262,0.000899,0.008276,0.988333,0.00165,0.000581
+847,"sch! sender pernah dikasih ini sama guru sender waktu smp mak jelbb pas dikasih , sekarang sender udah sma klas 2 tpi masih suka youtube-an apa lagi ngdrakor, bener bener susah banget lepasnya",neutral,sad,salah,0.148246,0.010855,0.005709,0.006661,0.051773,0.776755
+848,"100 days my prince, ini wajib banget ditonton apalagi kalo suka romcom",joy,joy,benar,0.000656,0.001741,0.657218,0.325347,0.013672,0.001366
+849,loka open verif dijamin amanah trusted juga mastip 15 maret 2022 ramah kok pren tidak galak (.) jangan ragu langsung dm/wa di bionya ya! yg mau verif lainnya juga bisa fast respon : 2,neutral,neutral,benar,0.000302,0.001981,0.007663,0.000761,0.989076,0.000218
+850,baru bangun langsung disambut kabar menenangkan,joy,joy,benar,0.000329,0.000473,0.992006,0.000334,0.006415,0.000442
+851,suka marah,anger,anger,benar,0.996244,0.000152,0.000764,0.001315,0.000827,0.000698
+852,morning ninyan! awak jangan ikut murung jugak okay?,neutral,joy,salah,0.0106,0.000908,0.748472,0.002361,0.236901,0.000758
+853,"haii jugaa boleh temenan gak min, jujur tweets kamu seru banget dan sering seliweran di tl suka liatnya!! telat gak sih min baru nawarin diri :d",joy,love,salah,0.000376,0.001086,0.003897,0.993939,0.000458,0.000244
+854,"pas sange, pingin ngelakuin itu sama seseorang tapi takut..",fear,fear,benar,0.000232,0.998079,0.000986,0.000324,0.000221,0.000157
+855,"alhamdulillah dia sehat baik-baik saja.. mau titip salam? nnti saya sampaikan..,,",neutral,neutral,benar,0.000128,0.000444,0.001351,0.000139,0.99746,0.000478
+856,"aku lagi hari terakhir di bali, suwepi. udah kayak kota mati. belum banyak aktivitas sejak pandemi. bener sepi pol.",neutral,sad,salah,0.000884,0.000255,0.000216,0.000486,0.008016,0.990144
+857,"bagaimana kalian mengatasi rutinitas yang membosankan di kantor? kr! posisi kerja sendirian, sepi dan gabut. jd kalo pagi2 gini berangkat ke kantor bawaannya maless.",neutral,sad,salah,0.180725,0.003832,0.002513,0.001988,0.072028,0.738913
+858,"aaaaa sender seneng banget akhirnya au sender mulai rame dulu ga ada yang nungguin, sekarang yang nungguin hampir 300 orang semangat para author!! jangan sedih au kalian masih sepi, pasti akan ada waktunya buat rame okayy",joy,joy,benar,0.00023,0.000209,0.994974,0.000603,0.003622,0.000362
+859,"semangaatt kak! buat ga dengerin kata orang susah banget emang, tapi saya berdoa semoga kakak punya support syatem yg baik. tetap semangat ya kak, semoga lekas sembuh, gbu",joy,joy,benar,0.000266,0.000329,0.994748,0.000537,0.003821,0.0003
+860,suka banget cantik tasnya,love,love,benar,0.000471,0.00051,0.000928,0.997276,0.000344,0.000471
+861,"demi keamanan data yg dimaksud, mohon kesediaan bpk untuk mengirimkan pesan ke email mandiricare.co.id atau menghubungi layanan mandiri call 1400 agar dilakukan pengecekan lebih lanjut. semoga sehat selalu. tks~fatma (2)",neutral,neutral,benar,0.000339,0.003657,0.01951,0.001031,0.974637,0.000827
+862,gw yakin kedepannya lockey sedih kalo liat gambar ini,sad,sad,benar,0.000306,0.000194,9.1e-05,0.000476,0.000381,0.998552
+863,ngulet di kasur kenapa enak banget?? wkwk,joy,joy,benar,0.000169,0.000484,0.997631,0.000423,0.001071,0.000223
+864,tak sah tak bodoh,anger,anger,benar,0.997463,0.000115,0.000591,0.00025,0.00115,0.00043
+865,"haalooww bocil sunuu, selamat hari sabtuu, selamat weekend, jangan lupa senyum dan bahagia selalu hari ini, jangan lupa sarapan, trus minum air putih yang banyak biar kuat, have a wonderful day todayy",joy,joy,benar,0.00021,0.000192,0.995384,0.000869,0.003223,0.000122
+866,semangat presidenku.. presiden kita..,joy,joy,benar,0.000238,0.00025,0.99628,0.000341,0.002637,0.000255
+867,tapikan asahi.. oh iya asahi orang ngawi .. nghokey,joy,anger,salah,0.657841,0.002516,0.005457,0.002327,0.326929,0.00493
+868,lemes maszehh namanya juga emyu kadang bikin bahagia kadang juga kecewa bukan begitu,sad,sad,benar,0.001056,0.00018,0.000151,0.000498,0.00025,0.997866
+869,kurang 400k sampe target yoo semangat markf,joy,joy,benar,0.000441,0.000629,0.971154,0.000389,0.025679,0.001709
+870,"banyak fans tersakiti. entah dr bws atau shipper main couple di series. posisi win sama female lead di series baru jg jadi serba salah. mereka mau deket ke bright nanti dihujat, gak deket dibilang gak ada momen dan itu jg ngebuat fans kecewa.",sad,sad,benar,0.011585,0.000525,0.000245,0.001018,0.000244,0.986384
+871,"nah itu tau club kebanggaan antum tolol, tpi kok antum masih mau jadi fans nya?",neutral,anger,salah,0.99825,0.000162,0.000647,0.000288,0.000385,0.000268
+872,perasaan takut kecewa hanya akan membuat kita takut menatap masa depan.,neutral,fear,salah,0.000165,0.997785,0.000589,0.000195,0.001059,0.000209
+873,"aku ngadu ke dia dong, tatang marah ngajak aku ke tempat ayato. disana dia langsung ngomelin ayato. ""lu jadi ketua kelompok ga becus banget sih?! malah anggota lu yg nyariin buat ngajakin kerja kelompok sampe babak belur begini diboongin preman sekolah!""",anger,anger,benar,0.998505,0.000208,0.000565,0.000228,0.000198,0.000297
+874,suka kagum banget sama cowo yang ambiss sama masa depannya,love,love,benar,0.000454,0.000851,0.001158,0.996387,0.000434,0.000717
+875,takut tp ttp percaya diri,fear,fear,benar,0.00035,0.997135,0.001605,0.000362,0.000444,0.000104
+876,gua sedih bgt liat foto2 cogan,sad,sad,benar,0.000382,0.000208,0.000113,0.000693,0.000218,0.998386
+877,ohh myy yuzu keren banget pliss suka banget sama coveran nya yuzu yang ini kalian moots ku harus dengerin ini,love,love,benar,0.000395,0.00058,0.002642,0.995562,0.000555,0.000266
+878,ketika dokter pembimbing demanding suka nanya2 tetapi dia baik banget,joy,neutral,salah,0.001062,0.006266,0.070256,0.289221,0.631716,0.00148
+879,that takut ngebungkus tho,fear,fear,benar,0.000504,0.997585,0.001211,0.000307,0.000306,8.8e-05
+880,"gua bangun-bangun jam 6:45, panik bat anjir. udah siap-siap mau ngga mandi kesekolah, eh ternyata hari ini libur gegara guru ada yang meninggal. bangsat emang. udah panik bat anjir",anger,anger,benar,0.98362,0.013665,0.001006,0.000467,0.000226,0.001014
+881,"""bukan uang banyak yg perlu kita punya. tapi ngobrolin rencana2 indah aja udah bisa bikin kita bahagia."" - mama",neutral,neutral,benar,0.00065,0.000174,0.003282,0.00052,0.994823,0.000551
+882,alhamdulillah pagi ini dapet kabar baik,joy,joy,benar,0.000187,0.000287,0.993492,0.000415,0.005353,0.000266
+883,grub b ngeri kali,fear,fear,benar,0.000247,0.998353,0.000795,0.000227,0.000215,0.000163
+884,gue dulu pernah bahas ngerinya jalinsum..mau jalan biasa atopun tol bagi penjahat gak ada bedanya..petugas harus lebih bernyali dibanding penjahat2 disana..,neutral,neutral,benar,0.001292,0.000502,0.000932,0.000282,0.996721,0.00027
+885,yuuta t_____t semangat di sendai,joy,joy,benar,0.000274,0.000359,0.989967,0.000453,0.008157,0.00079
+886,"jangan pernah lelah dan putus semangat, karna ini derby della madoninna,milano siamo noi,momen derby della madoninna kapan yang tak terlupakan buat kalian?,",neutral,neutral,benar,0.001187,0.000467,0.290389,0.001826,0.704819,0.001312
+887,"gue sering ada di posisi sedih jadi waanjai. satu sisi, mewgulf itu sumber kebahagiaan buat gue, dan mereka itu candu. tapi sisi lain, gue tau kalau ini tuh salah. tiap malem overthinking, do i've to leave them? tapi gimana caranya gue pergi dari sumber kebahagiaan gue?",sad,sad,benar,0.013791,0.001734,0.000967,0.003446,0.119464,0.860598
+888,"min, kalau ada yang mau main badminton bareng. bisa banget join, di gor saratoga sore ini jam 4-6 sore. monggo join saja, trims min.",neutral,neutral,benar,0.000125,0.00089,0.000581,0.000517,0.997604,0.000283
+889,"aku udah open seperti biasa ya! hehe yuk yang mau order bisa banget nih langsung dm atau wa aku, have a nice day guys!",neutral,neutral,benar,0.000118,0.000318,0.006639,0.000626,0.992056,0.000243
+890,"kalo bapak dulu waktu sekeluarga masih ngerantau, tau banget kalo gw suka pisang ambon. setiap pulang kerja gapernah lupa pasti bawain pisang ambon buat stok bbrp hari, kalo abisan dibeliin lagi. seneng bgt kalo liat gw makan pisang lahap:') sayang bapak",love,joy,salah,0.000887,0.001038,0.587356,0.408442,0.001406,0.000871
+891,kamu marah gak kalo digetok?,anger,anger,benar,0.97608,0.018141,0.001744,0.000722,0.003084,0.000229
+892,senang bermain salju,joy,joy,benar,0.000238,0.000327,0.97482,0.000953,0.023038,0.000624
+893,huahh benci covid bangett. semoga berhenti di jimin tidak ada jungkook dan juga taehyung. no god pliss,anger,anger,benar,0.998249,0.000154,0.000693,0.000344,0.000175,0.000386
+894,baca komenannya sungguh menguras emosi asu,anger,anger,benar,0.994888,0.000106,0.000601,0.000488,0.000784,0.003132
+895,iya kan sedih..,sad,sad,benar,0.000433,0.000167,0.000151,0.000257,0.000511,0.998482
+896,"kenapa ya, kalo au bxg peran mingyu tuh pasti jadi cowo sempurna yang buciin banget sama cewenya, kalo wonu perannya pasti jadi cowo brengsek yang suka nyakitin cewenya. tp kenapa pas au minwon mingyunya yg jd cowo brengsek se brengsek-brengseknya cowo dan wonu jd yg tersakiti.",neutral,anger,salah,0.842705,0.013325,0.001985,0.060187,0.002101,0.079696
+897,"wkwkw infp bener bgtt. udah gelisah gelisah panik tapi tetep kek, ""haduh sebentar lah main farmville dulu"" ""duh ngantuk yaudahlah tidur dulu""",fear,joy,salah,0.001279,0.033662,0.960951,0.001403,0.002512,0.000193
+898,"aku jengkel liat si akun yunnie azza a.k.a princes manula inj mb. cari nafkah aja masih berjuang di negara orang lain, sibuukk ngejahatin circle mb ivone di tl. dr kemarin sy liatin ss tweetnya, ngefitnah terus2an.",anger,anger,benar,0.99859,0.000215,0.000406,0.000341,0.000196,0.000252
+899,kaget gw jelek bgt tolong,fear,fear,benar,0.000569,0.997907,0.000634,0.000374,0.000198,0.000318
+900,alhamdulillah jimin pagi yg baik kabar yg baik,joy,joy,benar,0.000256,0.000565,0.962385,0.000517,0.035677,0.0006
+901,"selain sharing dan belajar bersama, tentu saja kamu bisa berkenalan dengan rekan lain : kamu berjejaring :)",neutral,neutral,benar,0.000163,0.000417,0.007916,0.000889,0.990268,0.000347
+902,"halo dearest sender, ayo sini sama kak vin kita ngobrol. kak vin dengerin keluh kesah kamu sekalian kasih saran. jangan takut untuk keluarin semua keresahan dan isi hati kamu ya. tentunya tidak judgemental kok. kalau kamu tertarik, boleh langsung hubungi",neutral,neutral,benar,0.001176,0.005897,0.164212,0.041824,0.786477,0.000413
+903,"oalah, semangat bi",joy,joy,benar,0.007738,0.001763,0.716907,0.002225,0.265285,0.006082
+904,"jangan pernah lo sia2in, lo kecewain, lo sakitin orang yg sayang dan udah nyaman sama lo demi orang yg lo suka. jangan!",fear,anger,salah,0.994562,0.00134,0.000853,0.002313,0.000345,0.000587
+905,"yang no 3 ""izinkan suami berpoligami,untuk mencegah perzinahan"" aduhh goblok banget ya jadi orang, jadi selama ini pernikahan itu zina gitu? dan poligami itu bagus & dianjurkan diagama gitu? helloww diagama gaada tuh 1 kontol harus 2 lubang. bajingan bangsat lo",anger,anger,benar,0.998439,0.000136,0.000636,0.000211,0.000153,0.000425
+906,"apabila kita memiliki kebesaran hati maka kita tdk akan mudah marah, kecewa dan tersinggung.",neutral,neutral,benar,0.001935,0.000796,0.046469,0.006168,0.94435,0.000282
+907,weekend ruined. haih penat la bodoh jadi supporter mu ni,anger,anger,benar,0.939527,0.000396,0.009044,0.001083,0.038402,0.011548
+908,kemaren nangis kangen jimin skrg dapat kabar dia sembuh puji tuhan banget,joy,joy,benar,0.000326,0.00024,0.993634,0.003628,0.000799,0.001374
+909,hahaha lebih enak pakek nalar daripada mikir itung itungan,joy,joy,benar,0.00508,0.000799,0.986558,0.000915,0.006433,0.000214
+910,kalau weekend gini mah udah biasa ganti dn alias budak event.,neutral,neutral,benar,0.000223,0.000305,0.000405,0.000466,0.998365,0.000236
+911,"sedih si aku, kan malem hpnya dah disita lagi, dahal sedihnya + overthinking nya malem, terus gimana",sad,sad,benar,0.000641,0.000184,0.000151,0.000397,0.000286,0.998342
+912,kalo pusing sama sedih pasti jadi kangen rumah,sad,neutral,salah,0.001327,0.001204,0.154639,0.09753,0.577931,0.167368
+913,"mun sepatah ku becakap, kau utuk. baik tah ku diam. pastu kau marah pulang aku diam? ngak paham",anger,anger,benar,0.860716,0.001201,0.001559,0.000631,0.12919,0.006703
+914,"semangat buat hari ini ya!! u deserve to be happy. anw, jgn lupa sarapan ayaa",joy,joy,benar,0.000356,0.000236,0.995121,0.001292,0.002734,0.00026
+915,"pengen cuddle, tapi malu aku karna takut klo tidur ngorok",fear,fear,benar,0.000195,0.99823,0.000923,0.000276,0.000242,0.000134
+916,"wkwk sama nderr tapi aku santai aja sih soalnya ada jaehyun, tmn rl ku yg ngatain q galakun pun cowonya modelan .. ah sudahlah",neutral,neutral,benar,0.000302,0.000683,0.00256,0.00031,0.995994,0.000151
+917,"lah lah kaget dong aku, kok kamu malah sedih??",fear,sad,salah,0.164602,0.024592,0.006162,0.001975,0.106275,0.696394
+918,eh btw maaf banget ya liana gue spam mentab lo makasih sangmilnyaa suka bangett haa,love,love,benar,0.001745,0.001866,0.000638,0.994628,0.000603,0.00052
+919,"setuju, lebih puas ajaa",joy,joy,benar,0.003613,0.000822,0.787756,0.002172,0.203501,0.002136
+920,bikin kaget anak orang,fear,neutral,salah,0.333589,0.227488,0.004848,0.0011,0.428337,0.004639
+921,"semoga kamu tak perlu mengenal sedih ku, semoga kau mengenal ku, yang hanya ku, dengan segala baik dan buruk ku..",sad,neutral,salah,0.000631,0.000985,0.462016,0.011913,0.518445,0.006009
+922,ya allah aku takut kalau ada host yang main ratio sama fanbase kpop :(,fear,fear,benar,0.000197,0.998101,0.000815,0.000448,0.000169,0.00027
+923,denise ih gila gua sedih banget denise langsung deg jantung gua,sad,sad,benar,0.000702,0.000382,0.000113,0.000493,0.000138,0.998172
+924,sedih bgt gk sii,sad,sad,benar,0.000361,0.00019,0.000133,0.000561,0.000216,0.998538
+925,huhuu suka banget bangettt sama konsep cb taeyeon kali ini,love,love,benar,0.000359,0.00044,0.001026,0.997399,0.000355,0.000421
+926,"kemarin ngeluh, kalau masih ada alm. bapak, pasti doi yg antar jemput kerja. eh td malam langsung mimpi diantar sama doi pergi kerja. ini bapak ku masih ada atau tidak sih? agak takut",fear,fear,benar,0.000215,0.998442,0.00072,0.000202,0.000218,0.000204
+927,"semangat jalani hidup dengan bahagia yang seperlunya, bersedih dengan seperlunya, dan bersyukur sebanyak-banyaknya",joy,neutral,salah,0.002689,0.001217,0.385301,0.004442,0.600273,0.006078
+928,gpp bro santai saja,neutral,neutral,benar,0.000272,0.000296,0.000181,0.00024,0.997005,0.002006
+929,"kaget banget pas nonton yang bagian ini, tapi abis itu ngakak karena ekspresi dia gemes lo",joy,joy,benar,0.000916,0.086944,0.900689,0.008394,0.002419,0.000637
+930,jangan pernah merendahkan diri sendiri karena kita itu luar biasaa,neutral,neutral,benar,0.000367,0.000367,0.000428,0.000324,0.998316,0.000198
+931,moots gue pada ghaib yah takut deh,fear,fear,benar,0.00027,0.997979,0.001104,0.00029,0.000239,0.000117
+932,semangat mar..,joy,joy,benar,0.000341,0.000306,0.994633,0.000351,0.003905,0.000464
+933,matimatian berusaha sayang sm diri sndiri malah d buat benci sm diri sndiri lg cm krn perkataan orang.,sad,anger,salah,0.92829,0.000794,0.000698,0.003111,0.005158,0.061949
+934,buzzerrp bani bipang kafer komunis komen kepanasan.. 2022 masih bodoh bin dungu mudah di bohongin dan di tipu.. manusia rendah moral dan akhlak,anger,anger,benar,0.99861,0.000155,0.000293,0.000146,0.000353,0.000443
+935,ajg bgt mau litsus bukannya disemangatin elah w kan takut bgt,fear,fear,benar,0.000207,0.998197,0.000959,0.000278,0.000188,0.000172
+936,takut:(,fear,fear,benar,0.00046,0.998078,0.000751,0.000279,0.000305,0.000127
+937,",, +,makasih buat sejauh ini, makasih udah baik bangett, udah selalu kasi support ke aku juga, udh peduli bgt sehat & bahagia selalu kalian",joy,joy,benar,0.000482,0.000462,0.991345,0.005829,0.001538,0.000344
+938,sedih karena belum dapat kabar dari ayang,sad,sad,benar,0.000242,0.000295,0.000117,0.000391,0.000242,0.998714
+939,puas banget aaaa,joy,joy,benar,0.000448,0.000279,0.993392,0.000464,0.004816,0.0006
+940,"salam, phia. perkenalkan saya gading baskara, gading biasa disapa. sudah ada agenda apa untuk akhir pekannya?",neutral,neutral,benar,0.000166,0.001384,0.001766,0.000532,0.995843,0.000308
+941,handy mandy nih bapak ak yang anti banget kartun tapi belio suka,love,love,benar,0.000522,0.000877,0.002668,0.992198,0.003364,0.000372
+942,"kakk bagus banget au bestfriend aku suka banget mukaku sampe cape senyum mulu pas baca mau ending semangat nulis la ” huhu makasih bgt udh mau baca dan meluangkan waktu untuk ini hihi awas nanti capek tuh pipi kalau senyum-senyum mulu, i",love,love,benar,0.000364,0.000879,0.050313,0.947491,0.000584,0.000369
+943,ada nih kak isvaya ( ) nderr! kalo masih ragu boleh cek dulu profiles nya di flipbook atau langsung aja dm ke charie yaa,neutral,neutral,benar,0.002508,0.124662,0.30794,0.00907,0.555434,0.000386
+944,tangannya di gips aja masih semangat main.,neutral,joy,salah,0.000218,0.000625,0.98597,0.000578,0.012231,0.000378
+945,semangat good luck,joy,joy,benar,0.000323,0.000291,0.994027,0.000335,0.004603,0.000422
+946,loh udah berakhir kontraknya ?? sedih bgtt,sad,sad,benar,0.002611,0.000158,0.000241,0.000464,0.000209,0.996317
+947,jangan lupa sarapan min.. karena sedih itu juga butuh tenaga haha,neutral,sad,salah,0.00019,0.000211,0.00018,0.000292,0.000394,0.998733
+948,"omg lucu bingoo!! thankyou selllll ih gemes banget dikasi dino gini, suka banget",love,love,benar,0.000583,0.00072,0.005075,0.992328,0.000872,0.000422
+949,"gue emang suka diposesifin tapi ga sampe over, kalo gue nya ga nyaman paling ajak deeptalk, kalo sampe ngadi ngadi gue putusin",love,love,benar,0.01741,0.034725,0.001893,0.569823,0.25936,0.116789
+950,"sudah sampai disini, bahagia pun menanti",joy,joy,benar,0.000657,0.000332,0.94403,0.001498,0.052741,0.000742
+951,musim hujan kan biasa dr tahun ke tahun begitu?!,neutral,anger,salah,0.600511,0.001889,0.007559,0.000921,0.385454,0.003666
+952,"pake pura2 kaget segala, sok iya -_-",anger,anger,benar,0.997762,0.000251,0.000423,0.000251,0.00013,0.001182
+953,lucu banget editannya aku waktu sma suka banget sama series ini. liburan ke bandung cuma buat nyari gramedia buat beli series ke-4 karena dikota aku belum ada,love,love,benar,0.000193,0.000783,0.01911,0.977283,0.001972,0.000658
+954,ihh kaget tiba2 ada comback lagii ihh ya ampun sampe hiatus,fear,fear,benar,0.002649,0.986614,0.003593,0.000605,0.000226,0.006312
+955,makanya bersiap kecewa sama wakilnya sendiri..,sad,sad,benar,0.027711,0.066816,0.003469,0.000968,0.008794,0.892242
+956,tadi pagi kelock yank.. dahlah meskipun udah unlock tetep takut banget jadinya move sekarang aja,fear,fear,benar,0.00022,0.997924,0.001173,0.000318,0.000238,0.000127
+957,air cukup deras membawa material potongan-potongan kayu,neutral,neutral,benar,0.000832,0.00112,0.005016,0.00085,0.98495,0.007232
+958,"ah gak ngerti ama aturan kerumunan, kena sanksi ada yg cuman denda 500rb, ada yg kena 5jt, ada yg 20 jt plus penjara 4 bulan..ah sudahlah capek ama yg beginian. maafkan saya yg bodoh dan dungu ini.",sad,anger,salah,0.987443,0.000209,0.000599,0.000405,0.00032,0.011023
+959,"guys klian hrus nntn mpua army sumpah,gemes bngttkontennya tuh nyobain eksperimen2 hng ad di tt atau video eksperimen buat sesuatu gtu.klo wksperimennya bhong atau ngk berhasil psti dia lgsg meong2 kek marah gtu,trs kabur",joy,anger,salah,0.814486,0.00409,0.159757,0.017324,0.003465,0.000879
+960,aku lebih takut liat bird japan ketemu bam,fear,fear,benar,0.000216,0.998017,0.000886,0.000438,0.000335,0.000107
+961,bangsat off target lagi,anger,anger,benar,0.998393,0.000244,0.000625,0.000185,0.000233,0.00032
+962,kita sangat khawatir ada orang yang melihat dan mendengar maksiat yang kita lakukan di balik dinding sampai kita lupa bahwa ada allah maha melihat di mana pun kita berada dan malaikat-nya yang selalu berada di sisi kita punya pena.,neutral,fear,salah,0.000246,0.992278,0.000435,0.00071,0.005489,0.000842
+963,sedih :(,sad,sad,benar,0.000329,0.000185,0.000138,0.000443,0.000263,0.998643
+964,sejak kapan masyarakat mau dilibatkan..sesama anggota dpr saja tidak boleh dan tidak mau dilibatkan oleh beliau apalagi cuma masyarakat.apa udah pikun mic dimatikan supaya orang lain tidak terlibat..,neutral,neutral,benar,0.003573,0.008764,0.000588,0.000181,0.985215,0.001679
+965,kecewa i guess ?,sad,sad,benar,0.010363,0.002537,0.015647,0.003437,0.362803,0.605212
+966,"tapi aku gamau sambil bilang ""kalo buat manas manasin mantan mending sama bestie kakak aja biar makin berasa"" dengan nada bercanda. dianya malah.. marah. dan aku gak sadar kalo aku udah ada di.. tempat nongki gengnya.. dia fitnah aku abis2an",anger,anger,benar,0.664756,0.31035,0.001723,0.001064,0.010109,0.011998
+967,kirim foto yg biasa ada tulisan topup berhasil sih,neutral,neutral,benar,0.000143,0.000281,0.00102,8.1e-05,0.998193,0.000283
+968,gapapa reyon marah lucu//lha siap *lary ke dapur,neutral,joy,salah,0.001368,0.000582,0.965453,0.000619,0.031708,0.000271
+969,ngopi enak,joy,joy,benar,0.000262,0.000283,0.994331,0.000306,0.004443,0.000373
+970,"gila.. lockey kalian stay strong ya ga kebayang klo ada member yg keluar kalo ada berita member kluar, entah dari grup manapun, jadi ikutan sedih smoga trejo aman2 sampe kedepannya",sad,sad,benar,0.000649,0.000161,0.000141,0.000301,0.000263,0.998485
+971,kita saja yg lalai,neutral,neutral,benar,0.000595,0.000245,0.00022,0.000372,0.989919,0.008649
+972,"ga biasanya subuh2 nlpon, dg semangat bilang semua pegawai dikantornya hari ini wajib di pcr & swab gw yg dengernya spontan jwb ""moga semua masuk sorga"" auto nyolot & maki2 gw, anti rezim dan labeli kadrun cebongmah emang gitu, kayak pentol korek, digosok langsung ngegas",anger,anger,benar,0.997973,0.000191,0.000915,0.00024,0.000449,0.000232
+973,"tapi keselnya sih ya itu, ada pertanyaan dari base yang mewakili gue banget, tapi kok sepi banget, gue udah nungguin padal",anger,anger,benar,0.997646,0.000253,0.00026,0.000356,0.000246,0.00124
+974,aku sangat sedih karena membayangkan nasib anak cucu kita kelak mengalami kesengsaraan yang amat karena kekayaan alamnya habis sementara dampak bekas kerusakan eko system harus diperbaiki plus hutang yang melangit,sad,sad,benar,0.000416,0.000309,0.000138,0.000575,0.00051,0.998053
+975,nasi di godong jati.. enak bnget mbak,joy,joy,benar,0.000211,0.000223,0.99606,0.000323,0.002916,0.000267
+976,"dulu wkt meniatkan untuk ikut mbkm aja w mikir2 khawatir kalau skripsi w jd gakepegang krn w daftar start-up. semoga kedepannya pada bisa lebih bijak, kadang keputusan yang udah diambil itu gak bisa kita mau 'ah berenti aja', terus orang lain akan jawab dengan senang hati 'ok'.",neutral,fear,salah,0.000282,0.987783,0.005671,0.00101,0.004892,0.000362
+977,"i know this will end with ab, and i feel the story trying to pin c as antagonist but really anjir, siapa yang suka kalau u sayang sama orang tapi orang tsb ngomongin mantannya mulu sih",sad,love,salah,0.000588,0.00395,0.005733,0.986491,0.001766,0.001472
+978,"waktu kecil suka banget ngomongi masa depan ke teman teman, eh udah gede malah suka ngomongin teman. ngakaakk",joy,love,salah,0.000809,0.001012,0.002588,0.993213,0.00188,0.000498
+979,"gara-gara f4 thai gw jadi suka dew sama win, mereka tuh ganteng banget skjsjskaksks.",love,love,benar,0.000389,0.00088,0.010478,0.987471,0.000551,0.000231
+980,hebat mantap luar biasa!!!,joy,joy,benar,0.001085,0.000251,0.996289,0.000582,0.001596,0.000198
+981,"dulu (kesannya lama banget) waktu awal (early 2020 ?) suka sama ni cowok, cuma ada 3-4 acc doang yang isinya screencaps mark gini",neutral,love,salah,0.000613,0.004556,0.00164,0.975758,0.014374,0.003059
+982,siapa saja yg mengajak kepada kebaikan maka dia akan mendapatkan pahala seperti pahala orang yg mngerjakannya (hr muslim) ..,neutral,neutral,benar,0.00022,0.000166,0.000815,0.000409,0.997782,0.000609
+983,salam..semoga di pagi yg cerah ini kita semua selalu di beri kesehatan,joy,joy,benar,0.000202,0.00054,0.985269,0.000478,0.013241,0.00027
+984,"smnga cpt selesai yah,, sedih lihatnya mrka ptus tpi masih slng syg g' tega jdinya ikut sedih",sad,sad,benar,0.000656,0.000207,0.000118,0.000432,0.000167,0.99842
+985,"jangan terlalu sedih, inget musim depan manchester united merayakan 10th jadi pecundang liga inggris simpan dulu sedihmu kawan",neutral,neutral,benar,0.000473,0.000188,0.001451,0.000518,0.993224,0.004145
+986,"kami respon via dm ya kak, untuk nomor internetnya yang di info via mention harap dihapus ya karena merupakan privasi pelanggan yang khawatir di salah gunakan oleh pihak yang tidak bertanggung jawab, terima kasih. - lia",neutral,neutral,benar,0.000526,0.004517,0.002074,0.003624,0.98502,0.004238
+987,"vitamin, susu, makanan yg enak",neutral,joy,salah,0.000763,0.000481,0.978181,0.001073,0.019146,0.000356
+988,ws masuk perencanan tinggal nunggu saja,neutral,neutral,benar,0.000243,0.000718,0.000236,0.000353,0.997467,0.000983
+989,"jalanin saja dahulu, menyerah kemudian.",neutral,neutral,benar,0.005733,0.000309,0.000584,0.000443,0.988978,0.003953
+990,"ini juga wajib baca, yang suka genre angst baca deh harus bgt. au 7 dream as family, minim romance kok. happy ending, ati ati emosi pas baca, rate 2002939273928397/10. kalo beli bukunya ada unpublished part yg discan & dibuka di drive",neutral,joy,salah,0.003658,0.004202,0.602153,0.328025,0.061304,0.000657
+991,"selamat pgi jga pak suryo, salam sehat penuh semangat,,",joy,joy,benar,0.000302,0.000311,0.992161,0.000471,0.006486,0.00027
+992,"sedikit informasi tentang saya, saya ini enfp, terus punya love language woa sama quality time, saya juga suka banget cerita tentang semua hal, juga dengerin cerita orang-orang, ya intinya saya bawel. saya mulai avail tanggal 16 nanti.",neutral,love,salah,0.000334,0.000691,0.002624,0.993462,0.002416,0.000473
+993,"aku pernah ni begini, lebih ke malu sih wkwk karna masak bareng temen tapi seruuu",joy,joy,benar,0.000142,0.002124,0.994498,0.000876,0.001988,0.000373
+994,hahaa sama. gue di unfoll 10 org hari ini . kaget banget,fear,fear,benar,0.000216,0.998316,0.000786,0.000205,0.000244,0.000233
+995,"pasti atuh apalagi lg musim begini.. engga itu radang biasa gpp, makan buah2an yg banyak.. aku baru sembuh, kmrn begitu juga huhu",neutral,neutral,benar,0.000137,0.001545,0.001759,0.000152,0.996142,0.000265
+996,"makin benci dan sebel terhadap agama2 terutama sekali agama yg entu, udah bisanya cuma bikin susah orang, ngga ada gunanya lagi..",anger,anger,benar,0.99875,0.000182,0.000287,0.00021,0.000193,0.000378
+997,ini selca baru sih.. tapi aku suka banget sjshsnshsh tiap hari aku liatin.. :'),love,love,benar,0.000323,0.000703,0.001153,0.997003,0.000339,0.00048
+998,rebahan emang paling enak ga sih,joy,joy,benar,0.000604,0.000579,0.915445,0.000676,0.081728,0.000968
+999,"kyu, kata gue ajakin yg lain juga deh, kalo pada gamau teror aja pake chucky",fear,neutral,salah,0.089388,0.136567,0.054111,0.007941,0.711378,0.000615
+1000,gak enak rasanya,sad,sad,benar,0.010096,0.000445,0.002992,0.000732,0.00357,0.982165
+1001,"betooll bodoh banget yg suka ngmg: matiin rejeki org krn sinet tamat! sok tau bangett tp ya gitu, ngeyel",anger,anger,benar,0.99841,0.000126,0.000519,0.00027,0.00016,0.000514
+1002,like i understandd gue jg apal lagu2nya mostly krn gue gapernah absen nonton pensi festival.. and ofc not everyone grew up listening to the same songs as me tp tetep aja sedih dikit hikss,sad,sad,benar,0.000288,0.000196,0.000116,0.000401,0.000224,0.998774
+1003,asik ..permainan emosi dimulai ..yg bermain dan terlibat ngeri-ngeri sedap..siap2 nyiapin pukulan tangkisan..indikasi sih positif 100% melawan hukum cuma upaya mencari keringanan aja ..tamatlah sudah karier2 yg didapat dgn cara gag berkah..,fear,anger,salah,0.987045,0.001766,0.001072,0.000278,0.008498,0.001341
+1004,"hari ini aku libur, dan fict maitake sepi. punya masalah apa sih duniaa arghhh",sad,anger,salah,0.549421,0.010487,0.000951,0.000805,0.002007,0.436329
+1005,aduh gua kalo ujan gini panik takut bocor lg,fear,fear,benar,0.000274,0.997223,0.00176,0.000401,0.000207,0.000136
+1006,"dulu nemenin mbah nonton ini sepulang sekolah atau kalau lagi libur waktu siang . mbahku juga kalau nonton ini serius banget nyimaknya wkwk. aku suka bercandain dgn ganta ganti channel, apalagi kalau pas scene naga terbang ngakak bgt ngeliatnya",joy,joy,benar,0.000332,0.001264,0.961294,0.034947,0.001957,0.000206
+1007,kaget.. masuk topik,fear,fear,benar,0.000358,0.997082,0.001177,0.000191,0.001071,0.000121
+1008,anjinglah brengsek bangsat,anger,anger,benar,0.998329,0.00013,0.000779,0.000241,0.000246,0.000275
+1009,penonton kecewa,sad,sad,benar,0.001004,0.000219,0.000152,0.000413,0.000201,0.998011
+1010,bubur kuah kuning ternyata enak banget ya,joy,joy,benar,0.000195,0.000182,0.997035,0.000379,0.001997,0.000213
+1011,"lagi suka banget lagunya tbz summer time, judulnya aja dah summer tuh oh sama ini luizy - baby ride",love,love,benar,0.000214,0.000403,0.002964,0.995368,0.000558,0.000493
+1012,"buat hari ini ya!! u deserve to be happy. anw, jgn lupa sarapan cantik",joy,joy,benar,0.000215,0.000164,0.997242,0.001041,0.001236,0.000102
+1013,"hadeeh kadang gue bingung banget yah sama cewe suka update2 kalo dia jadi selingkuhan gini tuh ceritanya merasa cantik banget apa gimana sih? jahat tauu beginii.. udah jahat diumbar2 jahatnya, gue aja yg cewek ilfeel liatnya, huftt.",anger,anger,benar,0.944421,0.03637,0.001365,0.015051,0.000296,0.002497
+1014,trkadang yg sdah jelas jelas d larang oleh agama dan pemerintah saja banyak yg melanggarnya..,neutral,neutral,benar,0.001851,0.000977,0.000344,0.000257,0.990835,0.005736
+1015,chenle gamau di halu'in' gue saat itu kesel banget anjwingg kayak buat apa gitu loh bilang gituan heran gue kalau lo emg ga suka ya udah ga suka ngata2in ga ada yang maksa juga lo tu suka sama chenle itu hak lo but kalau ga suka ga usah hate emosi gue,anger,anger,benar,0.997827,0.000394,0.000236,0.000962,0.000305,0.000277
+1016,emang bangsat tuh yang bancaan duit rakyat. semoga azab perih menimpamu maszsehhhhh,anger,anger,benar,0.998659,0.000221,0.000429,0.000251,0.000123,0.000317
+1017,"suka banget kata2, ""kebenaran hanya menurut selera kalian saja.""",love,love,benar,0.000824,0.000453,0.001956,0.994899,0.001071,0.000797
+1018,gemes banget dapet bebek ini dari kak kaget tadi dapet dm ps lagi ngerjain ujian anatomi intinya maaci kak udah mau mutualan sm ran maap kalo kadang suka jbjb ga jelas lopyuu,love,joy,salah,0.001317,0.003435,0.965599,0.028372,0.000972,0.000305
+1019,"giliran sgala hal yg berbau islam dikebiri,dpojokkan dg alih omikron. srius yg muslim kaga marah??imannya turun atau emnx pura2 muslim?",anger,anger,benar,0.991137,0.000747,0.00036,0.000314,0.006246,0.001196
+1020,iya kebalik lah wkwkw mana ada ngaruh wkwk yang ada mereka yg ganti jadwal aja kalo bareng biasanya mereka yg takut wkkw,joy,fear,salah,0.000968,0.854968,0.123894,0.001362,0.018361,0.000448
+1021,"'kecewa paling mendalam itu ketika dalam hati cuma bisa bilang ""oh yaudah cukup tau aja'.",sad,sad,benar,0.000536,0.000197,1e-04,0.000492,0.000278,0.998398
+1022,baru saja dilihat,neutral,neutral,benar,0.00017,0.000276,0.000189,0.00023,0.998094,0.001041
+1023,"penggemar masker miisoo cek suka banget sama masker ini, bahan dalamnya lembut enak banget gak bikin gatel. walaupun longgar tapi bisa diakalin talinya diiket biar rapet.",love,love,benar,0.000303,0.000685,0.014456,0.983209,0.001003,0.000344
+1024,tenang saja itu cuma foto tanganku aja,neutral,neutral,benar,0.000172,0.000345,0.000245,0.000173,0.998767,0.000298
+1025,jadi hater nya gofar tuh enak tau wkwmwkwkw kalo kejadian ini fix gofar yang bener mereka tinggal bilang gak suka sama kelakuan nya. geser isu wkwkw biar gak malu malu banget udah belain orang skizo selama 8 bulan,joy,joy,benar,0.011587,0.003051,0.931747,0.015841,0.037439,0.000335
+1026,"menyendiri dulu dehh,, mabok dulu biar ga panik",fear,neutral,salah,0.002319,0.009789,0.001005,0.000287,0.985865,0.000735
+1027,negara selalu tidak hadir untuk nelayan. padahal untuk sekadar bertahan hidup saja sudah lebih dari cukup,neutral,neutral,benar,0.000293,0.000774,0.000484,0.000281,0.991908,0.00626
+1028,"papa aku tu suka banget tau min belanja di toko ijo,pokoknya dia kalau beli barang kalau bukan di toko ijo dia ga mau beli",neutral,love,salah,0.000692,0.001005,0.001815,0.994994,0.001245,0.000249
+1029,"suka banget keknya bawa dy buat dibanding"" in, habis itu jadi dy nya yang di drag",love,love,benar,0.000453,0.000815,0.001627,0.995796,0.000741,0.000568
+1030,"marah itu gampang. tapi marah kepada siapa, dengan kadar kemarahan yang pas, pada saat dan tujuan yang tepat, serta dengan cara yang benar itu yang sulit. (aristoteles)",neutral,neutral,benar,0.002425,0.000224,0.002463,0.000853,0.993308,0.000726
+1031,mau tidur tp takut kebablasan,fear,fear,benar,0.00027,0.998026,0.00102,0.000327,0.000241,0.000116
+1032,"jangan melihat masa lalu lebih baik dari saat ini, karena hanya buatmu sulit temukan bahagia tuk dirimu sendiri. just be happy!",joy,neutral,salah,0.311325,0.0039,0.093022,0.011153,0.534258,0.046342
+1033,tolong terimalah cintaku ku tak bisa hidup tanpamu lebih baik ku mati saja bila harus hidup tanpamu,neutral,love,salah,0.006335,0.005591,0.12405,0.444978,0.417203,0.001844
+1034,"astaga temennya glo ada di mana-mana. rasanya males banget gak sih buat ngelanjutin gambar-gambar lama wkakak. hmm yupi ya, dulu aku suka beli yupi ulet apa cacing ya. pokoknya yang kayak ulet itu. tapi sekarang udah gak pernah beli lagi hehe",joy,love,salah,0.00223,0.053097,0.15067,0.784843,0.006081,0.003079
+1035,modal semangat tok,neutral,joy,salah,0.000365,0.000342,0.990835,0.000335,0.007624,0.000499
+1036,makan nasi goreng pagi pagi emang udah paling enak.,joy,joy,benar,0.000275,0.000178,0.991459,0.001053,0.006799,0.000236
+1037,"suka, banget. apalagi pas naik motor sendiri udah kaya me time",love,love,benar,0.000435,0.000735,0.001777,0.995985,0.000385,0.000683
+1038,"gak aneh kok nder, kamu dom mana? kalau deket ayo nonton bareng aku kutemenin. tapi nonton sendiri juga gak buruk bodoamat aja toh gak kenal. awala"" bingung itu normal banget kok",neutral,neutral,benar,0.000951,0.015925,0.00099,0.00032,0.981421,0.000393
+1039,"""ahaha benar sekali. aku harus sering bermain dengan anak house lain. aku seringnya bertemu dengan gryffindor saja karena keluargaku ada yang anak gryffindor."" jawabnya, dan michaelis baru menyadari ia tidak punya teman anak ravenclaw. ""kalau begitu, maukah kau menjadi temanku?""",neutral,neutral,benar,0.00031,0.000401,0.001793,0.000527,0.996671,0.000299
+1040,"santai bos , gak ush emosi , sabar ok. biarkan mereka menilai seperti yak apa , kita cukup memilih mana yg lbh cocok wkwk",joy,anger,salah,0.977896,0.000342,0.014392,0.00066,0.006171,0.000539
+1041,suka banget and lope lope dia,love,love,benar,0.000616,0.000595,0.000735,0.997161,0.000428,0.000465
+1042,"gw bukan orang kaya, tapi gw orang senang. gw gak punya harta, tapi gw punya bahagia. obay kusut (cowok yg mudah dikenal sukar dilupakan) salam rock n roll..",neutral,joy,salah,0.000356,0.00024,0.974942,0.00084,0.023381,0.000242
+1043,kenapa bangsat,anger,anger,benar,0.998569,0.000197,0.000623,0.000195,0.00019,0.000226
+1044,"rek aku cewek umur 24thn aku diumur segini masih aja dipukulin sama bapakku sendiri. hanya krn masalah sepele, misal salah pake panci buat masak mie. aku dr kecil dah biasa dipukul. dan ibuku malah mengancam2 aku kalo sampe lapor ke siapa aja. aku harus gmn? aku udah menyerah dengan hidup",sad,sad,benar,0.097194,0.009699,0.001018,0.001715,0.034185,0.856188
+1045,kiri kanan ku-lihat saja.. banyak sahabat tweeps tersayang follow di-akun gurem saya **terimakasih banyak sahabat tweeps tersayang semua yang telah ikhlas follow di-akun gurem saya dengan minimal follow back saya,neutral,neutral,benar,0.000142,0.000446,0.001836,0.000793,0.994745,0.002038
+1046,hii ! gimana kabar ?,neutral,anger,salah,0.987494,0.001871,0.008132,0.000315,0.001875,0.000312
+1047,apa kabar juniordanyw,neutral,neutral,benar,0.000194,0.000307,0.000266,0.0003,0.997892,0.001041
+1048,sorry bang gue paling benci kalo ada yang bilang dia lebih cape dari gue,anger,anger,benar,0.99828,0.000163,0.000277,0.000504,0.000251,0.000526
+1049,kok u bego,neutral,anger,salah,0.998076,0.000132,0.000692,0.000237,0.00032,0.000544
+1050,"x kan nk tgk saja please a¦5 lai , selai pn kena byr apa",neutral,anger,salah,0.978472,0.016349,0.000925,0.001902,0.000575,0.001776
+1051,kan emang anjing si simon ini tuh si chio emang da suka sama ibel tapi dia takut kalo dia jatuh cinta sama si ibel bakalan melakukan kesalahan yang sama kek si simon,anger,fear,salah,0.000548,0.995541,0.000718,0.000987,0.002031,0.000175
+1052,"erick thohir luar biasa hebat, applause",joy,joy,benar,0.000426,0.000305,0.993881,0.000962,0.004257,0.00017
+1053,"yang diharapkan itu pacaran dengan langgeng dan bahagia, kalaupun sekalinya menjadi mantan aku ingin kita menjadi teman bukannya musuh.",joy,neutral,salah,0.001183,0.000815,0.086665,0.009126,0.901306,0.000904
+1054,uda berusaha untuk mengurangi faktor cemas dari diri sendiri lho adaa aja dari luar emang bener2 semakin dewasa ada aja yang harus dipikir,fear,neutral,salah,0.008298,0.08843,0.01727,0.001882,0.882704,0.001415

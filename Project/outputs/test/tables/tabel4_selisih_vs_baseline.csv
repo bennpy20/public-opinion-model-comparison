@@ -1,0 +1,7 @@
+Skema,Model,Macro-F1 model,Macro-F1 TextCNN,Selisih Macro-F1,CI95 bawah,CI95 atas,CI mencakup 0,Selisih Accuracy
+Skema 1 (Embeddings),BiLSTM,0.7002,0.7129,-0.0127,-0.0341,0.0099,ya,-0.0123
+Skema 1 (Embeddings),IndoBERT,0.6862,0.7129,-0.0267,-0.0544,0.0023,ya,-0.0237
+Skema 1 (Embeddings),RoBERTa,0.6953,0.7129,-0.0176,-0.0414,0.0053,ya,-0.018
+Skema 2 (Tokenizer),BiLSTM,0.4061,0.6527,-0.2466,-0.2856,-0.2089,tidak,-0.1772
+Skema 2 (Tokenizer),IndoBERT,0.7679,0.6527,0.1152,0.0842,0.148,tidak,0.1185
+Skema 2 (Tokenizer),RoBERTa,0.7699,0.6527,0.1172,0.0878,0.1476,tidak,0.1185

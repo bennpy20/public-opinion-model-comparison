@@ -1,0 +1,25 @@
+kombinasi,peringkat,pasangan,jumlah kesalahan,% dari semua kesalahan
+TextCNN (baseline) - Skema 1 (Embeddings),1,anger <-> neutral,56,18.1
+TextCNN (baseline) - Skema 1 (Embeddings),2,joy <-> neutral,46,14.9
+TextCNN (baseline) - Skema 1 (Embeddings),3,neutral <-> sad,45,14.6
+TextCNN (baseline) - Skema 2 (Tokenizer),1,anger <-> neutral,74,19.8
+TextCNN (baseline) - Skema 2 (Tokenizer),2,joy <-> neutral,65,17.4
+TextCNN (baseline) - Skema 2 (Tokenizer),3,neutral <-> sad,50,13.4
+BiLSTM - Skema 1 (Embeddings),1,anger <-> neutral,61,18.9
+BiLSTM - Skema 1 (Embeddings),2,joy <-> neutral,52,16.1
+BiLSTM - Skema 1 (Embeddings),3,neutral <-> sad,40,12.4
+BiLSTM - Skema 2 (Tokenizer),1,anger <-> neutral,110,19.6
+BiLSTM - Skema 2 (Tokenizer),2,joy <-> neutral,71,12.7
+BiLSTM - Skema 2 (Tokenizer),3,fear <-> neutral,48,8.6
+IndoBERT - Skema 1 (Embeddings),1,joy <-> neutral,61,18.3
+IndoBERT - Skema 1 (Embeddings),2,anger <-> neutral,56,16.8
+IndoBERT - Skema 1 (Embeddings),3,neutral <-> sad,44,13.2
+IndoBERT - Skema 2 (Tokenizer),1,anger <-> neutral,46,18.5
+IndoBERT - Skema 2 (Tokenizer),2,joy <-> neutral,42,16.9
+IndoBERT - Skema 2 (Tokenizer),3,neutral <-> sad,32,12.9
+RoBERTa - Skema 1 (Embeddings),1,anger <-> neutral,59,18.0
+RoBERTa - Skema 1 (Embeddings),2,joy <-> neutral,53,16.2
+RoBERTa - Skema 1 (Embeddings),3,neutral <-> sad,50,15.2
+RoBERTa - Skema 2 (Tokenizer),1,joy <-> neutral,42,16.9
+RoBERTa - Skema 2 (Tokenizer),2,anger <-> neutral,38,15.3
+RoBERTa - Skema 2 (Tokenizer),3,fear <-> neutral,23,9.3

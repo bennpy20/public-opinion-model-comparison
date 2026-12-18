@@ -1,0 +1,9 @@
+kombinasi;recall terendah (kelas);recall;precision terendah (kelas);precision
+TextCNN (baseline) - Skema 1 (Embeddings);sad;0,6291;love;0,6111
+TextCNN (baseline) - Skema 2 (Tokenizer);anger;0,4438;neutral;0,5632
+BiLSTM - Skema 1 (Embeddings);sad;0,6358;love;0,6277
+BiLSTM - Skema 2 (Tokenizer);sad;0,0993;anger;0,3255
+IndoBERT - Skema 1 (Embeddings);love;0,5398;neutral;0,6341
+IndoBERT - Skema 2 (Tokenizer);love;0,6991;neutral;0,695
+RoBERTa - Skema 1 (Embeddings);sad;0,5894;love;0,6107
+RoBERTa - Skema 2 (Tokenizer);neutral;0,6477;anger;0,7114

@@ -1,0 +1,5 @@
+Model,Macro-F1 Skema 1,Macro-F1 Skema 2,Selisih Macro-F1,CI95 selisih bawah,CI95 selisih atas,CI mencakup 0,Accuracy Skema 1,Accuracy Skema 2,Selisih Accuracy
+TextCNN (baseline),0.7129,0.6527,-0.0602,-0.0834,-0.0376,tidak,0.7071,0.6464,-0.0607
+BiLSTM,0.7002,0.4061,-0.2941,-0.331,-0.2566,tidak,0.6948,0.4692,-0.2256
+IndoBERT,0.6862,0.7679,0.0816,0.0526,0.1129,tidak,0.6834,0.7649,0.0815
+RoBERTa,0.6953,0.7699,0.0746,0.0483,0.1037,tidak,0.6891,0.7649,0.0758

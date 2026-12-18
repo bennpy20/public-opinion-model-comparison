@@ -1,0 +1,180 @@
+{
+  "id": "textcnn_embeddings",
+  "model": "TextCNN",
+  "display": "TextCNN (baseline) - Skema 1 (Embeddings)",
+  "feature_extraction": "embeddings",
+  "split": "test",
+  "n_test": 1055,
+  "accuracy": 0.7071,
+  "macro_precision": 0.7175,
+  "macro_recall": 0.7189,
+  "macro_f1": 0.7129,
+  "weighted_f1": 0.7071,
+  "per_class": {
+    "anger": {
+      "precision": 0.7205,
+      "recall": 0.6864,
+      "f1": 0.703,
+      "support": 169
+    },
+    "fear": {
+      "precision": 0.808,
+      "recall": 0.7426,
+      "f1": 0.7739,
+      "support": 136
+    },
+    "joy": {
+      "precision": 0.7471,
+      "recall": 0.6915,
+      "f1": 0.7182,
+      "support": 188
+    },
+    "love": {
+      "precision": 0.6111,
+      "recall": 0.8761,
+      "f1": 0.72,
+      "support": 113
+    },
+    "neutral": {
+      "precision": 0.6699,
+      "recall": 0.6879,
+      "f1": 0.6788,
+      "support": 298
+    },
+    "sad": {
+      "precision": 0.748,
+      "recall": 0.6291,
+      "f1": 0.6835,
+      "support": 151
+    }
+  },
+  "labels": [
+    "anger",
+    "fear",
+    "joy",
+    "love",
+    "neutral",
+    "sad"
+  ],
+  "confusion_matrix": [
+    [
+      116,
+      3,
+      2,
+      13,
+      29,
+      6
+    ],
+    [
+      7,
+      101,
+      0,
+      7,
+      15,
+      6
+    ],
+    [
+      6,
+      7,
+      130,
+      20,
+      22,
+      3
+    ],
+    [
+      1,
+      1,
+      5,
+      99,
+      6,
+      1
+    ],
+    [
+      27,
+      11,
+      24,
+      15,
+      205,
+      16
+    ],
+    [
+      4,
+      2,
+      13,
+      8,
+      29,
+      95
+    ]
+  ],
+  "majority_baseline_accuracy": 0.2825,
+  "majority_class": "neutral",
+  "val_accuracy": 0.7005,
+  "val_macro_f1": 0.7083,
+  "best_epoch": 10,
+  "stopped_epoch": 13,
+  "shared": {
+    "seed": 42,
+    "epochs": 15,
+    "batch_size": 32,
+    "eval_batch_size": 64,
+    "max_len": 128,
+    "optimizer": "AdamW",
+    "lr": 5e-05,
+    "weight_decay": 0.01,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "warmup_ratio": 0.1,
+    "clip_norm": 1.0,
+    "use_amp": true,
+    "dropout": 0.1,
+    "hidden_size": 768,
+    "min_freq": 2,
+    "loss": "CrossEntropyLoss (tanpa class weight)",
+    "early_stopping": true,
+    "monitor": "val_macro_f1",
+    "patience": 3,
+    "min_delta": 0.0,
+    "restore_best": true
+  },
+  "model_specific": {
+    "kernel_sizes": [
+      3,
+      4,
+      5
+    ],
+    "num_filters": 256
+  },
+  "vocab_size": 5716,
+  "n_trainable_params": 6754566,
+  "checkpoint": "outputs/models/textcnn_embeddings.pt",
+  "sanity_validation": {
+    "accuracy": 0.7005,
+    "macro_f1": 0.7083,
+    "expected_accuracy": 0.7005,
+    "expected_macro_f1": 0.7083,
+    "diff_accuracy": 0.0,
+    "diff_macro_f1": 0.0,
+    "tol": 0.002,
+    "ok": true
+  },
+  "bootstrap": {
+    "enabled": true,
+    "n_resamples": 2000,
+    "seed": 42,
+    "ci_level": 0.95,
+    "accuracy": {
+      "mean": 0.7071,
+      "ci_low": 0.6796,
+      "ci_high": 0.7355
+    },
+    "macro_f1": {
+      "mean": 0.7121,
+      "ci_low": 0.684,
+      "ci_high": 0.7398
+    },
+    "delta_macro_f1_vs_textcnn": null
+  }
+}

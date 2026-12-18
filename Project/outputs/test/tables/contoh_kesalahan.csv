@@ -1,0 +1,31 @@
+kombinasi,pasangan,jumlah_pasangan,index,label_true,label_pred,prob_true,prob_pred,text
+RoBERTa - Skema 2 (Tokenizer),joy <-> neutral,42,454,joy,neutral,0.156867,0.836502,"untung aja bener, jadi ga malu-maluin"
+RoBERTa - Skema 2 (Tokenizer),joy <-> neutral,42,286,neutral,joy,0.113752,0.879138,"untuk meraih sukses, kita perlu motivasi kuat! namun untuk bahagia, kita bisa menikmatinya justru saat istirahat & bersyukur. (anonim)"
+RoBERTa - Skema 2 (Tokenizer),joy <-> neutral,42,161,neutral,joy,0.100645,0.890061,"alhamdulillah..12 set lagi pagi ini dgn nafas ngos..ngossan..sebab kata adinda melawan si umi hrs dgn olah raga, istirahat cukup dan makan enak, ya kan,"
+RoBERTa - Skema 2 (Tokenizer),joy <-> neutral,42,475,neutral,joy,0.004,0.994645,kayaknya bakalan enak banget
+RoBERTa - Skema 2 (Tokenizer),joy <-> neutral,42,46,neutral,joy,0.096769,0.890745,"brother of the year, dahh jgn sedih lg yaa"
+RoBERTa - Skema 2 (Tokenizer),joy <-> neutral,42,1035,neutral,joy,0.007624,0.990835,modal semangat tok
+RoBERTa - Skema 2 (Tokenizer),joy <-> neutral,42,359,neutral,joy,0.004305,0.994345,gini kan enak
+RoBERTa - Skema 2 (Tokenizer),joy <-> neutral,42,707,joy,neutral,0.21955,0.775338,fokus aja ngembangin identitas tim utk di masa depan mu sudah ancur2an sejak lewat sepertiga musim yuk mu semangat benahi tim
+RoBERTa - Skema 2 (Tokenizer),joy <-> neutral,42,814,joy,neutral,0.004899,0.993392,yuk istirahat lebih cepat semoga besok dapat kabar baik
+RoBERTa - Skema 2 (Tokenizer),joy <-> neutral,42,90,neutral,joy,0.463142,0.530995,"consent juga, haha. aku pikir consent akan muncul setelah ada trust. hanya trust saja belum tentu diiringi consent. tapi kalo consent, biasanya udah trust dulu. udah, sesimpel itu aja wkwk."
+RoBERTa - Skema 2 (Tokenizer),anger <-> neutral,38,896,neutral,anger,0.002101,0.842705,"kenapa ya, kalo au bxg peran mingyu tuh pasti jadi cowo sempurna yang buciin banget sama cewenya, kalo wonu perannya pasti jadi cowo brengsek yang suka nyakitin cewenya. tp kenapa pas au minwon mingyunya yg jd cowo brengsek se brengsek-brengseknya cowo dan wonu jd yg tersakiti."
+RoBERTa - Skema 2 (Tokenizer),anger <-> neutral,38,1049,neutral,anger,0.00032,0.998076,kok u bego
+RoBERTa - Skema 2 (Tokenizer),anger <-> neutral,38,143,neutral,anger,0.009436,0.985835,"jd yg berhak marah disini ya kamu. dia berhak khawatir karena temen, tapi ga berhak buat bertindak ampe jemput kamu begitu, karena udh terlalu ngatur. mungkin sebelum maksa jemput harusnya bisa bujuk lewat chat baik2 biar kamu luluh dan akhirnya mau pulang. but idk"
+RoBERTa - Skema 2 (Tokenizer),anger <-> neutral,38,347,anger,neutral,0.196118,0.777177,"dulu marah marah, skrg diem aja terus marahnya ke yg dipercaya"
+RoBERTa - Skema 2 (Tokenizer),anger <-> neutral,38,750,anger,neutral,0.000345,0.99851,lagii rame kalo suami boleh pukul istri yaa. kalo pukul bercanda ga bikin lebam aku sih biasa ajaa tp aku tipe org yg gasuka disakitin jd kalo aku dipukul kupukul balik soalnya sayah semasa hidup gapernah pukul aku marah aja ga pernah krn ak anak satu2nya
+RoBERTa - Skema 2 (Tokenizer),anger <-> neutral,38,648,neutral,anger,0.001859,0.996297,"""simpati itu teman dan dendam itu musuh !"" - kogoro mouri"
+RoBERTa - Skema 2 (Tokenizer),anger <-> neutral,38,221,anger,neutral,0.092302,0.816276,lagian sih kemarin siapa sih yg milih ini gubernurr ???? wong dudul koyok ngene .
+RoBERTa - Skema 2 (Tokenizer),anger <-> neutral,38,660,neutral,anger,0.000836,0.996588,pakistanis hv the attitude of woh apni zidh nah choorein hum apni wahzah kyun badalein.imran khan insan hai.essa ka assah nahi joh zameen pai marah tou sub seedhay ho jahein gai.yahan har koi apna uloo seedha karta hai boss thts the reality.
+RoBERTa - Skema 2 (Tokenizer),anger <-> neutral,38,643,neutral,anger,0.009678,0.98335,memang bagusnya denise sendiri yg klarifikasi biar lockey ga fitnah sana sini kalo dari agensi nanti dikira denise yg dikeluarin padahal ga mungkin vine melakukan hal bodoh
+RoBERTa - Skema 2 (Tokenizer),anger <-> neutral,38,510,anger,neutral,0.015648,0.981465,nanti derang keluarkan la statement minta maaf dan senarai alasan bodoh tu. macam tak biasa.
+RoBERTa - Skema 2 (Tokenizer),fear <-> neutral,23,779,fear,neutral,0.323078,0.435599,kok pada berani ya sama stranger.. apa ga takut h-word? tetep safe sex ya nder.
+RoBERTa - Skema 2 (Tokenizer),fear <-> neutral,23,677,neutral,fear,0.076066,0.919458,aku kurg tau jg yg yedamtpi kok yedam pas dia buka masked nya pada kaget gtu yaa brarti klo jwoo ntr brarti udh pada tau dongg
+RoBERTa - Skema 2 (Tokenizer),fear <-> neutral,23,7,fear,neutral,0.108131,0.377322,jap i confuse crush i kan up status takde sapa sayang dia padahal dia tahu i suka dia and kalau nak cakap lupa i tengok status dia hari2
+RoBERTa - Skema 2 (Tokenizer),fear <-> neutral,23,626,neutral,fear,0.04576,0.73421,gue sebagai mantan yeen lovers merasa malu semoga dia cepet tobat dan bantink stir jadi yeen pobic ya.. gws buat temen kamu
+RoBERTa - Skema 2 (Tokenizer),fear <-> neutral,23,920,fear,neutral,0.227488,0.428337,bikin kaget anak orang
+RoBERTa - Skema 2 (Tokenizer),fear <-> neutral,23,736,neutral,fear,0.001379,0.99555,kalau ketemu dongkrak antik apa gak malah takut itu bocah?
+RoBERTa - Skema 2 (Tokenizer),fear <-> neutral,23,217,neutral,fear,0.0228,0.886837,heran banget langganan luka kena pager kosan kalo mau mudik hari hari biasa (alhamdulillahnya) gaperna padahal
+RoBERTa - Skema 2 (Tokenizer),fear <-> neutral,23,752,neutral,fear,0.000912,0.997006,ayo nder lirik dia sebelum mootsnya makin khawatir btw ini thread jualan dia ya nder
+RoBERTa - Skema 2 (Tokenizer),fear <-> neutral,23,494,neutral,fear,0.178374,0.804113,"ketika dia enggak ada kabar, belum balas chat. itu sudah lebih dari cukup untuk bikin was-was dan ngebatin, ""ada apa lagi nih?"""
+RoBERTa - Skema 2 (Tokenizer),fear <-> neutral,23,247,neutral,fear,0.004583,0.979717,rata² 84 milih unpad keperawatan cih wkwk terlalu nekat abis klo milih jurusan yg sepi peminat takut salah jurusan.. gpp la cb aja msh ada pmdp poltekkes semoga sy lolos pmdp poltekkes kep bogor / keb bogor aamin

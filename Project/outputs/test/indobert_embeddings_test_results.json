@@ -1,0 +1,183 @@
+{
+  "id": "indobert_embeddings",
+  "model": "IndoBERT",
+  "display": "IndoBERT - Skema 1 (Embeddings)",
+  "feature_extraction": "embeddings",
+  "split": "test",
+  "n_test": 1055,
+  "accuracy": 0.6834,
+  "macro_precision": 0.7003,
+  "macro_recall": 0.6773,
+  "macro_f1": 0.6862,
+  "weighted_f1": 0.6837,
+  "per_class": {
+    "anger": {
+      "precision": 0.6864,
+      "recall": 0.6864,
+      "f1": 0.6864,
+      "support": 169
+    },
+    "fear": {
+      "precision": 0.8279,
+      "recall": 0.7426,
+      "f1": 0.7829,
+      "support": 136
+    },
+    "joy": {
+      "precision": 0.6364,
+      "recall": 0.7447,
+      "f1": 0.6863,
+      "support": 188
+    },
+    "love": {
+      "precision": 0.6559,
+      "recall": 0.5398,
+      "f1": 0.5922,
+      "support": 113
+    },
+    "neutral": {
+      "precision": 0.6341,
+      "recall": 0.6745,
+      "f1": 0.6537,
+      "support": 298
+    },
+    "sad": {
+      "precision": 0.7612,
+      "recall": 0.6755,
+      "f1": 0.7158,
+      "support": 151
+    }
+  },
+  "labels": [
+    "anger",
+    "fear",
+    "joy",
+    "love",
+    "neutral",
+    "sad"
+  ],
+  "confusion_matrix": [
+    [
+      116,
+      8,
+      6,
+      3,
+      31,
+      5
+    ],
+    [
+      5,
+      101,
+      4,
+      5,
+      18,
+      3
+    ],
+    [
+      9,
+      2,
+      140,
+      9,
+      25,
+      3
+    ],
+    [
+      9,
+      2,
+      22,
+      61,
+      18,
+      1
+    ],
+    [
+      25,
+      7,
+      36,
+      9,
+      201,
+      20
+    ],
+    [
+      5,
+      2,
+      12,
+      6,
+      24,
+      102
+    ]
+  ],
+  "majority_baseline_accuracy": 0.2825,
+  "majority_class": "neutral",
+  "val_accuracy": 0.7005,
+  "val_macro_f1": 0.7062,
+  "best_epoch": 6,
+  "stopped_epoch": 9,
+  "shared": {
+    "seed": 42,
+    "epochs": 15,
+    "batch_size": 32,
+    "eval_batch_size": 64,
+    "max_len": 128,
+    "optimizer": "AdamW",
+    "lr": 5e-05,
+    "weight_decay": 0.01,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "warmup_ratio": 0.1,
+    "clip_norm": 1.0,
+    "use_amp": true,
+    "dropout": 0.1,
+    "hidden_size": 768,
+    "min_freq": 2,
+    "loss": "CrossEntropyLoss (tanpa class weight)",
+    "early_stopping": true,
+    "monitor": "val_macro_f1",
+    "patience": 3,
+    "min_delta": 0.0,
+    "restore_best": true
+  },
+  "model_specific": {
+    "checkpoint": "indobenchmark/indobert-base-p1",
+    "num_layers": 12,
+    "num_heads": 12
+  },
+  "vocab_size": 5718,
+  "n_trainable_params": 90147078,
+  "checkpoint": "outputs/models/indobert_embeddings.pt",
+  "sanity_validation": {
+    "accuracy": 0.7005,
+    "macro_f1": 0.7062,
+    "expected_accuracy": 0.7005,
+    "expected_macro_f1": 0.7062,
+    "diff_accuracy": 0.0,
+    "diff_macro_f1": 0.0,
+    "tol": 0.002,
+    "ok": true
+  },
+  "bootstrap": {
+    "enabled": true,
+    "n_resamples": 2000,
+    "seed": 42,
+    "ci_level": 0.95,
+    "accuracy": {
+      "mean": 0.6833,
+      "ci_low": 0.655,
+      "ci_high": 0.7128
+    },
+    "macro_f1": {
+      "mean": 0.6853,
+      "ci_low": 0.6566,
+      "ci_high": 0.7144
+    },
+    "delta_macro_f1_vs_textcnn": {
+      "reference": "textcnn_embeddings",
+      "delta": -0.0267,
+      "ci_low": -0.0544,
+      "ci_high": 0.0023,
+      "includes_zero": true
+    }
+  }
+}

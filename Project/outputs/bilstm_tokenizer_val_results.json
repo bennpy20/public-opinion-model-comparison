@@ -2,15 +2,48 @@
   "model": "BiLSTM",
   "feature_extraction": "tokenizer",
   "split": "validation",
-  "accuracy": 0.7147,
-  "macro_precision": 0.7318,
-  "macro_recall": 0.7218,
-  "macro_f1": 0.7197,
-  "extractor": "tokenizer subword + embedding layer indobenchmark/indobert-base-p1 (beku) -> BiLSTM dilatih",
-  "emb_dim": 768,
-  "max_len": 128,
-  "vocab_size": 50000,
-  "epochs": 15,
-  "n_trainable_params": 921094,
-  "evaluated_epoch": "last"
+  "accuracy": 0.4777,
+  "macro_precision": 0.5346,
+  "macro_recall": 0.4254,
+  "macro_f1": 0.4307,
+  "extractor": "tokenizer subword + embedding layer IndoBERT (frozen)",
+  "evaluated_epoch": "best (dipilih dari validation)",
+  "early_stopping": {
+    "best_epoch": 15,
+    "stopped_epoch": 15
+  },
+  "shared": {
+    "seed": 42,
+    "epochs": 15,
+    "batch_size": 32,
+    "eval_batch_size": 64,
+    "max_len": 128,
+    "optimizer": "AdamW",
+    "lr": 5e-05,
+    "weight_decay": 0.01,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "warmup_ratio": 0.1,
+    "clip_norm": 1.0,
+    "use_amp": true,
+    "dropout": 0.1,
+    "hidden_size": 768,
+    "min_freq": 2,
+    "loss": "CrossEntropyLoss (tanpa class weight)",
+    "early_stopping": true,
+    "monitor": "val_macro_f1",
+    "patience": 3,
+    "min_delta": 0.0,
+    "restore_best": true
+  },
+  "model_specific": {
+    "lstm_hidden_per_direction": 384,
+    "bidirectional": true,
+    "num_layers": 1
+  },
+  "vocab_size": 30521,
+  "n_trainable_params": 3549702
 }

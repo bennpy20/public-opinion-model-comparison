@@ -2,16 +2,48 @@
   "model": "IndoBERT",
   "feature_extraction": "embeddings",
   "split": "validation",
-  "accuracy": 0.6711,
-  "macro_precision": 0.68,
-  "macro_recall": 0.6799,
-  "macro_f1": 0.6775,
-  "extractor": "tokenizer kata + embedding acak, arsitektur IndoBERT dari config indobenchmark/indobert-base-p1, dilatih dari nol (tanpa bobot pretrained)",
+  "accuracy": 0.7005,
+  "macro_precision": 0.7117,
+  "macro_recall": 0.7028,
+  "macro_f1": 0.7062,
+  "extractor": "tokenizer kata + embedding acak, arsitektur IndoBERT, dilatih dari nol",
+  "evaluated_epoch": "best (dipilih dari validation)",
+  "early_stopping": {
+    "best_epoch": 6,
+    "stopped_epoch": 9
+  },
+  "shared": {
+    "seed": 42,
+    "epochs": 15,
+    "batch_size": 32,
+    "eval_batch_size": 64,
+    "max_len": 128,
+    "optimizer": "AdamW",
+    "lr": 5e-05,
+    "weight_decay": 0.01,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "warmup_ratio": 0.1,
+    "clip_norm": 1.0,
+    "use_amp": true,
+    "dropout": 0.1,
+    "hidden_size": 768,
+    "min_freq": 2,
+    "loss": "CrossEntropyLoss (tanpa class weight)",
+    "early_stopping": true,
+    "monitor": "val_macro_f1",
+    "patience": 3,
+    "min_delta": 0.0,
+    "restore_best": true
+  },
+  "model_specific": {
+    "checkpoint": "indobenchmark/indobert-base-p1",
+    "num_layers": 12,
+    "num_heads": 12
+  },
   "vocab_size": 5718,
-  "max_len": 64,
-  "epochs": 15,
-  "lr": 0.0001,
-  "batch_size": 32,
-  "n_trainable_params": 90097926,
-  "evaluated_epoch": "last"
+  "n_trainable_params": 90147078
 }
